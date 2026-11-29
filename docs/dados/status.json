@@ -3,7 +3,44 @@
  "apify_gasto": {
   "2026-11": 0.14052
  },
- "ultima_execucao": "2026-11-28T22:25-03:00",
- "ultimo_voos": "2026-11-28",
- "ultimo_cambio": "2026-11-28"
+ "ultima_execucao": "2026-11-29T07:36-03:00",
+ "ultimo_voos": "2026-11-29",
+ "ultimo_cambio": "2026-11-29",
+ "precos_pendente": {
+  "run": "MXdxGtuNqxSgflLhD",
+  "mapa": {
+   "SLZ": "SLZ",
+   "JJD": "JJD",
+   "NVT": "NVT",
+   "SSA": "SSA",
+   "REC": "REC",
+   "FOR": "FOR",
+   "NAT": "NAT",
+   "JPA": "JPA",
+   "MCZ": "MCZ",
+   "AJU": "AJU",
+   "THE": "THE",
+   "LIM": "LIM",
+   "BUE": "BUE",
+   "EZE": "BUE",
+   "AEP": "BUE",
+   "RIO": "RIO",
+   "GIG": "RIO",
+   "SDU": "RIO",
+   "PVH": "PVH",
+   "CGB": "CGB",
+   "JOI": "JOI",
+   "USH": "USH",
+   "CUZ": "CUZ",
+   "LPB": "LPB",
+   "NCE": "NCE",
+   "MUC": "MUC",
+   "BUD": "BUD",
+   "CPH": "CPH",
+   "VNO": "VNO",
+   "BEG": "BEG"
+  },
+  "janela": 120,
+  "desde": "2026-11-29T07:36-03:00"
+ }
 }

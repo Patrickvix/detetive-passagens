@@ -1,5 +1,238 @@
 [
  {
+  "titulo": "Aeroporto de Jericoacoara se prepara para receber voos internacionais",
+  "link": "https://pontospravoar.com/aeroporto-jericoacoara-voos-internacionais/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-11-29T10:00:49-03:00",
+  "resumo": "Aeroporto de Jericoacoara recebe parecer favorável da Secretaria Nacional de Aviação Civil, que permite o início das adequações necessárias para habilitar o terminal a receber voos internacionais. Aeroporto de Jericoacoara O processo de internacionalização do Aeroporto Regional de Jericoacoara, loca",
+  "tipo": "passagem",
+  "destinos": [
+   "JJD",
+   "SAO",
+   "RIO",
+   "CNF",
+   "IGU"
+  ],
+  "grupos": [
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-09-15",
+  "categorias": [
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Mais fraude do que nunca! Semana do Milheiro – 23 a 29 de novembro",
+  "link": "https://pontospravoar.com/mais-fraude-que-nunca-semana-milheiro-23-a-29-novembro/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-11-29T11:00:02-03:00",
+  "resumo": "Depois de uma atípica Semana de Milheiro com só quatro notícias, estamos aqui novamente! Dessa vez, em plena semana da Black Friday, que não sei vocês, mas eu tenho a impressão de nem poder chamar de fraude. Teve alguma coisa? Eu vi guru de milhas elogiando compras bonificadas no McDonald’s! Se esse",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO"
+  ],
+  "grupos": [
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-02-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "proximos",
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Ainda dá tempo: assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
+  "link": "https://pontospravoar.com/ainda-da-tempo-assine-all-signature-ate-40-porcento-off-black-friday-all-accor/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-11-29T12:00:39-03:00",
+  "resumo": "Ainda dá tempo de aproveitar a Black Friday do ALL Accor! Até o dia 2 de dezembro, é possível garantir sua assinatura do ALL Signature com até 40% de desconto, maior desconto oferecido neste ano. Ficou interessado? Confira os detalhes desta oferta abaixo. Assine o ALL Signature com até 40% desconto ",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2026-12-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Alerta PPV! Orange Friday da Smiles tem passagens nacionais a partir de 3.400 milhas",
+  "link": "https://pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-11-29T13:00:04-03:00",
+  "resumo": "Segue valendo a Orange Friday da Smiles! No alerta de passagens PPV de hoje, nossa equipe selecionou diversas oportunidades de voos nacionais a partir de apenas 3.400 milhas Smiles, mais taxas. Aproveite as ofertas de Black Friday para planejar sua próxima viagem pelo Brasil. Confira os destinos, tr",
+  "tipo": "milhas",
+  "destinos": [
+   "BSB",
+   "GYN",
+   "SAO",
+   "RIO",
+   "CNF",
+   "NVT",
+   "FLN",
+   "POA",
+   "CXJ",
+   "CWB"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Sai de Vitória",
+  "viagem_inicio": "2026-12-15",
+  "viagem_fim": "2027-10-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "3.400 milhas"
+ },
+ {
+  "titulo": "Últimas horas! Ganhe 25% de bônus na transferência de parceiros selecionados para o LATAM Pass",
+  "link": "https://pontospravoar.com/ultimas-horas-ganhe-25-porcento-bonus-transferencia-parceiros-selecionados-latam-pass/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-11-29T15:00:33-03:00",
+  "resumo": "Pensando em transferir seus pontos? Essas são as últimas horas para aproveitar a promoção do LATAM Pass, oferecendo 25% de bônus na transferência de parceiros selecionados. Além disso, novos clientes podem receber 1.000 milhas extras. Vamos aos detalhes! LATAM Pass e parceiros selecionados A bonific",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-05-15",
+  "viagem_fim": "2027-10-15",
+  "categorias": [
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "1.000 milhas"
+ },
+ {
+  "titulo": "Cartão virtual e físico ARQ: entenda as diferenças e saiba quando usar cada um",
+  "link": "https://pontospravoar.com/cartao-virtual-e-fisico-arq-diferencas/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-11-29T16:00:12-03:00",
+  "resumo": "Conhecer as vantagens do cartão virtual e físico ARQ ajuda você a aproveitar melhor o saldo em dólar tanto nas compras pela internet quanto durante viagens ao exterior. Em resumo, ambas as opções compartilham a mesma conta e operam com taxa de câmbio de 0,5%, mas cada formato atende a situações espe",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Último dia para ganhar 25% de bônus nas transferências de pontos dos cartões para o LATAM Pass",
+  "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-11-29T09:00:01-03:00",
+  "resumo": "O LATAM Pass está oferecendo 25% de bônus nas transferências de diversos bancos. A oferta também traz um bônus adicional de 1.000 milhas caso essa seja a sua primeira transferência. Para receber a bonificação, é necessário o cadastro prévio na campanha. A oferta é válida até hoje (29). O post Último",
+  "tipo": "milhas",
+  "destinos": [
+   "SAO",
+   "BUE"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Sudeste"
+  ],
+  "paises": [
+   "Argentina",
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "1.000 milhas"
+ },
+ {
+  "titulo": "IHG Rewards oferece até 100% de bônus na compra de pontos",
+  "link": "https://passageirodeprimeira.com/ihg-rewards-oferece-ate-100-de-bonus-na-compra-de-pontos-18/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-11-29T09:39:20-03:00",
+  "resumo": "O IHG Rewards, programa de fidelidade da rede de hotéis IHG, está oferecendo até 100% de bônus na compra de pontos para clientes selecionados. O bônus é válido para compras a partir de 5.000 pontos, com limite de até 300.000 pontos. A oferta é válida até 11 de dezembro. O post IHG Rewards oferece at",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "5.000 pontos ou 300.000 pontos"
+ },
+ {
+  "titulo": "Último dia para ganhar até 100.000 milhas bônus ao pedir o cartão LATAM Pass Itaú",
+  "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-100-000-milhas-bonus-ao-pedir-o-cartao-latam-pass-itau/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-11-29T14:43:22-03:00",
+  "resumo": "[Oferta] Último dia! O cartão LATAM Pass Itaú está oferecendo até 100.000 milhas bônus para quem atingir as metas de gastos nas três primeiras faturas. A promoção é válida até hoje (29) e é exclusiva para os cartões Mastercard Black e Platinum. O post Último dia para ganhar até 100.000 milhas bônus ",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "100.000 milhas"
+ },
+ {
   "titulo": "Pontos, milhas e viagens: participe do Bate-Papo PPV",
   "link": "https://pontospravoar.com/pontos-milhas-viagens-participe-bate-papo-ppv/",
   "fonte": "Pontos pra Voar",

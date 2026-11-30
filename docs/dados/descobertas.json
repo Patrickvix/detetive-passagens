@@ -4,38 +4,25 @@
    "aeroporto": "GIG",
    "cidade": "Rio de Janeiro",
    "pais": "Brasil",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 282,
-   "cia": "Gol",
+   "ida": "2027-02-01",
+   "volta": "2027-02-07",
+   "preco": 288,
+   "cia": "LATAM",
    "paradas": 0,
-   "pedido": "june",
+   "pedido": "next-6-months",
    "entrada": "livre",
    "destino": "RIO"
-  },
-  {
-   "aeroporto": "SSA",
-   "cidade": "Salvador",
-   "pais": "Brasil",
-   "ida": "2027-06-04",
-   "volta": "2027-06-10",
-   "preco": 634,
-   "cia": "Gol",
-   "paradas": 0,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "SSA"
   },
   {
    "aeroporto": "GIG",
    "cidade": "Rio de Janeiro",
    "pais": "Brasil",
-   "ida": "2027-07-25",
-   "volta": "2027-08-03",
-   "preco": 933,
+   "ida": "2027-09-19",
+   "volta": "2027-09-28",
+   "preco": 462,
    "cia": "LATAM",
    "paradas": 0,
-   "pedido": "july",
+   "pedido": "september",
    "entrada": "livre",
    "destino": "RIO"
   },
@@ -43,12 +30,25 @@
    "aeroporto": "SSA",
    "cidade": "Salvador",
    "pais": "Brasil",
-   "ida": "2027-07-25",
-   "volta": "2027-08-03",
-   "preco": 1556,
-   "cia": "LATAM",
-   "paradas": 1,
-   "pedido": "july",
+   "ida": "2027-04-22",
+   "volta": "2027-05-01",
+   "preco": 709,
+   "cia": "Gol",
+   "paradas": 0,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "SSA"
+  },
+  {
+   "aeroporto": "SSA",
+   "cidade": "Salvador",
+   "pais": "Brasil",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 1356,
+   "cia": "Gol",
+   "paradas": 0,
+   "pedido": "september",
    "entrada": "livre",
    "destino": "SSA"
   },
@@ -56,12 +56,12 @@
    "aeroporto": "AEP",
    "cidade": "Buenos Aires",
    "pais": "Argentina",
-   "ida": "2027-06-03",
-   "volta": "2027-06-11",
-   "preco": 2425,
+   "ida": "2027-04-08",
+   "volta": "2027-04-14",
+   "preco": 2346,
    "cia": "Gol",
    "paradas": 1,
-   "pedido": "june",
+   "pedido": "next-6-months",
    "entrada": "livre",
    "destino": "BUE"
   },
@@ -69,12 +69,12 @@
    "aeroporto": "AEP",
    "cidade": "Buenos Aires",
    "pais": "Argentina",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 2827,
-   "cia": "LATAM",
-   "paradas": 1,
-   "pedido": "july",
+   "ida": "2027-09-09",
+   "volta": "2027-09-17",
+   "preco": 2346,
+   "cia": "Gol",
+   "paradas": 2,
+   "pedido": "september",
    "entrada": "livre",
    "destino": "BUE"
   },
@@ -82,636 +82,454 @@
    "aeroporto": "LIM",
    "cidade": "Lima",
    "pais": "Peru",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 3285,
+   "ida": "2027-02-11",
+   "volta": "2027-02-20",
+   "preco": 2679,
    "cia": "LATAM",
    "paradas": 1,
-   "pedido": "june",
+   "pedido": "next-6-months",
    "entrada": "livre",
    "destino": "LIM"
-  },
-  {
-   "aeroporto": "ORD",
-   "cidade": "Chicago",
-   "pais": "Estados Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 3362,
-   "cia": "Avianca e Gol",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "ORD"
   },
   {
    "aeroporto": "LIM",
    "cidade": "Lima",
    "pais": "Peru",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 3487,
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 3175,
    "cia": "LATAM",
    "paradas": 1,
-   "pedido": "july",
+   "pedido": "september",
    "entrada": "livre",
    "destino": "LIM"
-  },
-  {
-   "aeroporto": "USH",
-   "cidade": "Ushuaia",
-   "pais": "Argentina",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 3793,
-   "cia": "Aerolineas Argentinas e Gol",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "USH"
-  },
-  {
-   "aeroporto": "FTE",
-   "cidade": "El Calafate",
-   "pais": "Argentina",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 3908,
-   "cia": "Aerolineas Argentinas e Gol",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "FTE"
-  },
-  {
-   "aeroporto": "FTE",
-   "cidade": "El Calafate",
-   "pais": "Argentina",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 3913,
-   "cia": "Aerolineas Argentinas e Gol",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "FTE"
-  },
-  {
-   "aeroporto": "USH",
-   "cidade": "Ushuaia",
-   "pais": "Argentina",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 4196,
-   "cia": "Aerolineas Argentinas e Gol",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "USH"
-  },
-  {
-   "aeroporto": "JNB",
-   "cidade": "Johanesburgo",
-   "pais": "África do Sul",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 4259,
-   "cia": "LATAM",
-   "paradas": 1,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "JNB"
-  },
-  {
-   "aeroporto": "YUL",
-   "cidade": "Montreal",
-   "pais": "Canadá",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 4760,
-   "cia": "Avianca e Gol",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "YUL"
-  },
-  {
-   "aeroporto": "JNB",
-   "cidade": "Johanesburgo",
-   "pais": "África do Sul",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 4839,
-   "cia": "LATAM",
-   "paradas": 1,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "JNB"
   },
   {
    "aeroporto": "ORD",
    "cidade": "Chicago",
    "pais": "Estados Unidos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 4885,
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 3250,
    "cia": "Avianca e Gol",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "september",
    "entrada": "visto",
    "destino": "ORD"
   },
   {
-   "aeroporto": "LIS",
-   "cidade": "Lisboa",
-   "pais": "Portugal",
-   "ida": "2027-06-11",
-   "volta": "2027-06-18",
-   "preco": 5137,
-   "cia": "LATAM",
-   "paradas": 1,
-   "pedido": "june",
+   "aeroporto": "USH",
+   "cidade": "Ushuaia",
+   "pais": "Argentina",
+   "ida": "2027-01-29",
+   "volta": "2027-02-04",
+   "preco": 3443,
+   "cia": "Gol",
+   "paradas": 2,
+   "pedido": "next-6-months",
    "entrada": "livre",
-   "destino": "LIS"
+   "destino": "USH"
   },
   {
-   "aeroporto": "MIA",
-   "cidade": "Miami",
+   "aeroporto": "ORD",
+   "cidade": "Chicago",
    "pais": "Estados Unidos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-08",
-   "preco": 5234,
-   "cia": "LATAM",
-   "paradas": 1,
-   "pedido": "july",
-   "entrada": "visto",
-   "destino": "MIA"
-  },
-  {
-   "aeroporto": "MIA",
-   "cidade": "Miami",
-   "pais": "Estados Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-10",
-   "preco": 5475,
-   "cia": "LATAM",
-   "paradas": 1,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "MIA"
-  },
-  {
-   "aeroporto": "JFK",
-   "cidade": "Nova Iorque",
-   "pais": "Estados Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 5533,
-   "cia": "American e Gol",
-   "paradas": 1,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "JFK"
-  },
-  {
-   "aeroporto": "IPC",
-   "cidade": "Ilha de Páscoa",
-   "pais": "Chile",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 5622,
-   "cia": "LATAM",
-   "paradas": 3,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "IPC"
-  },
-  {
-   "aeroporto": "FCO",
-   "cidade": "Roma",
-   "pais": "Itália",
-   "ida": "2027-06-13",
-   "volta": "2027-06-22",
-   "preco": 5634,
-   "cia": "LATAM",
-   "paradas": 1,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "ROM"
-  },
-  {
-   "aeroporto": "GPS",
-   "cidade": "Ilha de Baltra",
-   "pais": "Equador",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 5657,
-   "cia": "LATAM",
-   "paradas": 3,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "GPS"
-  },
-  {
-   "aeroporto": "DCA",
-   "cidade": "Washington, D.C.",
-   "pais": "Estados Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 5734,
+   "ida": "2027-01-17",
+   "volta": "2027-01-24",
+   "preco": 3643,
    "cia": "Avianca e Gol",
    "paradas": 2,
-   "pedido": "june",
+   "pedido": "next-6-months",
    "entrada": "visto",
-   "destino": "DCA"
+   "destino": "ORD"
   },
   {
-   "aeroporto": "GPS",
-   "cidade": "Ilha de Baltra",
-   "pais": "Equador",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 5738,
-   "cia": "LATAM",
-   "paradas": 3,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "GPS"
-  },
-  {
-   "aeroporto": "AMS",
-   "cidade": "Amsterdã",
-   "pais": "Países Baixos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 5900,
-   "cia": "LATAM",
-   "paradas": 1,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "AMS"
-  },
-  {
-   "aeroporto": "CPT",
-   "cidade": "Cidade do Cabo",
-   "pais": "África do Sul",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 6005,
-   "cia": "Airlink, LATAM e South African",
+   "aeroporto": "USH",
+   "cidade": "Ushuaia",
+   "pais": "Argentina",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 3666,
+   "cia": "Aerolineas Argentinas e Gol",
    "paradas": 2,
-   "pedido": "june",
+   "pedido": "september",
    "entrada": "livre",
-   "destino": "CPT"
+   "destino": "USH"
   },
   {
-   "aeroporto": "CDG",
-   "cidade": "Paris",
-   "pais": "França",
-   "ida": "2027-06-05",
-   "volta": "2027-06-12",
-   "preco": 6070,
-   "cia": "LATAM e Tap Air Portugal",
+   "aeroporto": "FTE",
+   "cidade": "El Calafate",
+   "pais": "Argentina",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 3666,
+   "cia": "Aerolineas Argentinas e Gol",
    "paradas": 2,
-   "pedido": "june",
+   "pedido": "september",
    "entrada": "livre",
-   "destino": "PAR"
+   "destino": "FTE"
   },
   {
-   "aeroporto": "IPC",
-   "cidade": "Ilha de Páscoa",
-   "pais": "Chile",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 6111,
-   "cia": "LATAM",
+   "aeroporto": "FTE",
+   "cidade": "El Calafate",
+   "pais": "Argentina",
+   "ida": "2026-12-11",
+   "volta": "2026-12-17",
+   "preco": 3873,
+   "cia": "Gol",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "next-6-months",
    "entrada": "livre",
-   "destino": "IPC"
+   "destino": "FTE"
   },
   {
-   "aeroporto": "LHR",
-   "cidade": "Londres",
-   "pais": "Reino Unido",
-   "ida": "2027-06-10",
-   "volta": "2027-06-17",
-   "preco": 6137,
-   "cia": "Gol e KLM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "online",
-   "destino": "LON"
-  },
-  {
-   "aeroporto": "SAN",
-   "cidade": "San Diego",
+   "aeroporto": "MIA",
+   "cidade": "Miami",
    "pais": "Estados Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 6232,
-   "cia": "Air Canada e Gol",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 4391,
+   "cia": "Avianca e Gol",
    "paradas": 2,
-   "pedido": "june",
+   "pedido": "september",
    "entrada": "visto",
-   "destino": "SAN"
+   "destino": "MIA"
+  },
+  {
+   "aeroporto": "MIA",
+   "cidade": "Miami",
+   "pais": "Estados Unidos",
+   "ida": "2027-02-18",
+   "volta": "2027-02-25",
+   "preco": 4452,
+   "cia": "LATAM",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "visto",
+   "destino": "MIA"
   },
   {
    "aeroporto": "FCO",
    "cidade": "Roma",
    "pais": "Itália",
-   "ida": "2027-07-01",
-   "volta": "2027-07-09",
-   "preco": 6401,
-   "cia": "LATAM e Tap Air Portugal",
+   "ida": "2027-02-25",
+   "volta": "2027-03-05",
+   "preco": 4455,
+   "cia": "Gol e KLM",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "next-6-months",
    "entrada": "livre",
    "destino": "ROM"
-  },
-  {
-   "aeroporto": "JFK",
-   "cidade": "Nova Iorque",
-   "pais": "Estados Unidos",
-   "ida": "2027-07-29",
-   "volta": "2027-08-07",
-   "preco": 6561,
-   "cia": "American e Gol",
-   "paradas": 1,
-   "pedido": "july",
-   "entrada": "visto",
-   "destino": "JFK"
   },
   {
    "aeroporto": "YYZ",
    "cidade": "Toronto",
    "pais": "Canadá",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 6705,
-   "cia": "Air Canada, Gol, LATAM e United",
+   "ida": "2027-02-18",
+   "volta": "2027-02-24",
+   "preco": 4482,
+   "cia": "Delta, Gol e LATAM",
    "paradas": 2,
-   "pedido": "june",
+   "pedido": "next-6-months",
    "entrada": "visto",
    "destino": "YYZ"
-  },
-  {
-   "aeroporto": "CDG",
-   "cidade": "Paris",
-   "pais": "França",
-   "ida": "2027-07-03",
-   "volta": "2027-07-09",
-   "preco": 6747,
-   "cia": "LATAM e Tap Air Portugal",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "PAR"
-  },
-  {
-   "aeroporto": "MAD",
-   "cidade": "Madrid",
-   "pais": "Espanha",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 6803,
-   "cia": "Gol e Air Europa",
-   "paradas": 1,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "MAD"
-  },
-  {
-   "aeroporto": "BOS",
-   "cidade": "Boston",
-   "pais": "Estados Unidos",
-   "ida": "2027-06-27",
-   "volta": "2027-07-06",
-   "preco": 6807,
-   "cia": "American e Gol",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "BOS"
   },
   {
    "aeroporto": "LIS",
    "cidade": "Lisboa",
    "pais": "Portugal",
-   "ida": "2027-07-01",
-   "volta": "2027-07-08",
-   "preco": 6815,
-   "cia": "LATAM e Tap Air Portugal",
-   "paradas": 2,
-   "pedido": "july",
+   "ida": "2027-03-08",
+   "volta": "2027-03-15",
+   "preco": 4633,
+   "cia": "LATAM",
+   "paradas": 1,
+   "pedido": "next-6-months",
    "entrada": "livre",
    "destino": "LIS"
   },
   {
-   "aeroporto": "BOS",
-   "cidade": "Boston",
-   "pais": "Estados Unidos",
-   "ida": "2027-07-31",
-   "volta": "2027-08-08",
-   "preco": 6996,
-   "cia": "American e Gol",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "visto",
-   "destino": "BOS"
-  },
-  {
-   "aeroporto": "CPT",
-   "cidade": "Cidade do Cabo",
+   "aeroporto": "JNB",
+   "cidade": "Johanesburgo",
    "pais": "África do Sul",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 7094,
-   "cia": "LATAM e South African",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "CPT"
-  },
-  {
-   "aeroporto": "SEA",
-   "cidade": "Seattle",
-   "pais": "Estados Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 7202,
-   "cia": "Delta e LATAM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "SEA"
-  },
-  {
-   "aeroporto": "VCE",
-   "cidade": "Veneza",
-   "pais": "Itália",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 7206,
-   "cia": "Air France e Gol",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "VCE"
-  },
-  {
-   "aeroporto": "DXB",
-   "cidade": "Dubai",
-   "pais": "Emirados Árabes Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 7219,
-   "cia": "Emirates e Gol",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 4678,
+   "cia": "LATAM",
    "paradas": 1,
-   "pedido": "june",
+   "pedido": "september",
    "entrada": "livre",
-   "destino": "DXB"
+   "destino": "JNB"
   },
   {
-   "aeroporto": "DCA",
-   "cidade": "Washington, D.C.",
-   "pais": "Estados Unidos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 7271,
-   "cia": "Delta e LATAM",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "visto",
-   "destino": "DCA"
+   "aeroporto": "IPC",
+   "cidade": "Ilha de Páscoa",
+   "pais": "Chile",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 4719,
+   "cia": "LATAM",
+   "paradas": 3,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "IPC"
+  },
+  {
+   "aeroporto": "GPS",
+   "cidade": "Ilha de Baltra",
+   "pais": "Equador",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 4777,
+   "cia": "LATAM",
+   "paradas": 3,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "GPS"
+  },
+  {
+   "aeroporto": "GPS",
+   "cidade": "Ilha de Baltra",
+   "pais": "Equador",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 4855,
+   "cia": "LATAM",
+   "paradas": 3,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "GPS"
+  },
+  {
+   "aeroporto": "JNB",
+   "cidade": "Johanesburgo",
+   "pais": "África do Sul",
+   "ida": "2026-12-12",
+   "volta": "2026-12-18",
+   "preco": 4900,
+   "cia": "LATAM",
+   "paradas": 1,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "JNB"
   },
   {
    "aeroporto": "BCN",
    "cidade": "Barcelona",
    "pais": "Espanha",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 7368,
-   "cia": "Azul, LATAM e Tap Air Portugal",
+   "ida": "2027-02-22",
+   "volta": "2027-03-02",
+   "preco": 5021,
+   "cia": "Air France, Gol, KLM e LATAM",
    "paradas": 2,
-   "pedido": "june",
+   "pedido": "next-6-months",
    "entrada": "livre",
    "destino": "BCN"
-  },
-  {
-   "aeroporto": "DXB",
-   "cidade": "Dubai",
-   "pais": "Emirados Árabes Unidos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 7484,
-   "cia": "Emirates e Gol",
-   "paradas": 1,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "DXB"
-  },
-  {
-   "aeroporto": "FLR",
-   "cidade": "Florença",
-   "pais": "Itália",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 7503,
-   "cia": "Air France e Gol",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "FLR"
-  },
-  {
-   "aeroporto": "LHR",
-   "cidade": "Londres",
-   "pais": "Reino Unido",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 7520,
-   "cia": "LATAM e Tap Air Portugal",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "online",
-   "destino": "LON"
-  },
-  {
-   "aeroporto": "DUB",
-   "cidade": "Dublin",
-   "pais": "Irlanda",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 7573,
-   "cia": "British Airways e LATAM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "DUB"
-  },
-  {
-   "aeroporto": "VIE",
-   "cidade": "Viena",
-   "pais": "Áustria",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 7626,
-   "cia": "Gol e KLM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "VIE"
-  },
-  {
-   "aeroporto": "BER",
-   "cidade": "Berlim",
-   "pais": "Alemanha",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 7650,
-   "cia": "Air France, Gol e KLM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "BER"
   },
   {
    "aeroporto": "AMS",
    "cidade": "Amsterdã",
    "pais": "Países Baixos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 7666,
-   "cia": "Air France, Gol e KLM",
-   "paradas": 2,
-   "pedido": "july",
+   "ida": "2027-02-25",
+   "volta": "2027-03-05",
+   "preco": 5034,
+   "cia": "Gol e KLM",
+   "paradas": 1,
+   "pedido": "next-6-months",
    "entrada": "livre",
    "destino": "AMS"
+  },
+  {
+   "aeroporto": "LIS",
+   "cidade": "Lisboa",
+   "pais": "Portugal",
+   "ida": "2027-09-20",
+   "volta": "2027-09-26",
+   "preco": 5298,
+   "cia": "LATAM",
+   "paradas": 1,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "LIS"
+  },
+  {
+   "aeroporto": "CDG",
+   "cidade": "Paris",
+   "pais": "França",
+   "ida": "2027-03-07",
+   "volta": "2027-03-14",
+   "preco": 5334,
+   "cia": "LATAM",
+   "paradas": 1,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "PAR"
+  },
+  {
+   "aeroporto": "JFK",
+   "cidade": "Nova Iorque",
+   "pais": "Estados Unidos",
+   "ida": "2027-02-07",
+   "volta": "2027-02-15",
+   "preco": 5339,
+   "cia": "American e Gol",
+   "paradas": 1,
+   "pedido": "next-6-months",
+   "entrada": "visto",
+   "destino": "JFK"
+  },
+  {
+   "aeroporto": "JFK",
+   "cidade": "Nova Iorque",
+   "pais": "Estados Unidos",
+   "ida": "2027-09-10",
+   "volta": "2027-09-16",
+   "preco": 5339,
+   "cia": "Gol",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "JFK"
   },
   {
    "aeroporto": "YUL",
    "cidade": "Montreal",
    "pais": "Canadá",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 7678,
-   "cia": "Avianca e Gol",
+   "ida": "2026-12-07",
+   "volta": "2026-12-13",
+   "preco": 5357,
+   "cia": "Avianca, Delta, Gol e LATAM",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "next-6-months",
    "entrada": "visto",
    "destino": "YUL"
+  },
+  {
+   "aeroporto": "DXB",
+   "cidade": "Dubai",
+   "pais": "Emirados Árabes Unidos",
+   "ida": "2027-03-25",
+   "volta": "2027-04-01",
+   "preco": 5378,
+   "cia": "LATAM e Qatar Airways",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "DXB"
+  },
+  {
+   "aeroporto": "MAD",
+   "cidade": "Madrid",
+   "pais": "Espanha",
+   "ida": "2027-02-22",
+   "volta": "2027-03-01",
+   "preco": 5382,
+   "cia": "Air France e Gol",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "MAD"
+  },
+  {
+   "aeroporto": "YYZ",
+   "cidade": "Toronto",
+   "pais": "Canadá",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 5591,
+   "cia": "Avianca e Gol",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "YYZ"
+  },
+  {
+   "aeroporto": "VCE",
+   "cidade": "Veneza",
+   "pais": "Itália",
+   "ida": "2027-02-11",
+   "volta": "2027-02-17",
+   "preco": 5603,
+   "cia": "Gol e Air Europa",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "VCE"
+  },
+  {
+   "aeroporto": "DCA",
+   "cidade": "Washington, D.C.",
+   "pais": "Estados Unidos",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 5639,
+   "cia": "Avianca e Gol",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "DCA"
+  },
+  {
+   "aeroporto": "YUL",
+   "cidade": "Montreal",
+   "pais": "Canadá",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 5661,
+   "cia": "Avianca e Gol",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "YUL"
+  },
+  {
+   "aeroporto": "LHR",
+   "cidade": "Londres",
+   "pais": "Reino Unido",
+   "ida": "2027-02-08",
+   "volta": "2027-02-17",
+   "preco": 5694,
+   "cia": "LATAM e Tap Air Portugal",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "online",
+   "destino": "LON"
+  },
+  {
+   "aeroporto": "BOS",
+   "cidade": "Boston",
+   "pais": "Estados Unidos",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 5747,
+   "cia": "American e Gol",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "BOS"
+  },
+  {
+   "aeroporto": "ATH",
+   "cidade": "Atenas",
+   "pais": "Grécia",
+   "ida": "2027-02-07",
+   "volta": "2027-02-16",
+   "preco": 5755,
+   "cia": "Gol e KLM",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "ATH"
   },
   {
    "aeroporto": "DUB",
    "cidade": "Dublin",
    "pais": "Irlanda",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 8067,
-   "cia": "Gol e KLM",
+   "ida": "2027-02-07",
+   "volta": "2027-02-15",
+   "preco": 5764,
+   "cia": "Gol, KLM e LATAM",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "next-6-months",
    "entrada": "livre",
    "destino": "DUB"
   },
@@ -719,597 +537,701 @@
    "aeroporto": "LAX",
    "cidade": "Los Angeles",
    "pais": "Estados Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 8093,
-   "cia": "Gol e United",
+   "ida": "2027-02-11",
+   "volta": "2027-02-18",
+   "preco": 5791,
+   "cia": "Delta e LATAM",
    "paradas": 2,
-   "pedido": "june",
+   "pedido": "next-6-months",
    "entrada": "visto",
    "destino": "LAX"
   },
   {
-   "aeroporto": "CPH",
-   "cidade": "Copenhague",
-   "pais": "Dinamarca",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 8130,
-   "cia": "Air France, Gol e KLM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "CPH"
-  },
-  {
-   "aeroporto": "MLA",
-   "cidade": "Malta",
-   "pais": "Malta",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 8148,
-   "cia": "Air France, Gol, KLM e KM Malta Airlines",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "MLA"
-  },
-  {
-   "aeroporto": "EDI",
-   "cidade": "Edimburgo",
-   "pais": "Reino Unido",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 8202,
-   "cia": "Gol e KLM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "online",
-   "destino": "LON"
-  },
-  {
-   "aeroporto": "MSY",
-   "cidade": "Nova Orleans",
+   "aeroporto": "DCA",
+   "cidade": "Washington, D.C.",
    "pais": "Estados Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 8208,
-   "cia": "Delta e LATAM",
+   "ida": "2027-01-22",
+   "volta": "2027-01-28",
+   "preco": 5876,
+   "cia": "Avianca e Gol",
    "paradas": 2,
-   "pedido": "june",
+   "pedido": "next-6-months",
    "entrada": "visto",
-   "destino": "MSY"
+   "destino": "DCA"
   },
   {
-   "aeroporto": "BCN",
-   "cidade": "Barcelona",
-   "pais": "Espanha",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 8237,
+   "aeroporto": "CDG",
+   "cidade": "Paris",
+   "pais": "França",
+   "ida": "2027-09-27",
+   "volta": "2027-10-06",
+   "preco": 5906,
+   "cia": "LATAM e Tap Air Portugal",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "PAR"
+  },
+  {
+   "aeroporto": "CPT",
+   "cidade": "Cidade do Cabo",
+   "pais": "África do Sul",
+   "ida": "2027-01-22",
+   "volta": "2027-01-28",
+   "preco": 5958,
    "cia": "LATAM",
    "paradas": 1,
-   "pedido": "july",
+   "pedido": "next-6-months",
    "entrada": "livre",
-   "destino": "BCN"
+   "destino": "CPT"
   },
   {
-   "aeroporto": "PRG",
-   "cidade": "Praga",
-   "pais": "Tchéquia",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 8244,
-   "cia": "Air France, Gol e KLM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "PRG"
-  },
-  {
-   "aeroporto": "FLR",
-   "cidade": "Florença",
-   "pais": "Itália",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 8262,
-   "cia": "Air France, Gol e KLM",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "FLR"
-  },
-  {
-   "aeroporto": "MAD",
-   "cidade": "Madrid",
-   "pais": "Espanha",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 8262,
-   "cia": "Iberia e LATAM",
+   "aeroporto": "AMS",
+   "cidade": "Amsterdã",
+   "pais": "Países Baixos",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 6030,
+   "cia": "LATAM",
    "paradas": 1,
-   "pedido": "july",
+   "pedido": "september",
    "entrada": "livre",
-   "destino": "MAD"
-  },
-  {
-   "aeroporto": "VCE",
-   "cidade": "Veneza",
-   "pais": "Itália",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 8274,
-   "cia": "Air France e Gol",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "VCE"
+   "destino": "AMS"
   },
   {
    "aeroporto": "BER",
    "cidade": "Berlim",
    "pais": "Alemanha",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 8312,
-   "cia": "Azul e Tap Air Portugal",
+   "ida": "2026-12-06",
+   "volta": "2026-12-13",
+   "preco": 6188,
+   "cia": "Air France, Gol e KLM",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "next-6-months",
    "entrada": "livre",
    "destino": "BER"
-  },
-  {
-   "aeroporto": "LAS",
-   "cidade": "Las Vegas",
-   "pais": "Estados Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 8368,
-   "cia": "Gol e United",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "LAS"
-  },
-  {
-   "aeroporto": "VIE",
-   "cidade": "Viena",
-   "pais": "Áustria",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 8391,
-   "cia": "Gol e KLM",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "VIE"
-  },
-  {
-   "aeroporto": "NQZ",
-   "cidade": "Astana",
-   "pais": "Cazaquistão",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 8400,
-   "cia": "Air Astana, LATAM e Lufthansa",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "conferir",
-   "destino": "NQZ"
   },
   {
    "aeroporto": "SAN",
    "cidade": "San Diego",
    "pais": "Estados Unidos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 8466,
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 6290,
    "cia": "Alaska, Delta e LATAM",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "september",
    "entrada": "visto",
    "destino": "SAN"
   },
   {
-   "aeroporto": "SFO",
-   "cidade": "São Francisco",
-   "pais": "Estados Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 8472,
-   "cia": "Air Canada e Gol",
+   "aeroporto": "BCN",
+   "cidade": "Barcelona",
+   "pais": "Espanha",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 6669,
+   "cia": "Gol, LATAM e Tap Air Portugal",
    "paradas": 2,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "SFO"
-  },
-  {
-   "aeroporto": "MLA",
-   "cidade": "Malta",
-   "pais": "Malta",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 8551,
-   "cia": "Air France, Gol e KM Malta Airlines",
-   "paradas": 2,
-   "pedido": "july",
+   "pedido": "september",
    "entrada": "livre",
-   "destino": "MLA"
-  },
-  {
-   "aeroporto": "SAW",
-   "cidade": "Istambul",
-   "pais": "Turquia",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 8582,
-   "cia": "Gol, KLM e Pegasus",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "IST"
-  },
-  {
-   "aeroporto": "MEL",
-   "cidade": "Melbourne",
-   "pais": "Austrália",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 8624,
-   "cia": "LATAM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "MEL"
-  },
-  {
-   "aeroporto": "MEL",
-   "cidade": "Melbourne",
-   "pais": "Austrália",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 8624,
-   "cia": "LATAM",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "visto",
-   "destino": "MEL"
-  },
-  {
-   "aeroporto": "BUD",
-   "cidade": "Budapeste",
-   "pais": "Hungria",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 8750,
-   "cia": "Air France, Gol e KLM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "BUD"
-  },
-  {
-   "aeroporto": "ATH",
-   "cidade": "Atenas",
-   "pais": "Grécia",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 8755,
-   "cia": "Air France e Gol",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "ATH"
-  },
-  {
-   "aeroporto": "BOM",
-   "cidade": "Mumbai",
-   "pais": "Índia",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 8799,
-   "cia": "British Airways e LATAM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "conferir",
-   "destino": "BOM"
-  },
-  {
-   "aeroporto": "PRG",
-   "cidade": "Praga",
-   "pais": "Tchéquia",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 8957,
-   "cia": "Gol e KLM",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "PRG"
-  },
-  {
-   "aeroporto": "SAW",
-   "cidade": "Istambul",
-   "pais": "Turquia",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 9215,
-   "cia": "Gol, KLM e Pegasus",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "IST"
-  },
-  {
-   "aeroporto": "CPH",
-   "cidade": "Copenhague",
-   "pais": "Dinamarca",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 9263,
-   "cia": "Azul, Gol e Tap Air Portugal",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "CPH"
-  },
-  {
-   "aeroporto": "YVR",
-   "cidade": "Vancouver",
-   "pais": "Canadá",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 9330,
-   "cia": "Air Canada, Gol e United",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "YVR"
-  },
-  {
-   "aeroporto": "LAX",
-   "cidade": "Los Angeles",
-   "pais": "Estados Unidos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 9359,
-   "cia": "LATAM",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "visto",
-   "destino": "LAX"
-  },
-  {
-   "aeroporto": "EDI",
-   "cidade": "Edimburgo",
-   "pais": "Reino Unido",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 9409,
-   "cia": "Gol e KLM",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "online",
-   "destino": "LON"
-  },
-  {
-   "aeroporto": "SYD",
-   "cidade": "Sydney",
-   "pais": "Austrália",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 9415,
-   "cia": "LATAM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "SYD"
-  },
-  {
-   "aeroporto": "SYD",
-   "cidade": "Sydney",
-   "pais": "Austrália",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 9415,
-   "cia": "LATAM",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "visto",
-   "destino": "SYD"
+   "destino": "BCN"
   },
   {
    "aeroporto": "LAS",
    "cidade": "Las Vegas",
    "pais": "Estados Unidos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 9471,
-   "cia": "Gol e United",
+   "ida": "2027-02-21",
+   "volta": "2027-02-28",
+   "preco": 6706,
+   "cia": "Delta e LATAM",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "next-6-months",
    "entrada": "visto",
    "destino": "LAS"
   },
   {
-   "aeroporto": "ATH",
-   "cidade": "Atenas",
-   "pais": "Grécia",
-   "ida": "2027-07-11",
-   "volta": "2027-07-19",
-   "preco": 9600,
-   "cia": "LATAM e Lufthansa",
+   "aeroporto": "CPT",
+   "cidade": "Cidade do Cabo",
+   "pais": "África do Sul",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 6721,
+   "cia": "LATAM e South African",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "september",
    "entrada": "livre",
-   "destino": "ATH"
+   "destino": "CPT"
   },
   {
-   "aeroporto": "MSY",
-   "cidade": "Nova Orleans",
+   "aeroporto": "BOS",
+   "cidade": "Boston",
    "pais": "Estados Unidos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 9633,
-   "cia": "Gol e United",
+   "ida": "2027-03-29",
+   "volta": "2027-04-06",
+   "preco": 6767,
+   "cia": "Air Canada, Gol e United",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "next-6-months",
    "entrada": "visto",
-   "destino": "MSY"
+   "destino": "BOS"
+  },
+  {
+   "aeroporto": "EDI",
+   "cidade": "Edimburgo",
+   "pais": "Reino Unido",
+   "ida": "2026-12-24",
+   "volta": "2026-12-31",
+   "preco": 6874,
+   "cia": "LATAM e Lufthansa",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "online",
+   "destino": "LON"
+  },
+  {
+   "aeroporto": "MAD",
+   "cidade": "Madrid",
+   "pais": "Espanha",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 6897,
+   "cia": "Gol, LATAM e Tap Air Portugal",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "MAD"
   },
   {
    "aeroporto": "SEA",
    "cidade": "Seattle",
    "pais": "Estados Unidos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 9638,
-   "cia": "Alaska e LATAM",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 6955,
+   "cia": "Delta e LATAM",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "september",
    "entrada": "visto",
    "destino": "SEA"
   },
   {
-   "aeroporto": "YQB",
-   "cidade": "Quebec",
-   "pais": "Canadá",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 9893,
-   "cia": "Air Canada e LATAM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "YQB"
-  },
-  {
-   "aeroporto": "ZQN",
-   "cidade": "Queenstown",
-   "pais": "Nova Zelândia",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 9904,
-   "cia": "LATAM, Air New Zealand e Qantas",
-   "paradas": 3,
-   "pedido": "july",
-   "entrada": "conferir",
-   "destino": "ZQN"
-  },
-  {
-   "aeroporto": "BUD",
-   "cidade": "Budapeste",
-   "pais": "Hungria",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 9997,
-   "cia": "Air France, Gol e KLM",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "BUD"
-  },
-  {
-   "aeroporto": "SEZ",
-   "cidade": "Ilha de Mahé",
-   "pais": "Seicheles",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 10176,
-   "cia": "Emirates e Gol",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "conferir",
-   "destino": "SEZ"
-  },
-  {
-   "aeroporto": "YYZ",
-   "cidade": "Toronto",
-   "pais": "Canadá",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 10183,
-   "cia": "Air Canada e LATAM",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "visto",
-   "destino": "YYZ"
-  },
-  {
-   "aeroporto": "YQB",
-   "cidade": "Quebec",
-   "pais": "Canadá",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 10237,
-   "cia": "Air Canada e LATAM",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "visto",
-   "destino": "YQB"
-  },
-  {
-   "aeroporto": "BKK",
-   "cidade": "Bangkok",
-   "pais": "Tailândia",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 10352,
-   "cia": "British Airways e LATAM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "conferir",
-   "destino": "BKK"
-  },
-  {
-   "aeroporto": "SFO",
-   "cidade": "São Francisco",
+   "aeroporto": "SAN",
+   "cidade": "San Diego",
    "pais": "Estados Unidos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 10365,
-   "cia": "Aeromexico e LATAM",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 7033,
+   "cia": "Alaska, Delta e LATAM",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "next-6-months",
    "entrada": "visto",
-   "destino": "SFO"
+   "destino": "SAN"
+  },
+  {
+   "aeroporto": "MLA",
+   "cidade": "Malta",
+   "pais": "Malta",
+   "ida": "2026-12-06",
+   "volta": "2026-12-13",
+   "preco": 7102,
+   "cia": "Air France, KLM, KM Malta Airlines e LATAM",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "MLA"
+  },
+  {
+   "aeroporto": "VIE",
+   "cidade": "Viena",
+   "pais": "Áustria",
+   "ida": "2027-09-05",
+   "volta": "2027-09-13",
+   "preco": 7139,
+   "cia": "Iberia, LATAM e Austrian",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "VIE"
+  },
+  {
+   "aeroporto": "DXB",
+   "cidade": "Dubai",
+   "pais": "Emirados Árabes Unidos",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 7230,
+   "cia": "Emirates e Gol",
+   "paradas": 1,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "DXB"
+  },
+  {
+   "aeroporto": "YQB",
+   "cidade": "Quebec",
+   "pais": "Canadá",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 7246,
+   "cia": "Air Canada e LATAM",
+   "paradas": 3,
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "YQB"
   },
   {
    "aeroporto": "YVR",
    "cidade": "Vancouver",
    "pais": "Canadá",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 10500,
-   "cia": "Air Canada e LATAM",
+   "ida": "2026-12-05",
+   "volta": "2026-12-11",
+   "preco": 7262,
+   "cia": "Gol e United",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "next-6-months",
    "entrada": "visto",
    "destino": "YVR"
   },
   {
-   "aeroporto": "CGK",
-   "cidade": "Jacarta",
-   "pais": "Indonésia",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 10543,
-   "cia": "Emirates e Gol",
+   "aeroporto": "VIE",
+   "cidade": "Viena",
+   "pais": "Áustria",
+   "ida": "2026-12-06",
+   "volta": "2026-12-13",
+   "preco": 7262,
+   "cia": "Gol, KLM e LATAM",
    "paradas": 2,
-   "pedido": "june",
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "VIE"
+  },
+  {
+   "aeroporto": "FLR",
+   "cidade": "Florença",
+   "pais": "Itália",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 7325,
+   "cia": "Air France e Gol",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "FLR"
+  },
+  {
+   "aeroporto": "DUB",
+   "cidade": "Dublin",
+   "pais": "Irlanda",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 7407,
+   "cia": "British Airways e LATAM",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "DUB"
+  },
+  {
+   "aeroporto": "BER",
+   "cidade": "Berlim",
+   "pais": "Alemanha",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 7409,
+   "cia": "LATAM e Tap Air Portugal",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "BER"
+  },
+  {
+   "aeroporto": "FCO",
+   "cidade": "Roma",
+   "pais": "Itália",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 7464,
+   "cia": "Azul, LATAM e Tap Air Portugal",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "ROM"
+  },
+  {
+   "aeroporto": "YQB",
+   "cidade": "Quebec",
+   "pais": "Canadá",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 7474,
+   "cia": "Air Canada e LATAM",
+   "paradas": 3,
+   "pedido": "next-6-months",
+   "entrada": "visto",
+   "destino": "YQB"
+  },
+  {
+   "aeroporto": "SEA",
+   "cidade": "Seattle",
+   "pais": "Estados Unidos",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 7498,
+   "cia": "Delta e LATAM",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "visto",
+   "destino": "SEA"
+  },
+  {
+   "aeroporto": "LHR",
+   "cidade": "Londres",
+   "pais": "Reino Unido",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 7518,
+   "cia": "Gol, LATAM e Tap Air Portugal",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "online",
+   "destino": "LON"
+  },
+  {
+   "aeroporto": "PRG",
+   "cidade": "Praga",
+   "pais": "Tchéquia",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 7856,
+   "cia": "Gol e Tap Air Portugal",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "PRG"
+  },
+  {
+   "aeroporto": "MSY",
+   "cidade": "Nova Orleans",
+   "pais": "Estados Unidos",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 7925,
+   "cia": "Delta e LATAM",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "MSY"
+  },
+  {
+   "aeroporto": "VCE",
+   "cidade": "Veneza",
+   "pais": "Itália",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 7951,
+   "cia": "LATAM e Tap Air Portugal",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "VCE"
+  },
+  {
+   "aeroporto": "CPH",
+   "cidade": "Copenhague",
+   "pais": "Dinamarca",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 7958,
+   "cia": "Air Canada e Gol",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "CPH"
+  },
+  {
+   "aeroporto": "SAW",
+   "cidade": "Istambul",
+   "pais": "Turquia",
+   "ida": "2027-03-07",
+   "volta": "2027-03-16",
+   "preco": 7964,
+   "cia": "LATAM e Lufthansa",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "IST"
+  },
+  {
+   "aeroporto": "MLA",
+   "cidade": "Malta",
+   "pais": "Malta",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 7994,
+   "cia": "Air France, Gol, KLM e KM Malta Airlines",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "MLA"
+  },
+  {
+   "aeroporto": "SFO",
+   "cidade": "São Francisco",
+   "pais": "Estados Unidos",
+   "ida": "2027-02-15",
+   "volta": "2027-02-21",
+   "preco": 8012,
+   "cia": "Air Canada e Gol",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "visto",
+   "destino": "SFO"
+  },
+  {
+   "aeroporto": "LAS",
+   "cidade": "Las Vegas",
+   "pais": "Estados Unidos",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 8028,
+   "cia": "Delta e LATAM",
+   "paradas": 3,
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "LAS"
+  },
+  {
+   "aeroporto": "SAW",
+   "cidade": "Istambul",
+   "pais": "Turquia",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 8088,
+   "cia": "LATAM e Qatar Airways",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "IST"
+  },
+  {
+   "aeroporto": "LAX",
+   "cidade": "Los Angeles",
+   "pais": "Estados Unidos",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 8142,
+   "cia": "Gol e United",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "LAX"
+  },
+  {
+   "aeroporto": "ATH",
+   "cidade": "Atenas",
+   "pais": "Grécia",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 8231,
+   "cia": "Iberia e LATAM",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "ATH"
+  },
+  {
+   "aeroporto": "FLR",
+   "cidade": "Florença",
+   "pais": "Itália",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 8238,
+   "cia": "LATAM e Tap Air Portugal",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "FLR"
+  },
+  {
+   "aeroporto": "SFO",
+   "cidade": "São Francisco",
+   "pais": "Estados Unidos",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 8507,
+   "cia": "Delta e LATAM",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "SFO"
+  },
+  {
+   "aeroporto": "CPH",
+   "cidade": "Copenhague",
+   "pais": "Dinamarca",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 8539,
+   "cia": "LATAM e Lufthansa",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "CPH"
+  },
+  {
+   "aeroporto": "BUD",
+   "cidade": "Budapeste",
+   "pais": "Hungria",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 8674,
+   "cia": "LATAM e Turkish Airlines",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "BUD"
+  },
+  {
+   "aeroporto": "YVR",
+   "cidade": "Vancouver",
+   "pais": "Canadá",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 8848,
+   "cia": "Air Canada e LATAM",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "YVR"
+  },
+  {
+   "aeroporto": "BOM",
+   "cidade": "Mumbai",
+   "pais": "Índia",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 8909,
+   "cia": "Air India, Gol e SWISS",
+   "paradas": 3,
+   "pedido": "september",
    "entrada": "conferir",
-   "destino": "CGK"
+   "destino": "BOM"
+  },
+  {
+   "aeroporto": "BKK",
+   "cidade": "Bangkok",
+   "pais": "Tailândia",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 8943,
+   "cia": "LATAM e Qatar Airways",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "conferir",
+   "destino": "BKK"
+  },
+  {
+   "aeroporto": "JTR",
+   "cidade": "Santorini",
+   "pais": "Grécia",
+   "ida": "2027-09-09",
+   "volta": "2027-09-16",
+   "preco": 8984,
+   "cia": "Discover Airlines, LATAM e Lufthansa",
+   "paradas": 3,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "ATH"
+  },
+  {
+   "aeroporto": "BKK",
+   "cidade": "Bangkok",
+   "pais": "Tailândia",
+   "ida": "2027-03-01",
+   "volta": "2027-03-07",
+   "preco": 9265,
+   "cia": "LATAM e Qatar Airways",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "conferir",
+   "destino": "BKK"
   },
   {
    "aeroporto": "HKG",
    "cidade": "Hong Kong",
    "pais": "Hong Kong",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 10593,
-   "cia": "Emirates e Gol",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 9350,
+   "cia": "Gol e United",
+   "paradas": 3,
+   "pedido": "next-6-months",
+   "entrada": "conferir",
+   "destino": "HKG"
+  },
+  {
+   "aeroporto": "MSY",
+   "cidade": "Nova Orleans",
+   "pais": "Estados Unidos",
+   "ida": "2026-12-05",
+   "volta": "2026-12-11",
+   "preco": 9544,
+   "cia": "Delta e LATAM",
    "paradas": 2,
-   "pedido": "june",
+   "pedido": "next-6-months",
+   "entrada": "visto",
+   "destino": "MSY"
+  },
+  {
+   "aeroporto": "CGK",
+   "cidade": "Jacarta",
+   "pais": "Indonésia",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 9551,
+   "cia": "Gol, LATAM, ANA e United",
+   "paradas": 3,
+   "pedido": "september",
+   "entrada": "conferir",
+   "destino": "CGK"
+  },
+  {
+   "aeroporto": "HND",
+   "cidade": "Tóquio",
+   "pais": "Japão",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 9566,
+   "cia": "Gol, Lufthansa e SWISS",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "HND"
+  },
+  {
+   "aeroporto": "EDI",
+   "cidade": "Edimburgo",
+   "pais": "Reino Unido",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 9628,
+   "cia": "Gol e KLM",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "online",
+   "destino": "LON"
+  },
+  {
+   "aeroporto": "HKG",
+   "cidade": "Hong Kong",
+   "pais": "Hong Kong",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 9700,
+   "cia": "LATAM, Lufthansa e Qatar Airways",
+   "paradas": 3,
+   "pedido": "september",
    "entrada": "conferir",
    "destino": "HKG"
   },
@@ -1317,12 +1239,12 @@
    "aeroporto": "HNL",
    "cidade": "Honolulu",
    "pais": "Estados Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 10856,
-   "cia": "Alaska e LATAM",
-   "paradas": 2,
-   "pedido": "june",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 9704,
+   "cia": "Air Canada, Gol e LATAM",
+   "paradas": 3,
+   "pedido": "september",
    "entrada": "visto",
    "destino": "HNL"
   },
@@ -1330,103 +1252,168 @@
    "aeroporto": "HND",
    "cidade": "Tóquio",
    "pais": "Japão",
-   "ida": "2027-06-11",
-   "volta": "2027-06-18",
-   "preco": 10864,
-   "cia": "Emirates e Gol",
+   "ida": "2027-03-14",
+   "volta": "2027-03-22",
+   "preco": 9787,
+   "cia": "Gol, LATAM e United",
    "paradas": 2,
-   "pedido": "june",
+   "pedido": "next-6-months",
    "entrada": "livre",
    "destino": "HND"
   },
   {
-   "aeroporto": "SIN",
-   "cidade": "Singapura",
-   "pais": "Singapura",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 10932,
-   "cia": "British Airways e LATAM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "conferir",
-   "destino": "SIN"
-  },
-  {
-   "aeroporto": "MRU",
-   "cidade": "Ilha Maurícia",
-   "pais": "Maurício",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 10947,
-   "cia": "Gol e South African",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "conferir",
-   "destino": "MRU"
-  },
-  {
-   "aeroporto": "ANC",
-   "cidade": "Anchorage",
-   "pais": "Estados Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 11022,
+   "aeroporto": "KIX",
+   "cidade": "Osaka",
+   "pais": "Japão",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 9804,
    "cia": "Gol e United",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "ANC"
+   "paradas": 3,
+   "pedido": "september",
+   "entrada": "livre",
+   "destino": "KIX"
   },
   {
-   "aeroporto": "JTR",
-   "cidade": "Santorini",
-   "pais": "Grécia",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 11086,
-   "cia": "British Airways e Gol",
-   "paradas": 2,
-   "pedido": "june",
+   "aeroporto": "WKJ",
+   "cidade": "Wakkanai",
+   "pais": "Japão",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 10106,
+   "cia": "LATAM, ANA e United",
+   "paradas": 3,
+   "pedido": "september",
    "entrada": "livre",
-   "destino": "ATH"
+   "destino": "WKJ"
+  },
+  {
+   "aeroporto": "BUD",
+   "cidade": "Budapeste",
+   "pais": "Hungria",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 10113,
+   "cia": "LATAM e Lufthansa",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "BUD"
   },
   {
    "aeroporto": "NQZ",
    "cidade": "Astana",
    "pais": "Cazaquistão",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 11088,
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 10180,
    "cia": "Air Astana, LATAM e Lufthansa",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "september",
    "entrada": "conferir",
    "destino": "NQZ"
   },
   {
-   "aeroporto": "BOM",
-   "cidade": "Mumbai",
-   "pais": "Índia",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 11112,
-   "cia": "Gol, LATAM e Lufthansa",
+   "aeroporto": "ANC",
+   "cidade": "Anchorage",
+   "pais": "Estados Unidos",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 10223,
+   "cia": "Air Canada e LATAM",
+   "paradas": 3,
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "ANC"
+  },
+  {
+   "aeroporto": "PRG",
+   "cidade": "Praga",
+   "pais": "Tchéquia",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 10254,
+   "cia": "Gol, LATAM e Tap Air Portugal",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "PRG"
+  },
+  {
+   "aeroporto": "KIX",
+   "cidade": "Osaka",
+   "pais": "Japão",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 10256,
+   "cia": "JAL e LATAM",
+   "paradas": 3,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "KIX"
+  },
+  {
+   "aeroporto": "ZQN",
+   "cidade": "Queenstown",
+   "pais": "Nova Zelândia",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 10337,
+   "cia": "LATAM e Qantas",
+   "paradas": 3,
+   "pedido": "september",
    "entrada": "conferir",
-   "destino": "BOM"
+   "destino": "ZQN"
+  },
+  {
+   "aeroporto": "SYD",
+   "cidade": "Sydney",
+   "pais": "Austrália",
+   "ida": "2027-02-08",
+   "volta": "2027-02-15",
+   "preco": 10463,
+   "cia": "Gol, LATAM e Qatar Airways",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "visto",
+   "destino": "SYD"
+  },
+  {
+   "aeroporto": "LIH",
+   "cidade": "Kauai",
+   "pais": "Estados Unidos",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 10480,
+   "cia": "Alaska, Delta e LATAM",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "LIH"
+  },
+  {
+   "aeroporto": "MRU",
+   "cidade": "Ilha Maurícia",
+   "pais": "Maurício",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 10575,
+   "cia": "LATAM e South African",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "conferir",
+   "destino": "MRU"
   },
   {
    "aeroporto": "SEZ",
    "cidade": "Ilha de Mahé",
    "pais": "Seicheles",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 11164,
-   "cia": "Emirates e Gol",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 10591,
+   "cia": "LATAM e Qatar Airways",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "september",
    "entrada": "conferir",
    "destino": "SEZ"
   },
@@ -1434,155 +1421,51 @@
    "aeroporto": "FAI",
    "cidade": "Fairbanks",
    "pais": "Estados Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 11390,
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 10636,
    "cia": "Gol e United",
    "paradas": 3,
-   "pedido": "june",
+   "pedido": "september",
    "entrada": "visto",
    "destino": "FAI"
-  },
-  {
-   "aeroporto": "CGK",
-   "cidade": "Jacarta",
-   "pais": "Indonésia",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 11628,
-   "cia": "Emirates, Gol e LATAM",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "conferir",
-   "destino": "CGK"
-  },
-  {
-   "aeroporto": "HND",
-   "cidade": "Tóquio",
-   "pais": "Japão",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 11772,
-   "cia": "Gol e United",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "HND"
-  },
-  {
-   "aeroporto": "BKK",
-   "cidade": "Bangkok",
-   "pais": "Tailândia",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 12016,
-   "cia": "Emirates, Gol e LATAM",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "conferir",
-   "destino": "BKK"
-  },
-  {
-   "aeroporto": "LIH",
-   "cidade": "Kauai",
-   "pais": "Estados Unidos",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 12022,
-   "cia": "Alaska, Delta e LATAM",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "LIH"
-  },
-  {
-   "aeroporto": "KIX",
-   "cidade": "Osaka",
-   "pais": "Japão",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 12609,
-   "cia": "Emirates e Gol",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "livre",
-   "destino": "KIX"
-  },
-  {
-   "aeroporto": "KIX",
-   "cidade": "Osaka",
-   "pais": "Japão",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 12626,
-   "cia": "Air Canada e Gol",
-   "paradas": 3,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "KIX"
-  },
-  {
-   "aeroporto": "JTR",
-   "cidade": "Santorini",
-   "pais": "Grécia",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 12699,
-   "cia": "British Airways, Iberia e LATAM",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "ATH"
-  },
-  {
-   "aeroporto": "HKG",
-   "cidade": "Hong Kong",
-   "pais": "Hong Kong",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 12720,
-   "cia": "LATAM e Qatar Airways",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "conferir",
-   "destino": "HKG"
   },
   {
    "aeroporto": "SIN",
    "cidade": "Singapura",
    "pais": "Singapura",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 13059,
-   "cia": "Air France e Gol",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 10965,
+   "cia": "LATAM e Qatar Airways",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "september",
    "entrada": "conferir",
    "destino": "SIN"
   },
   {
-   "aeroporto": "MRU",
-   "cidade": "Ilha Maurícia",
-   "pais": "Maurício",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 13187,
-   "cia": "LATAM e South African",
+   "aeroporto": "SYD",
+   "cidade": "Sydney",
+   "pais": "Austrália",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 10991,
+   "cia": "Gol, LATAM, Qatar Airways e Virgin Australia",
    "paradas": 2,
-   "pedido": "july",
-   "entrada": "conferir",
-   "destino": "MRU"
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "SYD"
   },
   {
    "aeroporto": "HNL",
    "cidade": "Honolulu",
    "pais": "Estados Unidos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 13205,
-   "cia": "Alaska e LATAM",
-   "paradas": 2,
-   "pedido": "july",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 11102,
+   "cia": "Delta e LATAM",
+   "paradas": 3,
+   "pedido": "next-6-months",
    "entrada": "visto",
    "destino": "HNL"
   },
@@ -1590,157 +1473,326 @@
    "aeroporto": "LIH",
    "cidade": "Kauai",
    "pais": "Estados Unidos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 13205,
-   "cia": "Alaska, Delta e LATAM",
-   "paradas": 2,
-   "pedido": "july",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 11102,
+   "cia": "Delta e LATAM",
+   "paradas": 3,
+   "pedido": "next-6-months",
    "entrada": "visto",
    "destino": "LIH"
   },
   {
-   "aeroporto": "PER",
-   "cidade": "Perth",
+   "aeroporto": "MEL",
+   "cidade": "Melbourne",
    "pais": "Austrália",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 14139,
-   "cia": "LATAM e Qantas",
-   "paradas": 3,
-   "pedido": "july",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 11133,
+   "cia": "LATAM",
+   "paradas": 2,
+   "pedido": "september",
    "entrada": "visto",
-   "destino": "PER"
+   "destino": "MEL"
   },
   {
    "aeroporto": "ANC",
    "cidade": "Anchorage",
    "pais": "Estados Unidos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 14722,
-   "cia": "American e Gol",
-   "paradas": 2,
-   "pedido": "july",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 11346,
+   "cia": "Gol e United",
+   "paradas": 3,
+   "pedido": "next-6-months",
    "entrada": "visto",
    "destino": "ANC"
-  },
-  {
-   "aeroporto": "PER",
-   "cidade": "Perth",
-   "pais": "Austrália",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 15182,
-   "cia": "Emirates e Gol",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "visto",
-   "destino": "PER"
-  },
-  {
-   "aeroporto": "KZN",
-   "cidade": "Cazã",
-   "pais": "Rússia",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 15219,
-   "cia": "LATAM e Turkish Airlines",
-   "paradas": 2,
-   "pedido": "june",
-   "entrada": "conferir",
-   "destino": "KZN"
-  },
-  {
-   "aeroporto": "KZN",
-   "cidade": "Cazã",
-   "pais": "Rússia",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 15219,
-   "cia": "LATAM e Turkish Airlines",
-   "paradas": 2,
-   "pedido": "july",
-   "entrada": "conferir",
-   "destino": "KZN"
   },
   {
    "aeroporto": "FAI",
    "cidade": "Fairbanks",
    "pais": "Estados Unidos",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 21460,
-   "cia": "Gol e United",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 11470,
+   "cia": "Alaska e LATAM",
    "paradas": 3,
-   "pedido": "july",
+   "pedido": "next-6-months",
    "entrada": "visto",
    "destino": "FAI"
   },
   {
+   "aeroporto": "SIN",
+   "cidade": "Singapura",
+   "pais": "Singapura",
+   "ida": "2026-12-06",
+   "volta": "2026-12-13",
+   "preco": 11655,
+   "cia": "Air France e Gol",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "conferir",
+   "destino": "SIN"
+  },
+  {
+   "aeroporto": "JTR",
+   "cidade": "Santorini",
+   "pais": "Grécia",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 11732,
+   "cia": "Aegean, LATAM e Lufthansa",
+   "paradas": 3,
+   "pedido": "next-6-months",
+   "entrada": "livre",
+   "destino": "ATH"
+  },
+  {
+   "aeroporto": "DUD",
+   "cidade": "Dunedin",
+   "pais": "Nova Zelândia",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 12335,
+   "cia": "LATAM e Air New Zealand",
+   "paradas": 4,
+   "pedido": "september",
+   "entrada": "conferir",
+   "destino": "DUD"
+  },
+  {
    "aeroporto": "WKJ",
    "cidade": "Wakkanai",
    "pais": "Japão",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 41909,
-   "cia": "Gol, Lufthansa, ANA e United",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 12870,
+   "cia": "LATAM, ANA e United",
    "paradas": 3,
-   "pedido": "june",
+   "pedido": "next-6-months",
    "entrada": "livre",
    "destino": "WKJ"
   },
   {
-   "aeroporto": "WKJ",
-   "cidade": "Wakkanai",
-   "pais": "Japão",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 41909,
-   "cia": "LATAM, Lufthansa, ANA e United",
+   "aeroporto": "BOM",
+   "cidade": "Mumbai",
+   "pais": "Índia",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 12973,
+   "cia": "IndiGo, Gol e Qatar Airways",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "conferir",
+   "destino": "BOM"
+  },
+  {
+   "aeroporto": "PER",
+   "cidade": "Perth",
+   "pais": "Austrália",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 13182,
+   "cia": "LATAM e Qantas",
    "paradas": 3,
-   "pedido": "july",
-   "entrada": "livre",
-   "destino": "WKJ"
+   "pedido": "september",
+   "entrada": "visto",
+   "destino": "PER"
   },
   {
-   "aeroporto": "UBN",
-   "cidade": "Ulan Bator",
-   "pais": "Mongólia",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 64835,
-   "cia": "Gol, Lufthansa e MIAT",
+   "aeroporto": "MEL",
+   "cidade": "Melbourne",
+   "pais": "Austrália",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 13234,
+   "cia": "LATAM",
    "paradas": 2,
-   "pedido": "june",
-   "entrada": "conferir",
-   "destino": "UBN"
+   "pedido": "next-6-months",
+   "entrada": "visto",
+   "destino": "MEL"
   },
   {
-   "aeroporto": "UBN",
-   "cidade": "Ulan Bator",
-   "pais": "Mongólia",
-   "ida": "2027-07-01",
-   "volta": "2027-07-07",
-   "preco": 66121,
-   "cia": "Gol, Lufthansa e MIAT",
+   "aeroporto": "MRU",
+   "cidade": "Ilha Maurícia",
+   "pais": "Maurício",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 13369,
+   "cia": "Discover Airlines, Gol, LATAM, Lufthansa, SWISS e Edelweiss Air",
    "paradas": 2,
-   "pedido": "july",
+   "pedido": "next-6-months",
    "entrada": "conferir",
-   "destino": "UBN"
+   "destino": "MRU"
+  },
+  {
+   "aeroporto": "SEZ",
+   "cidade": "Ilha de Mahé",
+   "pais": "Seicheles",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 13429,
+   "cia": "Ethiopian, Gol e LATAM",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "conferir",
+   "destino": "SEZ"
+  },
+  {
+   "aeroporto": "CGK",
+   "cidade": "Jacarta",
+   "pais": "Indonésia",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 13549,
+   "cia": "Gol, ANA e United",
+   "paradas": 3,
+   "pedido": "next-6-months",
+   "entrada": "conferir",
+   "destino": "CGK"
+  },
+  {
+   "aeroporto": "KZN",
+   "cidade": "Cazã",
+   "pais": "Rússia",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 13694,
+   "cia": "LATAM e Turkish Airlines",
+   "paradas": 2,
+   "pedido": "september",
+   "entrada": "conferir",
+   "destino": "KZN"
   },
   {
    "aeroporto": "HRB",
    "cidade": "Harbin",
    "pais": "China",
-   "ida": "2027-06-03",
-   "volta": "2027-06-09",
-   "preco": 77906,
-   "cia": "China Southern e LATAM",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 13738,
+   "cia": "China Southern, Emirates, Gol e LATAM",
    "paradas": 3,
-   "pedido": "june",
+   "pedido": "next-6-months",
    "entrada": "conferir",
    "destino": "HRB"
+  },
+  {
+   "aeroporto": "KZN",
+   "cidade": "Cazã",
+   "pais": "Rússia",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 13856,
+   "cia": "Emirates, flydubai, Gol e LATAM",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "conferir",
+   "destino": "KZN"
+  },
+  {
+   "aeroporto": "HRB",
+   "cidade": "Harbin",
+   "pais": "China",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 13994,
+   "cia": "Air China, LATAM e Lufthansa",
+   "paradas": 4,
+   "pedido": "september",
+   "entrada": "conferir",
+   "destino": "HRB"
+  },
+  {
+   "aeroporto": "UBN",
+   "cidade": "Ulan Bator",
+   "pais": "Mongólia",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 15743,
+   "cia": "ITA, Gol, LATAM, Lufthansa e MIAT",
+   "paradas": 3,
+   "pedido": "next-6-months",
+   "entrada": "conferir",
+   "destino": "UBN"
+  },
+  {
+   "aeroporto": "UBN",
+   "cidade": "Ulan Bator",
+   "pais": "Mongólia",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 15924,
+   "cia": "ITA, LATAM, Lufthansa e MIAT",
+   "paradas": 3,
+   "pedido": "september",
+   "entrada": "conferir",
+   "destino": "UBN"
+  },
+  {
+   "aeroporto": "PPT",
+   "cidade": "Taiti",
+   "pais": "Polinésia Francesa",
+   "ida": "2027-09-02",
+   "volta": "2027-09-08",
+   "preco": 16706,
+   "cia": "Gol, LATAM e United",
+   "paradas": 3,
+   "pedido": "september",
+   "entrada": "conferir",
+   "destino": "PPT"
+  },
+  {
+   "aeroporto": "ZQN",
+   "cidade": "Queenstown",
+   "pais": "Nova Zelândia",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 17834,
+   "cia": "LATAM, Air New Zealand e Qantas",
+   "paradas": 3,
+   "pedido": "next-6-months",
+   "entrada": "conferir",
+   "destino": "ZQN"
+  },
+  {
+   "aeroporto": "PER",
+   "cidade": "Perth",
+   "pais": "Austrália",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 17923,
+   "cia": "LATAM e Qantas",
+   "paradas": 3,
+   "pedido": "next-6-months",
+   "entrada": "visto",
+   "destino": "PER"
+  },
+  {
+   "aeroporto": "NQZ",
+   "cidade": "Astana",
+   "pais": "Cazaquistão",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 18948,
+   "cia": "LATAM e Turkish Airlines",
+   "paradas": 2,
+   "pedido": "next-6-months",
+   "entrada": "conferir",
+   "destino": "NQZ"
+  },
+  {
+   "aeroporto": "DUD",
+   "cidade": "Dunedin",
+   "pais": "Nova Zelândia",
+   "ida": "2026-12-03",
+   "volta": "2026-12-09",
+   "preco": 29189,
+   "cia": "Gol, Jetstar, Air New Zealand e United",
+   "paradas": 4,
+   "pedido": "next-6-months",
+   "entrada": "conferir",
+   "destino": "DUD"
   }
  ],
  "historico": {
@@ -1755,6 +1807,16 @@
      "d": "2026-11-27",
      "preco": 933,
      "ida": "2027-07-25"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 288,
+     "ida": "2027-02-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 462,
+     "ida": "2027-09-19"
     }
    ],
    "cidade": "Rio de Janeiro",
@@ -1771,6 +1833,16 @@
      "d": "2026-11-27",
      "preco": 1556,
      "ida": "2027-07-25"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 709,
+     "ida": "2027-04-22"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 1356,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Salvador",
@@ -1787,6 +1859,16 @@
      "d": "2026-11-27",
      "preco": 2827,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 2346,
+     "ida": "2027-04-08"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 2346,
+     "ida": "2027-09-09"
     }
    ],
    "cidade": "Buenos Aires",
@@ -1803,6 +1885,16 @@
      "d": "2026-11-27",
      "preco": 3487,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 2679,
+     "ida": "2027-02-11"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 3175,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Lima",
@@ -1819,6 +1911,16 @@
      "d": "2026-11-27",
      "preco": 4885,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 3643,
+     "ida": "2027-01-17"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 3250,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Chicago",
@@ -1835,6 +1937,16 @@
      "d": "2026-11-27",
      "preco": 4196,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 3443,
+     "ida": "2027-01-29"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 3666,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Ushuaia",
@@ -1851,6 +1963,16 @@
      "d": "2026-11-27",
      "preco": 3913,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 3873,
+     "ida": "2026-12-11"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 3666,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "El Calafate",
@@ -1867,6 +1989,16 @@
      "d": "2026-11-27",
      "preco": 4839,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 4900,
+     "ida": "2026-12-12"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 4678,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Johanesburgo",
@@ -1883,6 +2015,16 @@
      "d": "2026-11-27",
      "preco": 7678,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5357,
+     "ida": "2026-12-07"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5661,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Montreal",
@@ -1899,6 +2041,16 @@
      "d": "2026-11-27",
      "preco": 6815,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 4633,
+     "ida": "2027-03-08"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5298,
+     "ida": "2027-09-20"
     }
    ],
    "cidade": "Lisboa",
@@ -1915,6 +2067,16 @@
      "d": "2026-11-27",
      "preco": 5234,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 4452,
+     "ida": "2027-02-18"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 4391,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Miami",
@@ -1931,6 +2093,16 @@
      "d": "2026-11-27",
      "preco": 6561,
      "ida": "2027-07-29"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5339,
+     "ida": "2027-02-07"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5339,
+     "ida": "2027-09-10"
     }
    ],
    "cidade": "Nova Iorque",
@@ -1947,6 +2119,11 @@
      "d": "2026-11-27",
      "preco": 6111,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 4719,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Ilha de Páscoa",
@@ -1963,6 +2140,16 @@
      "d": "2026-11-27",
      "preco": 6401,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 4455,
+     "ida": "2027-02-25"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7464,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Roma",
@@ -1979,6 +2166,16 @@
      "d": "2026-11-27",
      "preco": 7271,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5876,
+     "ida": "2027-01-22"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5639,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Washington, D.C.",
@@ -1995,6 +2192,16 @@
      "d": "2026-11-27",
      "preco": 5657,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 4855,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 4777,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Ilha de Baltra",
@@ -2011,6 +2218,16 @@
      "d": "2026-11-27",
      "preco": 7666,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5034,
+     "ida": "2027-02-25"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 6030,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Amsterdã",
@@ -2027,6 +2244,16 @@
      "d": "2026-11-27",
      "preco": 7094,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5958,
+     "ida": "2027-01-22"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 6721,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Cidade do Cabo",
@@ -2043,6 +2270,16 @@
      "d": "2026-11-27",
      "preco": 6747,
      "ida": "2027-07-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5334,
+     "ida": "2027-03-07"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5906,
+     "ida": "2027-09-27"
     }
    ],
    "cidade": "Paris",
@@ -2059,6 +2296,16 @@
      "d": "2026-11-27",
      "preco": 7520,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5694,
+     "ida": "2027-02-08"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7518,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Londres",
@@ -2075,6 +2322,16 @@
      "d": "2026-11-27",
      "preco": 8466,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7033,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 6290,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "San Diego",
@@ -2091,6 +2348,16 @@
      "d": "2026-11-27",
      "preco": 10183,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 4482,
+     "ida": "2027-02-18"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5591,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Toronto",
@@ -2107,6 +2374,16 @@
      "d": "2026-11-27",
      "preco": 8262,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5382,
+     "ida": "2027-02-22"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 6897,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Madrid",
@@ -2123,6 +2400,16 @@
      "d": "2026-11-27",
      "preco": 6996,
      "ida": "2027-07-31"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 6767,
+     "ida": "2027-03-29"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5747,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Boston",
@@ -2139,6 +2426,16 @@
      "d": "2026-11-27",
      "preco": 9638,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7498,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 6955,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Seattle",
@@ -2155,6 +2452,16 @@
      "d": "2026-11-27",
      "preco": 8274,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5603,
+     "ida": "2027-02-11"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7951,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Veneza",
@@ -2171,6 +2478,16 @@
      "d": "2026-11-27",
      "preco": 7484,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5378,
+     "ida": "2027-03-25"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7230,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Dubai",
@@ -2187,6 +2504,16 @@
      "d": "2026-11-27",
      "preco": 8237,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5021,
+     "ida": "2027-02-22"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 6669,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Barcelona",
@@ -2203,6 +2530,16 @@
      "d": "2026-11-27",
      "preco": 8262,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7325,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 8238,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Florença",
@@ -2219,6 +2556,16 @@
      "d": "2026-11-27",
      "preco": 8067,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5764,
+     "ida": "2027-02-07"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7407,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Dublin",
@@ -2235,6 +2582,16 @@
      "d": "2026-11-27",
      "preco": 8391,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7262,
+     "ida": "2026-12-06"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7139,
+     "ida": "2027-09-05"
     }
    ],
    "cidade": "Viena",
@@ -2251,6 +2608,16 @@
      "d": "2026-11-27",
      "preco": 8312,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 6188,
+     "ida": "2026-12-06"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7409,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Berlim",
@@ -2267,6 +2634,16 @@
      "d": "2026-11-27",
      "preco": 9359,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5791,
+     "ida": "2027-02-11"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 8142,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Los Angeles",
@@ -2283,6 +2660,16 @@
      "d": "2026-11-27",
      "preco": 9263,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 8539,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7958,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Copenhague",
@@ -2299,6 +2686,16 @@
      "d": "2026-11-27",
      "preco": 8551,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7102,
+     "ida": "2026-12-06"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7994,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Malta",
@@ -2315,6 +2712,16 @@
      "d": "2026-11-27",
      "preco": 9409,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 6874,
+     "ida": "2026-12-24"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 9628,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Edimburgo",
@@ -2331,6 +2738,16 @@
      "d": "2026-11-27",
      "preco": 9633,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 9544,
+     "ida": "2026-12-05"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7925,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Nova Orleans",
@@ -2347,6 +2764,16 @@
      "d": "2026-11-27",
      "preco": 8957,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 10254,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7856,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Praga",
@@ -2363,6 +2790,16 @@
      "d": "2026-11-27",
      "preco": 9471,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 6706,
+     "ida": "2027-02-21"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 8028,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Las Vegas",
@@ -2379,6 +2816,16 @@
      "d": "2026-11-27",
      "preco": 11088,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 18948,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 10180,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Astana",
@@ -2395,6 +2842,16 @@
      "d": "2026-11-27",
      "preco": 10365,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 8012,
+     "ida": "2027-02-15"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 8507,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "São Francisco",
@@ -2411,6 +2868,16 @@
      "d": "2026-11-27",
      "preco": 9215,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7964,
+     "ida": "2027-03-07"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 8088,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Istambul",
@@ -2427,6 +2894,16 @@
      "d": "2026-11-27",
      "preco": 8624,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 13234,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 11133,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Melbourne",
@@ -2443,6 +2920,16 @@
      "d": "2026-11-27",
      "preco": 9997,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 10113,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 8674,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Budapeste",
@@ -2459,6 +2946,16 @@
      "d": "2026-11-27",
      "preco": 9600,
      "ida": "2027-07-11"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 5755,
+     "ida": "2027-02-07"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 8231,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Atenas",
@@ -2475,6 +2972,16 @@
      "d": "2026-11-27",
      "preco": 11112,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 12973,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 8909,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Mumbai",
@@ -2491,6 +2998,16 @@
      "d": "2026-11-27",
      "preco": 10500,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7262,
+     "ida": "2026-12-05"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 8848,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Vancouver",
@@ -2507,6 +3024,16 @@
      "d": "2026-11-27",
      "preco": 9415,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 10463,
+     "ida": "2027-02-08"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 10991,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Sydney",
@@ -2523,6 +3050,16 @@
      "d": "2026-11-27",
      "preco": 10237,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7474,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 7246,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Quebec",
@@ -2539,6 +3076,16 @@
      "d": "2026-11-27",
      "preco": 11164,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 13429,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 10591,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Ilha de Mahé",
@@ -2555,6 +3102,16 @@
      "d": "2026-11-27",
      "preco": 12016,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 9265,
+     "ida": "2027-03-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 8943,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Bangkok",
@@ -2571,6 +3128,16 @@
      "d": "2026-11-27",
      "preco": 11628,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 13549,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 9551,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Jacarta",
@@ -2587,6 +3154,16 @@
      "d": "2026-11-27",
      "preco": 12720,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 9350,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 9700,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Hong Kong",
@@ -2603,6 +3180,16 @@
      "d": "2026-11-27",
      "preco": 13205,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 11102,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 9704,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Honolulu",
@@ -2619,6 +3206,16 @@
      "d": "2026-11-27",
      "preco": 11772,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 9787,
+     "ida": "2027-03-14"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 9566,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Tóquio",
@@ -2635,6 +3232,16 @@
      "d": "2026-11-27",
      "preco": 13059,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 11655,
+     "ida": "2026-12-06"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 10965,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Singapura",
@@ -2651,6 +3258,16 @@
      "d": "2026-11-27",
      "preco": 13187,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 13369,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 10575,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Ilha Maurícia",
@@ -2667,6 +3284,16 @@
      "d": "2026-11-27",
      "preco": 14722,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 11346,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 10223,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Anchorage",
@@ -2683,6 +3310,16 @@
      "d": "2026-11-27",
      "preco": 12699,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 11732,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 8984,
+     "ida": "2027-09-09"
     }
    ],
    "cidade": "Santorini",
@@ -2699,6 +3336,16 @@
      "d": "2026-11-27",
      "preco": 21460,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 11470,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 10636,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Fairbanks",
@@ -2715,6 +3362,16 @@
      "d": "2026-11-27",
      "preco": 13205,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 11102,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 10480,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Kauai",
@@ -2731,6 +3388,16 @@
      "d": "2026-11-27",
      "preco": 12626,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 10256,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 9804,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Osaka",
@@ -2747,6 +3414,16 @@
      "d": "2026-11-27",
      "preco": 14139,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 17923,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 13182,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Perth",
@@ -2763,6 +3440,16 @@
      "d": "2026-11-27",
      "preco": 15219,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 13856,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 13694,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Cazã",
@@ -2779,6 +3466,16 @@
      "d": "2026-11-27",
      "preco": 41909,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 12870,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 10106,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Wakkanai",
@@ -2795,6 +3492,16 @@
      "d": "2026-11-27",
      "preco": 66121,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 15743,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 15924,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Ulan Bator",
@@ -2806,6 +3513,16 @@
      "d": "2026-11-27",
      "preco": 77906,
      "ida": "2027-06-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 13738,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 13994,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Harbin",
@@ -2817,11 +3534,48 @@
      "d": "2026-11-27",
      "preco": 9904,
      "ida": "2027-07-01"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 17834,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 10337,
+     "ida": "2027-09-02"
     }
    ],
    "cidade": "Queenstown",
    "pais": "Nova Zelândia"
+  },
+  "DUD": {
+   "precos": [
+    {
+     "d": "2026-11-30",
+     "preco": 29189,
+     "ida": "2026-12-03"
+    },
+    {
+     "d": "2026-11-30",
+     "preco": 12335,
+     "ida": "2027-09-02"
+    }
+   ],
+   "cidade": "Dunedin",
+   "pais": "Nova Zelândia"
+  },
+  "PPT": {
+   "precos": [
+    {
+     "d": "2026-11-30",
+     "preco": 16706,
+     "ida": "2027-09-02"
+    }
+   ],
+   "cidade": "Taiti",
+   "pais": "Polinésia Francesa"
   }
  },
- "data": "2026-11-27"
+ "data": "2026-11-30"
 }

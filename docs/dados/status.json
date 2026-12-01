@@ -1,13 +1,14 @@
 {
  "bot": "destino_viagens_bot",
  "apify_gasto": {
-  "2026-11": 0.22677
+  "2026-11": 0.22677,
+  "2026-12": 0.01
  },
- "ultima_execucao": "2026-11-30T23:28-03:00",
- "ultimo_voos": "2026-11-30",
- "ultimo_cambio": "2026-11-30",
+ "ultima_execucao": "2026-12-01T18:25-03:00",
+ "ultimo_voos": "2026-12-01",
+ "ultimo_cambio": "2026-12-01",
  "precos_pendente": {
-  "run": "rCDCaxbeJynIEVsc9",
+  "run": "0kasdX37kqhz6NxzA",
   "mapa": {
    "SLZ": "SLZ",
    "JJD": "JJD",
@@ -27,24 +28,23 @@
    "RIO": "RIO",
    "GIG": "RIO",
    "SDU": "RIO",
-   "BEL": "BEL",
-   "RBR": "RBR",
-   "CGR": "CGR",
-   "POA": "POA",
-   "FTE": "FTE",
-   "BOG": "BOG",
-   "LIS": "LIS",
-   "ROM": "ROM",
-   "FCO": "ROM",
-   "AMS": "AMS",
-   "WAW": "WAW",
-   "STO": "STO",
-   "ARN": "STO",
-   "OTP": "OTP",
-   "TGD": "TGD"
+   "MAO": "MAO",
+   "BPS": "BPS",
+   "BYO": "BYO",
+   "CXJ": "CXJ",
+   "SCL": "SCL",
+   "CTG": "CTG",
+   "OPO": "OPO",
+   "MIL": "MIL",
+   "MXP": "MIL",
+   "LIN": "MIL",
+   "BRU": "BRU",
+   "BTS": "BTS",
+   "OSL": "OSL",
+   "SOF": "SOF",
+   "TIA": "TIA"
   },
-  "janela": 210,
-  "repeticao": true,
-  "desde": "2026-11-30T23:28-03:00"
+  "janela": 300,
+  "desde": "2026-12-01T18:25-03:00"
  }
 }

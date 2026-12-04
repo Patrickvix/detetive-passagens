@@ -1,13 +1,13 @@
 {
- "data": "2026-12-03",
+ "data": "2026-12-04",
  "moedas": [
   {
    "moeda": "BOB",
    "nome": "boliviano",
-   "por_100": 213.17,
-   "variacao": 17.1,
+   "por_100": 212.78,
+   "variacao": 15.8,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Bolívia"
    ],
@@ -18,10 +18,10 @@
   {
    "moeda": "MXN",
    "nome": "peso mexicano",
-   "por_100": 350.19,
-   "variacao": 3.3,
+   "por_100": 349.65,
+   "variacao": 3.1,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "México"
    ],
@@ -30,26 +30,12 @@
    }
   },
   {
-   "moeda": "CLP",
-   "nome": "peso chileno",
-   "por_100": 18395.06,
-   "variacao": 2.5,
-   "inflacao": false,
-   "data": "2026-12-03",
-   "paises": [
-    "Chile"
-   ],
-   "dolar": {
-    "Chile": "Pouco aceito: pague em peso"
-   }
-  },
-  {
    "moeda": "PLN",
    "nome": "zloty polonês",
-   "por_100": 72.96,
-   "variacao": 2.1,
+   "por_100": 73.0,
+   "variacao": 2.2,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Polônia"
    ],
@@ -58,22 +44,36 @@
   {
    "moeda": "RON",
    "nome": "leu romeno",
-   "por_100": 87.91,
-   "variacao": 1.5,
+   "por_100": 88.03,
+   "variacao": 1.6,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Romênia"
    ],
    "dolar": {}
   },
   {
-   "moeda": "SEK",
-   "nome": "coroa sueca",
-   "por_100": 184.83,
+   "moeda": "CLP",
+   "nome": "peso chileno",
+   "por_100": 18230.71,
    "variacao": 1.5,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
+   "paises": [
+    "Chile"
+   ],
+   "dolar": {
+    "Chile": "Pouco aceito: pague em peso"
+   }
+  },
+  {
+   "moeda": "SEK",
+   "nome": "coroa sueca",
+   "por_100": 184.8,
+   "variacao": 1.5,
+   "inflacao": false,
+   "data": "2026-12-04",
    "paises": [
     "Suécia"
    ],
@@ -82,10 +82,10 @@
   {
    "moeda": "RSD",
    "nome": "dinar sérvio",
-   "por_100": 1938.48,
+   "por_100": 1938.7,
    "variacao": 0.1,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Sérvia"
    ],
@@ -94,10 +94,10 @@
   {
    "moeda": "BAM",
    "nome": "marco conversível",
-   "por_100": 32.24,
-   "variacao": -0.3,
+   "por_100": 32.18,
+   "variacao": -0.5,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Bósnia e Herzegovina"
    ],
@@ -106,10 +106,10 @@
   {
    "moeda": "MKD",
    "nome": "dinar macedônio",
-   "por_100": 1013.26,
-   "variacao": -0.3,
+   "por_100": 1008.52,
+   "variacao": -0.8,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Macedônia do Norte"
    ],
@@ -118,10 +118,10 @@
   {
    "moeda": "CZK",
    "nome": "coroa tcheca",
-   "por_100": 400.83,
+   "por_100": 400.61,
    "variacao": -0.9,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Tchéquia"
    ],
@@ -130,22 +130,34 @@
   {
    "moeda": "DKK",
    "nome": "coroa dinamarquesa",
-   "por_100": 123.08,
+   "por_100": 123.15,
    "variacao": -1.0,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Dinamarca"
    ],
    "dolar": {}
   },
   {
+   "moeda": "HUF",
+   "nome": "florim húngaro",
+   "por_100": 6080.96,
+   "variacao": -1.1,
+   "inflacao": false,
+   "data": "2026-12-04",
+   "paises": [
+    "Hungria"
+   ],
+   "dolar": {}
+  },
+  {
    "moeda": "EUR",
    "nome": "euro",
-   "por_100": 16.48,
-   "variacao": -1.0,
+   "por_100": 16.42,
+   "variacao": -1.4,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Alemanha",
     "Bulgária",
@@ -173,24 +185,12 @@
    "dolar": {}
   },
   {
-   "moeda": "HUF",
-   "nome": "florim húngaro",
-   "por_100": 6078.06,
-   "variacao": -1.1,
-   "inflacao": false,
-   "data": "2026-12-03",
-   "paises": [
-    "Hungria"
-   ],
-   "dolar": {}
-  },
-  {
    "moeda": "CHF",
    "nome": "franco suíço",
-   "por_100": 15.19,
-   "variacao": -1.2,
+   "por_100": 15.12,
+   "variacao": -1.7,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Suíça"
    ],
@@ -199,36 +199,22 @@
   {
    "moeda": "ZAR",
    "nome": "rand sul-africano",
-   "por_100": 311.16,
-   "variacao": -1.6,
+   "por_100": 308.91,
+   "variacao": -2.3,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "África do Sul"
    ],
    "dolar": {}
   },
   {
-   "moeda": "UYU",
-   "nome": "peso uruguaio",
-   "por_100": 730.87,
-   "variacao": -2.3,
-   "inflacao": false,
-   "data": "2026-12-03",
-   "paises": [
-    "Uruguai"
-   ],
-   "dolar": {
-    "Uruguai": "Dólar aceito em hotéis, restaurantes e lojas turísticas"
-   }
-  },
-  {
    "moeda": "DOP",
    "nome": "peso dominicano",
-   "por_100": 1095.31,
+   "por_100": 1094.27,
    "variacao": -2.4,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "República Dominicana"
    ],
@@ -237,12 +223,26 @@
    }
   },
   {
+   "moeda": "UYU",
+   "nome": "peso uruguaio",
+   "por_100": 728.53,
+   "variacao": -2.5,
+   "inflacao": false,
+   "data": "2026-12-04",
+   "paises": [
+    "Uruguai"
+   ],
+   "dolar": {
+    "Uruguai": "Dólar aceito em hotéis, restaurantes e lojas turísticas"
+   }
+  },
+  {
    "moeda": "PYG",
    "nome": "guarani",
-   "por_100": 114193.61,
-   "variacao": -2.7,
+   "por_100": 113766.55,
+   "variacao": -2.9,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Paraguai"
    ],
@@ -251,12 +251,24 @@
    }
   },
   {
+   "moeda": "ALL",
+   "nome": "lek albanês",
+   "por_100": 1475.89,
+   "variacao": -3.3,
+   "inflacao": false,
+   "data": "2026-12-04",
+   "paises": [
+    "Albânia"
+   ],
+   "dolar": {}
+  },
+  {
    "moeda": "PEN",
    "nome": "sol peruano",
-   "por_100": 62.28,
-   "variacao": -3.2,
+   "por_100": 61.85,
+   "variacao": -3.7,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Peru"
    ],
@@ -265,24 +277,12 @@
    }
   },
   {
-   "moeda": "ALL",
-   "nome": "lek albanês",
-   "por_100": 1476.35,
-   "variacao": -3.4,
-   "inflacao": false,
-   "data": "2026-12-03",
-   "paises": [
-    "Albânia"
-   ],
-   "dolar": {}
-  },
-  {
    "moeda": "GBP",
    "nome": "libra esterlina",
-   "por_100": 13.75,
-   "variacao": -3.9,
+   "por_100": 13.72,
+   "variacao": -4.1,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Reino Unido"
    ],
@@ -291,22 +291,34 @@
   {
    "moeda": "NOK",
    "nome": "coroa norueguesa",
-   "por_100": 175.82,
+   "por_100": 175.77,
    "variacao": -4.4,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Noruega"
    ],
    "dolar": {}
   },
   {
+   "moeda": "ISK",
+   "nome": "coroa islandesa",
+   "por_100": 2257.01,
+   "variacao": -4.8,
+   "inflacao": false,
+   "data": "2026-12-04",
+   "paises": [
+    "Islândia"
+   ],
+   "dolar": {}
+  },
+  {
    "moeda": "AED",
    "nome": "dirham",
-   "por_100": 65.7,
-   "variacao": -4.7,
+   "por_100": 65.39,
+   "variacao": -4.9,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Emirados Árabes Unidos"
    ],
@@ -315,10 +327,10 @@
   {
    "moeda": "AWG",
    "nome": "florim arubano",
-   "por_100": 32.02,
-   "variacao": -4.7,
+   "por_100": 31.87,
+   "variacao": -4.9,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Aruba"
    ],
@@ -327,24 +339,12 @@
    }
   },
   {
-   "moeda": "ISK",
-   "nome": "coroa islandesa",
-   "por_100": 2255.9,
-   "variacao": -4.9,
-   "inflacao": false,
-   "data": "2026-12-03",
-   "paises": [
-    "Islândia"
-   ],
-   "dolar": {}
-  },
-  {
    "moeda": "ANG",
    "nome": "florim antilhano",
-   "por_100": 32.02,
-   "variacao": -5.0,
+   "por_100": 31.87,
+   "variacao": -5.2,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Curaçao"
    ],
@@ -353,24 +353,12 @@
    }
   },
   {
-   "moeda": "JPY",
-   "nome": "iene",
-   "por_100": 2883.25,
-   "variacao": -5.1,
-   "inflacao": false,
-   "data": "2026-12-03",
-   "paises": [
-    "Japão"
-   ],
-   "dolar": {}
-  },
-  {
    "moeda": "COP",
    "nome": "peso colombiano",
-   "por_100": 61531.94,
-   "variacao": -6.3,
+   "por_100": 61974.05,
+   "variacao": -5.3,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Colômbia"
    ],
@@ -379,12 +367,24 @@
    }
   },
   {
+   "moeda": "JPY",
+   "nome": "iene",
+   "por_100": 2856.44,
+   "variacao": -6.0,
+   "inflacao": false,
+   "data": "2026-12-04",
+   "paises": [
+    "Japão"
+   ],
+   "dolar": {}
+  },
+  {
    "moeda": "USD",
    "nome": "dólar americano",
-   "por_100": 17.89,
-   "variacao": -6.8,
+   "por_100": 17.8,
+   "variacao": -7.2,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Equador",
     "Panamá"
@@ -397,10 +397,10 @@
   {
    "moeda": "CRC",
    "nome": "colón costarriquenho",
-   "por_100": 7935.49,
+   "por_100": 7898.06,
    "variacao": -7.3,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Costa Rica"
    ],
@@ -411,10 +411,10 @@
   {
    "moeda": "CNY",
    "nome": "yuan chinês",
-   "por_100": 119.27,
-   "variacao": -8.7,
+   "por_100": 119.18,
+   "variacao": -8.8,
    "inflacao": false,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "China"
    ],
@@ -423,10 +423,10 @@
   {
    "moeda": "ARS",
    "nome": "peso argentino",
-   "por_100": 28939.76,
+   "por_100": 28800.9,
    "variacao": null,
    "inflacao": true,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Argentina"
    ],
@@ -437,10 +437,10 @@
   {
    "moeda": "CUP",
    "nome": "peso cubano",
-   "por_100": 429.38,
+   "por_100": 427.32,
    "variacao": null,
    "inflacao": true,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Cuba"
    ],
@@ -451,10 +451,10 @@
   {
    "moeda": "TRY",
    "nome": "lira turca",
-   "por_100": 909.78,
+   "por_100": 907.98,
    "variacao": null,
    "inflacao": true,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Turquia"
    ],
@@ -463,10 +463,10 @@
   {
    "moeda": "VES",
    "nome": "bolívar",
-   "por_100": 16713.48,
+   "por_100": 16656.28,
    "variacao": null,
    "inflacao": true,
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "paises": [
     "Venezuela"
    ],

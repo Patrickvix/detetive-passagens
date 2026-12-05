@@ -1,5 +1,53 @@
 [
  {
+  "titulo": "Aeroporto de Florianópolis coloca e-gates em operação e avança na ampliação da área internacional",
+  "link": "https://pontospravoar.com/aeroporto-florianopolis-coloca-e-gates-operacao-ampliacao-area-internacional/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-05T08:00:35-03:00",
+  "resumo": "Aeroporto de Florianópolis já colocou em funcionamento nove e-gates para passageiros brasileiros, ampliou a Sala VIP internacional e aumentou a capacidade de processamento da área internacional. Floripa Airport O Floripa Airport avançou em seu projeto de ampliação e modernização da área internaciona",
+  "tipo": "passagem",
+  "destinos": [
+   "FLN"
+  ],
+  "grupos": [
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2026-12-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "5 voos nacionais a partir de 6.600 milhas Smiles",
+  "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-6-600-milhas-smiles/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-05T09:00:00-03:00",
+  "resumo": "Pensando em viajar, mas ainda não conseguiu decidir um destino? Nesta matéria, sugerimos 5 opções de resgates de voos a partir de 6.600 milhas Smiles por trecho. O post 5 voos nacionais a partir de 6.600 milhas Smiles apareceu primeiro em Passageiro de Primeira .",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "6.600 milhas"
+ },
+ {
   "titulo": "Como funciona o trem-bala no Japão? Saiba tudo sobre os tipos de Shinkansen, bilhetes, assentos e baldeações",
   "link": "https://pontospravoar.com/como-funciona-o-trem-bala-no-japao-saiba-tudo-sobre-os-tipos-de-shinkansen-bilhetes-assentos-e-baldeacoes/",
   "fonte": "Pontos pra Voar",

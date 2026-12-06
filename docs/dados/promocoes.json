@@ -1,5 +1,68 @@
 [
  {
+  "titulo": "Alerta de passagens PPV! Confira trechos nacionais a partir de 2.800 pontos + taxas",
+  "link": "https://pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-05T19:05:02-03:00",
+  "resumo": "Querendo garantir a próxima viagem? Na edição do alerta de passagens deste sábado, nossa equipe reuniu 15 opções de passagens nacionais para você emitir, gastando a partir de 2.800 pontos + taxas. Abaixo, veja as disponibilidades e aproveite antes que os valores sofram alteração. Passagens nacionais",
+  "tipo": "milhas",
+  "destinos": [
+   "BEL",
+   "MCP",
+   "FOR",
+   "BPS",
+   "BSB",
+   "SAO",
+   "RIO",
+   "CNF",
+   "NVT",
+   "FLN",
+   "POA",
+   "CWB"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "2.800 pontos"
+ },
+ {
+  "titulo": "Riyadh Air revela cabines do A321 com suítes de porta na Executiva",
+  "link": "https://passageirodeprimeira.com/riyadh-air-revela-cabines-do-a321-com-suites-de-porta-na-executiva/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-05T17:50:06-03:00",
+  "resumo": "A Riyadh Air apresentou as cabines de seus Airbus A321. O A321LR, que chega em 2028, terá suítes Executivas com porta e cama plana, além de Econômica Premium. O post Riyadh Air revela cabines do A321 com suítes de porta na Executiva apareceu primeiro em Passageiro de Primeira .",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
   "titulo": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
   "link": "https://pontospravoar.com/transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus/",
   "fonte": "Pontos pra Voar",

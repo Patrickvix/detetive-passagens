@@ -4,11 +4,11 @@
   "2026-11": 0.22677,
   "2026-12": 0.31246
  },
- "ultima_execucao": "2026-12-08T22:55-03:00",
- "ultimo_voos": "2026-12-08",
- "ultimo_cambio": "2026-12-08",
+ "ultima_execucao": "2026-12-09T12:01-03:00",
+ "ultimo_voos": "2026-12-09",
+ "ultimo_cambio": "2026-12-09",
  "precos_pendente": {
-  "run": "flKcgEkgjAeJ65Qr2",
+  "run": "IvrpfxB4RozNnTdil",
   "mapa": {
    "SLZ": "SLZ",
    "JJD": "JJD",
@@ -28,24 +28,21 @@
    "RIO": "RIO",
    "GIG": "RIO",
    "SDU": "RIO",
-   "MAO": "MAO",
-   "BPS": "BPS",
-   "BYO": "BYO",
-   "CXJ": "CXJ",
-   "SCL": "SCL",
-   "CTG": "CTG",
-   "OPO": "OPO",
-   "MIL": "MIL",
-   "MXP": "MIL",
-   "LIN": "MIL",
-   "BRU": "BRU",
-   "BTS": "BTS",
-   "OSL": "OSL",
-   "SOF": "SOF",
-   "TIA": "TIA"
+   "STM": "STM",
+   "IOS": "IOS",
+   "GYN": "GYN",
+   "CWB": "CWB",
+   "CJC": "CJC",
+   "ADZ": "ADZ",
+   "FNC": "FNC",
+   "VCE": "VCE",
+   "LUX": "LUX",
+   "LJU": "LJU",
+   "HEL": "HEL",
+   "LCA": "LCA",
+   "SJJ": "SJJ"
   },
-  "janela": 210,
-  "repeticao": true,
-  "desde": "2026-12-08T22:55-03:00"
+  "janela": 300,
+  "desde": "2026-12-09T12:01-03:00"
  }
 }

@@ -2,13 +2,13 @@
  "bot": "destino_viagens_bot",
  "apify_gasto": {
   "2026-11": 0.22677,
-  "2026-12": 0.35246
+  "2026-12": 0.35346
  },
- "ultima_execucao": "2026-12-10T02:47-03:00",
- "ultimo_voos": "2026-12-09",
- "ultimo_cambio": "2026-12-09",
+ "ultima_execucao": "2026-12-10T20:00-03:00",
+ "ultimo_voos": "2026-12-10",
+ "ultimo_cambio": "2026-12-10",
  "precos_pendente": {
-  "run": "GhMsReRbOPbP2Nmuq",
+  "run": "QFFddcK7AMxuDovGp",
   "mapa": {
    "SLZ": "SLZ",
    "JJD": "JJD",
@@ -28,22 +28,25 @@
    "RIO": "RIO",
    "GIG": "RIO",
    "SDU": "RIO",
-   "STM": "STM",
-   "IOS": "IOS",
-   "GYN": "GYN",
-   "CWB": "CWB",
-   "CJC": "CJC",
-   "ADZ": "ADZ",
-   "FNC": "FNC",
-   "VCE": "VCE",
-   "LUX": "LUX",
-   "LJU": "LJU",
-   "HEL": "HEL",
-   "LCA": "LCA",
-   "SJJ": "SJJ"
+   "PMW": "PMW",
+   "FEN": "FEN",
+   "SAO": "SAO",
+   "GRU": "SAO",
+   "CGH": "SAO",
+   "VCP": "SAO",
+   "IGU": "IGU",
+   "MVD": "MVD",
+   "UIO": "UIO",
+   "MAD": "MAD",
+   "FLR": "FLR",
+   "ZRH": "ZRH",
+   "ZAG": "ZAG",
+   "REK": "REK",
+   "KEF": "REK",
+   "DUB": "DUB",
+   "SKP": "SKP"
   },
-  "janela": 300,
-  "repeticao": true,
-  "desde": "2026-12-10T02:47-03:00"
+  "janela": 30,
+  "desde": "2026-12-10T20:00-03:00"
  }
 }

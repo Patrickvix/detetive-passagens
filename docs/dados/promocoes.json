@@ -1,5 +1,511 @@
 [
  {
+  "titulo": "British Airways planeja voos diretos entre Londres e Cidade do Panamá",
+  "link": "https://pontospravoar.com/british-airways-planeja-voos-diretos-entre-londres-e-cidade-do-panama/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-09T13:30:03-03:00",
+  "resumo": "A British Airways está avaliando novos destinos na América Latina e a Cidade do Panamá entrou no radar da companhia. O presidente do país, José Raúl Mulino, afirmou que a empresa manifestou interesse em estabelecer uma ligação direta com Londres, após uma conversa com o CEO da aérea, Sean Doyle, dur",
+  "tipo": "passagem",
+  "destinos": [
+   "BUE",
+   "SCL",
+   "MAD",
+   "PAR",
+   "FRA",
+   "AMS",
+   "LON",
+   "IST"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Europa"
+  ],
+  "paises": [
+   "Alemanha",
+   "Argentina",
+   "Chile",
+   "Espanha",
+   "França",
+   "Países Baixos",
+   "Reino Unido",
+   "Turquia"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-06-15",
+  "viagem_fim": "2027-09-15",
+  "categorias": [
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Ganhe até 12 pontos Azul Fidelidade por real gasto na Renner",
+  "link": "https://pontospravoar.com/ganhe-ate-12-pontos-azul-fidelidade-por-real-gasto-na-renner/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-09T14:00:02-03:00",
+  "resumo": "Que tal aproveitar as compras de Natal para turbinar seu saldo de pontos? Até o dia 13 de dezembro, o Azul Fidelidade, em parceria com a Renner, está oferecendo até 12 pontos por real gasto. Uma oportunidade para renovar o guarda-roupa, garantir os presentes de fim de ano e ainda acumular pontos par",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2026-12-15",
+  "viagem_fim": "2027-10-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Japan Airlines terá voo diário entre Phoenix e Tóquio",
+  "link": "https://pontospravoar.com/japan-airlines-tera-voo-diario-entre-phoenix-e-toquio/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-09T14:30:23-03:00",
+  "resumo": "A Japan Airlines (JAL) começará a voar diariamente entre Phoenix, no Arizona, e Tóquio (NRT) no início de setembro de 2027. A nova rota será operada com Boeing 787 e será a primeira ligação regular sem escalas entre as duas cidades. Com a inclusão de Phoenix, a companhia japonesa chegará a dez cidad",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-03-15",
+  "viagem_fim": "2027-09-15",
+  "categorias": [
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Livelo volta a oferecer 24 mil pontos na adesão ao Clube Essencial",
+  "link": "https://pontospravoar.com/livelo-volta-a-oferecer-24-mil-pontos-na-adesao-ao-clube-essencial/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-09T15:00:30-03:00",
+  "resumo": "Voltou a oferta de adesão ao Clube Livelo Essencial! Até o dia 11 de dezembro, novos assinantes podem acumular 24 mil pontos Livelo, tanto na modalidade mensal quanto na anual. Confira os valores de cada modalidade, o custo do milheiro e veja se vale a pena aproveitar a campanha! Clube Livelo Essenc",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2026-12-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "24 mil pontos"
+ },
+ {
+  "titulo": "Alerta PPV! Encontre voos nacionais a partir de 3.332 milhas LATAM Pass",
+  "link": "https://pontospravoar.com/alerta-ppv-latam-pass-encontre-voos-nacionais-a-partir-de-3332-milhas/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-09T16:00:24-03:00",
+  "resumo": "Novas oportunidades para viajar pelo Brasil com milhas LATAM Pass! Nesta seleção, reunimos passagens nacionais a partir de 3.332 milhas + taxas, facilitando o planejamento da sua próxima viagem. Confira os destinos encontrados pela equipe do PPV e aproveite para pesquisar seu próximo roteiro! Passag",
+  "tipo": "milhas",
+  "destinos": [
+   "FOR",
+   "SAO",
+   "NVT",
+   "FLN",
+   "JOI",
+   "POA",
+   "CWB"
+  ],
+  "grupos": [
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-02-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "3.332 milhas"
+ },
+ {
+  "titulo": "Argentina passa a cobrar taxa de embarque doméstica em dólares",
+  "link": "https://pontospravoar.com/argentina-passa-a-cobrar-taxa-de-embarque-domestica-em-dolares/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-09T16:30:19-03:00",
+  "resumo": "A taxa de embarque cobrada nos voos domésticos da Argentina passa a custar US$ 9 a partir desta quarta-feira, 9 de dezembro. O valor anterior era de até 5.685 pesos argentinos, aproximadamente US$ 3,70. A mudança vale para partidas nos aeroportos do Grupo A, administrados pela Aeropuertos Argentina.",
+  "tipo": "passagem",
+  "destinos": [
+   "BUE",
+   "BRC",
+   "MDZ"
+  ],
+  "grupos": [
+   "América do Sul"
+  ],
+  "paises": [
+   "Argentina"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2026-12-15",
+  "viagem_fim": "2027-10-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Compartilhando Emissões: Tóquio para Paris em primeira classe com a JAL",
+  "link": "https://pontospravoar.com/compartilhando-emissoes-toquio-paris-primeira-classe-jal/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-09T17:00:39-03:00",
+  "resumo": "Dando sequência à série “Compartilhando Emissões” aqui no Pontos pra Voar, iremos, no post de hoje, continuar a falar sobre uma série de emissões realizadas pelo leitor Ricardo, sendo, neste post, para uma viagem de Tóquio para Paris, via Helsinki, em primeira classe e na classe executiva da Japan A",
+  "tipo": "passagem",
+  "destinos": [
+   "PAR",
+   "LON"
+  ],
+  "grupos": [
+   "Europa"
+  ],
+  "paises": [
+   "França",
+   "Reino Unido"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-05-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Qantas Frequent Flyer passa a permitir conquista de status sem voar e cria rollover de Status Credits",
+  "link": "https://pontospravoar.com/qantas-frequent-flyer-passa-a-permitir-conquista-de-status-sem-voar-e-cria-rollover-de-status-credits/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-09T17:30:23-03:00",
+  "resumo": "Maior reformulação de status da história do programa Qantas Frequent Flyer entrou em vigor na terça-feira, com novas formas de acumular Status Credits no dia a dia e possibilidade de carregar parte do saldo excedente para o ano seguinte. Qantas Frequent Flyer A Qantas colocou em vigor uma das maiore",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-03-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Alerta PPV! Confira oportunidades de emissões internacionais a partir de 28 mil milhas Smiles",
+  "link": "https://pontospravoar.com/alerta-ppv-confira-oportunidades-de-emissoes-internacionais-a-partir-de-28-mil-milhas-smiles/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-09T18:00:11-03:00",
+  "resumo": "Está planejando sua próxima viagem internacional? No Alerta de Passagens PPV de hoje, nossa equipe selecionou diversas oportunidades de emissões para destinos no exterior, com passagens a partir de apenas 28.000 milhas Smiles + taxas. Confira os trechos e as datas disponíveis e aproveite antes que o",
+  "tipo": "milhas",
+  "destinos": [
+   "MAO",
+   "SSA",
+   "BSB",
+   "SAO",
+   "FLN",
+   "POA",
+   "IGU",
+   "BUE",
+   "MDZ",
+   "VVI"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Centro-Oeste",
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Argentina",
+   "Bolívia",
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "28 mil milhas"
+ },
+ {
+  "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Inter Loop",
+  "link": "https://pontospravoar.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-do-inter-loop/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-09T19:00:58-03:00",
+  "resumo": "Não perca o prazo! A promoção do Azul Fidelidade em parceria com o Inter Loop, que oferece até 100% de bônus nas transferências de pontos, termina hoje. Além disso, os clientes podem garantir 1.000 pontos bônus na primeira transferência. Confira as condições da campanha e saiba como aproveitar antes",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2026-12-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "1.000 pontos"
+ },
+ {
+  "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 9 de dezembro de 2026",
+  "link": "https://pontospravoar.com/radar-ppv-resumo-das-promocoes-de-acumulo-e-transferencia-de-pontos-do-dia-9-de-dezembro-de-2026/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-09T20:00:51-03:00",
+  "resumo": "Chegamos à metade da semana com novas oportunidades para quem gosta de viajar e economizar! Nesta quarta-feira, reunimos os principais destaques do universo de pontos, milhas e viagens em mais uma edição do Radar PPV. Confira! Promoções de acúmulo de pontos ¹ pontos por dólar. Promoções de transferê",
+  "tipo": "milhas",
+  "destinos": [
+   "NVT",
+   "PAR"
+  ],
+  "grupos": [
+   "Europa",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil",
+   "França"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2026-12-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Livelo oferece 20% de desconto em passagens para Cancún e Punta Cana",
+  "link": "https://passageirodeprimeira.com/livelo-oferece-20-de-desconto-em-passagens-para-cancun-e-punta-cana/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-09T12:20:35-03:00",
+  "resumo": "A Livelo está oferecendo 20% de desconto na compra de passagens para Cancún e Punta Cana. É necessário utilizar o cupom \"CARIBE20\" [sem aspas]. A promoção é válida até 10h de segunda-feira (14). O post Livelo oferece 20% de desconto em passagens para Cancún e Punta Cana apareceu primeiro em Passagei",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Visa Infinite Private: qual cartão acumula mais pontos no Brasil e no exterior?",
+  "link": "https://passageirodeprimeira.com/visa-infinite-private-qual-cartao-acumula-mais-pontos-no-brasil-e-no-exterior/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-09T13:20:38-03:00",
+  "resumo": "Os cartões Visa Infinite Private se destacam pelo alto potencial de acúmulo de pontos, especialmente em compras internacionais. O Santander lidera com 8 pontos por dólar no exterior, seguido pelo Banco do Brasil, que oferece até 11 pontos em uma promoção. Já o Itaú e o XP também apresentam boas opçõ",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Classe Executiva para Joanesburgo a partir de R$ 3.599 ou 220 mil milhas Smiles + taxas",
+  "link": "https://passageirodeprimeira.com/classe-executiva-para-joanesburgo-a-partir-de-r-3-599-ou-220-mil-milhas-smiles-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-09T13:50:01-03:00",
+  "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes em Classe Executiva entre São Paulo (GRU) e Joanesburgo (JNB). Os voos são operados pela South African Airways e a emissão pode ser feita a partir de 220.300 milhas Smiles + taxas o trecho. O post Classe Executiva ",
+  "tipo": "milhas",
+  "destinos": [
+   "SAO"
+  ],
+  "grupos": [
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 3.599 ou 220 mil milhas"
+ },
+ {
+  "titulo": "Como receber alertas grátis de passagens com milhas no WhatsApp",
+  "link": "https://passageirodeprimeira.com/como-receber-alertas-gratis-de-passagens-com-milhas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-09T14:20:55-03:00",
+  "resumo": "Que tal receber alertas grátis de passagens com milhas diretamente no WhatsApp? Com o grupo gratuito do Passageiro de Primeira, você recebe diariamente as melhores oportunidades de resgates com milhas, tudo sem pagar nada. É só se inscrever e começar a economizar! O post Como receber alertas grátis ",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Como emitir uma passagem no Azul pelo Mundo",
+  "link": "https://passageirodeprimeira.com/como-emitir-passagem-azul-pelo-mundo/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-09T15:43:32-03:00",
+  "resumo": "Nesta matéria vamos te mostrar o passo a passo para buscar e emitir passagens no Azul pelo Mundo. Para quem não está familiarizado, o Azul pelo Mundo é uma plataforma online para emissão de passagens de companhias aéreas parceiras da Azul com pontos. O post Como emitir uma passagem no Azul pelo Mund",
+  "tipo": "passagem",
+  "destinos": [
+   "NVT"
+  ],
+  "grupos": [
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Azul Viagens oferece cupom de 20% OFF em pacotes de viagem",
+  "link": "https://passageirodeprimeira.com/azul-viagens-oferece-cupom-20-off-pacotes-viagem/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-09T17:00:28-03:00",
+  "resumo": "A Azul está oferecendo um cupom de 20% de desconto para utilizar em reservas de pacotes (aéreo + hotéis) da Azul Viagens. A oferta é válida até amanhã (10). O post Azul Viagens oferece cupom de 20% OFF em pacotes de viagem apareceu primeiro em Passageiro de Primeira .",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "São Paulo para Toronto a partir de 74 mil milhas Smiles ou R$ 1.210 + taxas",
+  "link": "https://passageirodeprimeira.com/sao-paulo-para-toronto-a-partir-74-mil-milhas-smiles-r-1-210-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-09T17:40:07-03:00",
+  "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Em nossas pesquisas, encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Toronto (YYZ). Os voos são operados pela American Airlines e a emissão pode ser feita a partir de 74.100 milhas Smiles ou R$ 1.210,79 + taxas. O post São ",
+  "tipo": "milhas",
+  "destinos": [
+   "SAO"
+  ],
+  "grupos": [
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "R$ 1.210 ou 74 mil milhas"
+ },
+ {
+  "titulo": "Lembrete! Último mês para emitir a Passagem Cortesia de clientes Diamante do Azul Fidelidade",
+  "link": "https://passageirodeprimeira.com/lembrete-ultimo-mes-emitir-passagem-cortesia-clientes-diamante-azul-fidelidade/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-09T18:20:07-03:00",
+  "resumo": "Lembrete! Estamos no último mês para que você, que alcançou o status Diamante ou Diamante Unique no Azul Fidelidade por pontos ou trechos qualificáveis, utilize o benefício da \"Passagem Cortesia\" para um acompanhante, ou também chamado \"Companion Pass\". Vale lembrar que é necessário concluir a emiss",
+  "tipo": "milhas",
+  "destinos": [
+   "LIS"
+  ],
+  "grupos": [
+   "Europa"
+  ],
+  "paises": [
+   "Portugal"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2026-12-15",
+  "viagem_fim": "2026-12-15",
+  "categorias": [
+   "relampago"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
   "titulo": "Abasteça com o Shell Box e ganhe até R$ 7 de desconto no combustível",
   "link": "https://pontospravoar.com/abasteca-com-o-shell-box-e-ganhe-ate-r-7-de-desconto-no-combustivel/",
   "fonte": "Pontos pra Voar",

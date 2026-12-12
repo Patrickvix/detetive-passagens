@@ -1,5 +1,534 @@
 [
  {
+  "titulo": "Azul Viagens oferece cupom de 25% de desconto em pacotes de passagens + resorts",
+  "link": "https://passageirodeprimeira.com/azul-viagens-oferece-cupom-25-desconto-pacotes-passagens-resorts/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-11T11:10:54-03:00",
+  "resumo": "A Azul Viagens está oferecendo um cupom de 25% de desconto para utilizar em reservas de pacotes que incluem passagem aérea + resorts selecionados. A oferta é válida até segunda-feira (14). O post Azul Viagens oferece cupom de 25% de desconto em pacotes de passagens + resorts apareceu primeiro em Pas",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "LATAM Pass oferece 50% de bônus na transferência de pontos do Premmia – CPM a partir de R$ 25,67",
+  "link": "https://passageirodeprimeira.com/latam-pass-oferece-50-de-bonus-na-transferencia-de-pontos-do-premmia-cpm-a-partir-de-r-2567/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-11T11:40:43-03:00",
+  "resumo": "O LATAM Pass está oferecendo 50% de bônus nas transferências de pontos do Premmia. A oferta é válida até terça-feira (15). O post LATAM Pass oferece 50% de bônus na transferência de pontos do Premmia – CPM a partir de R$ 25,67 apareceu primeiro em Passageiro de Primeira .",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "R$ 25,67"
+ },
+ {
+  "titulo": "Últimos dias para ganhar até 45 mil milhas Smiles bônus para novos clientes Nomad",
+  "link": "https://passageirodeprimeira.com/ultimos-dias-para-ganhar-ate-45-mil-milhas-smiles-bonus-para-novos-clientes-nomad/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-11T12:10:55-03:00",
+  "resumo": "Até o dia 14 de dezembro, a Nomad está oferecendo até 45 mil milhas Smiles bônus para novos clientes que abrirem uma conta e realizarem uma primeira conversão de no mínimo R$ 500,00. Usando o cupom \"PP45M\", assinantes do Clube Smiles podem ganhar 20 mil milhas por dólar ou euro convertido. Não perca",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2026-12-15",
+  "viagem_fim": "2026-12-15",
+  "categorias": [
+   "relampago"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "45 mil milhas"
+ },
+ {
+  "titulo": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais",
+  "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-desconto-passagens-nacionais/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-11T12:40:20-03:00",
+  "resumo": "A Azul está oferecendo até 20% de desconto na emissão de passagens nacionais com pontos para assinantes do Clube Azul. As oportunidades contemplam a classe tarifária ‘W’ e a campanha é válida até 23h59 de domingo (13). Confira! O post Azul Fidelidade oferece até 20% de desconto em passagens nacionai",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "LATAM Pass oferece cupom de 30% de desconto na Shopee",
+  "link": "https://passageirodeprimeira.com/latam-pass-oferece-cupom-de-30-de-desconto-na-shopee/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-11T13:10:15-03:00",
+  "resumo": "O LATAM Pass está oferecendo um cupom de 30% de desconto nas compras acima de R$ 149 na Shopee, limitado a R$ 45. Além disso, é possível acumular 2 milhas por real gasto na lista selecionada. A oferta é válida até domingo (13). O post LATAM Pass oferece cupom de 30% de desconto na Shopee apareceu pr",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "R$ 149 ou R$ 45."
+ },
+ {
+  "titulo": "Conheça os estacionamentos da Estapar em aeroportos do Nordeste",
+  "link": "https://passageirodeprimeira.com/conheca-os-estacionamentos-da-estapar-em-aeroportos-do-nordeste/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-11T14:07:55-03:00",
+  "resumo": "Se você é um morador da região Nordeste do Brasil e está prestes a realizar uma viagem, é muito importante que você conheça os estacionamentos da Estapar, que estão disponíveis em cinco grandes aeroportos da região! Nesta matéria, você pode conferir mais informações sobre os espaços disponíveis, e a",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Emita passagens nacionais na LATAM a partir de 4.602 milhas + taxas",
+  "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-11T14:50:49-03:00",
+  "resumo": "Alerta de disponibilidade ✈️ Nesta sexta-feira (11), a LATAM está oferecendo passagens aéreas nacionais a partir de 4.602 milhas + taxas por trecho. Confira! O post Emita passagens nacionais na LATAM a partir de 4.602 milhas + taxas apareceu primeiro em Passageiro de Primeira .",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "4.602 milhas"
+ },
+ {
+  "titulo": "Como viajar para Peru usando milhas e pontos [2026]",
+  "link": "https://passageirodeprimeira.com/peru-milhas-pontos/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-11T15:37:37-03:00",
+  "resumo": "O Peru é um dos destinos mais fascinantes da América do Sul, atraindo viajantes de todo o mundo. Famoso por suas paisagens impressionantes, que vão desde a Cordilheira dos Andes até as misteriosas ruínas de Machu Picchu e as encantadoras ruas de Cusco, antiga capital do Império Inca, o país também e",
+  "tipo": "milhas",
+  "destinos": [
+   "CUZ"
+  ],
+  "grupos": [
+   "América do Sul"
+  ],
+  "paises": [
+   "Peru"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Muito bom! Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
+  "link": "https://passageirodeprimeira.com/muito-bom-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-11T16:10:55-03:00",
+  "resumo": "Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Nova York (JFK). Os voos são operados pela American Airlines e a emissão pode ser feita a partir de 63.500 milhas Smiles + taxas por trecho. O post Muito bom! Voe para Nova York a partir de 63 mil milhas Smiles + taxas apare",
+  "tipo": "milhas",
+  "destinos": [
+   "SAO"
+  ],
+  "grupos": [
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "63 mil milhas"
+ },
+ {
+  "titulo": "Itaú ganha mais uma autorização para abrir banco nos EUA e espera aval final",
+  "link": "https://passageirodeprimeira.com/itau-ganha-mais-uma-autorizacao-para-abrir-banco-nos-eua-e-espera-aval-final/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-11T17:30:45-03:00",
+  "resumo": "O Itaú Unibanco está mais perto de ter um banco próprio nos Estados Unidos. Na quinta-feira (10), a instituição obteve o aval da Federal Deposit Insurance Corporation (FDIC), órgão americano responsável pela garantia de depósitos. O post Itaú ganha mais uma autorização para abrir banco nos EUA e esp",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Receba até 40 mil milhas na adesão do Cartão LATAM Pass Itaú",
+  "link": "https://passageirodeprimeira.com/receba-ate-40-mil-milhas-adesao-cartao-latam-pass-itau/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-11T18:10:36-03:00",
+  "resumo": "Pensando em pedir os seus cartões LATAM Pass Black e Platinum? Então, essa é a oportunidade perfeita! Ao solicitá-los hoje e atingir a meta de gastos é possível receber até 40.000 milhas de bônus. Se você mantiver a meta em cada fatura, já garante isenção da anuidade e recebe uma pontuação turbinada",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "40 mil milhas"
+ },
+ {
+  "titulo": "Azul Viagens oferece cupom de 10% OFF em pacotes de viagem",
+  "link": "https://passageirodeprimeira.com/azul-viagens-oferece-cupom-10-off-pacotes-viagem/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-11T18:50:04-03:00",
+  "resumo": "A Azul está oferecendo um cupom de 10% de desconto para utilizar em reservas de pacotes (aéreo + hotéis) da Azul Viagens. A oferta é válida até segunda-feira (14). O post Azul Viagens oferece cupom de 10% OFF em pacotes de viagem apareceu primeiro em Passageiro de Primeira .",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Europa com a Latam! Voos diretos para Lisboa, Madri, Roma e mais destinos a partir de R$ 3.797 ida e volta",
+  "link": "https://www.melhoresdestinos.com.br/promocao/europa-com-a-latam-voos-diretos-11dez26",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-11T11:39:49-03:00",
+  "resumo": "Viaje para 11 destinos na Europa nos voos diretos da Latam! Encontramos passagens aéreas a partir de R$ 3.797 saindo de várias cidades brasileiras. Os menores valores são para saídas de Fortaleza, mas há voos saindo do Recife, Florianópolis ou Porto Alegre por R$ 4.040. Já de São Paulo há passagens ",
+  "tipo": "passagem",
+  "destinos": [
+   "FOR",
+   "REC",
+   "SAO",
+   "FLN",
+   "POA",
+   "LIS",
+   "MAD",
+   "PAR",
+   "ROM",
+   "MIL",
+   "AMS",
+   "BRU"
+  ],
+  "grupos": [
+   "Europa",
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil",
+   "Bélgica",
+   "Espanha",
+   "França",
+   "Itália",
+   "Países Baixos",
+   "Portugal"
+  ],
+  "origem": "Várias cidades",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-03-15",
+  "categorias": [
+   "proximos",
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 3.797"
+ },
+ {
+  "titulo": "Polícia Federal vai exigir conta gov.br para tirar passaporte, inclusive para crianças!",
+  "link": "https://www.melhoresdestinos.com.br/passaporte-policia-federal-conta-gov-br.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-11T12:07:09-03:00",
+  "resumo": "A Polícia Federal anunciou no Instagram oficial que, a partir da próxima segunda-feira (14), quem for tirar passaporte no Brasil vai precisar entrar com uma conta gov.br. O novo formulário vai usar os dados já cadastrados na plataforma para preencher automaticamente parte das informações do pedido. ",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Atração de Ayrton Senna abre em Gramado com sala que recria os domingos de F1 dos anos 1990",
+  "link": "https://www.melhoresdestinos.com.br/nova-atracao-ayrton-senna-gramado-inauguracao.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-11T13:59:52-03:00",
+  "resumo": "Foi dada a largada! O Senna Super Experience, primeira atração permanente dedicada a Ayrton Senna da Silva, abre ao público nesta sexta-feira (11), em Gramado. Anunciado em novembro, o espaço reúne 14 ambientes e 30 atividades interativas em dois andares. Para quem cresceu torcendo por Senna, é uma ",
+  "tipo": "passagem",
+  "destinos": [
+   "CXJ"
+  ],
+  "grupos": [
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-11-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Roda-gigante de 50 metros do Cacau Park já está de pé! Veja como será a atração",
+  "link": "https://www.melhoresdestinos.com.br/roda-gigante-cacau-park-montagem.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-11T15:08:47-03:00",
+  "resumo": "Mais uma atração do Cacau Park começa a ganhar forma! A roda-gigante do novo parque de diversões da Cacau Show terá 50 metros de altura e já está com a estrutura montada, segundo o portal HapFun. O parque está sendo construído em Itu, a cerca de 90 km de São Paulo. Veja o que já…",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO"
+  ],
+  "grupos": [
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-07-15",
+  "viagem_fim": "2027-12-15",
+  "categorias": [
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Promo 12.12! Data dupla tem passagens nacionais a partir de R$ 293 ida e volta com Azul, Gol e Latam",
+  "link": "https://www.melhoresdestinos.com.br/promocao/12-12-passagens-aereas-293",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-11T16:00:25-03:00",
+  "resumo": "Chegamos à última data dupla do ano e, claro, não poderia faltar promoção de passagens aéreas! A Latam acaba de lançar sua campanha de 12.12 com descontos de até 40%, enquanto Gol e Azul também já anunciaram suas ofertas. Nós já fizemos algumas pesquisas para 60 destinos brasileiros e encontramos vo",
+  "tipo": "passagem",
+  "destinos": [
+   "BEL",
+   "MCP",
+   "BSB",
+   "SAO",
+   "RIO",
+   "CNF",
+   "NVT",
+   "FLN",
+   "POA",
+   "CWB"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Sai de Vitória",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-01-15",
+  "categorias": [
+   "proximos"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 293"
+ },
+ {
+  "titulo": "Parque de brinquedos gigantes em Foz do Iguaçu ganha Tamagotchis e mais jogos clássicos",
+  "link": "https://www.melhoresdestinos.com.br/big-land-foz-do-iguacu-ampliacao-2026.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-11T16:44:29-03:00",
+  "resumo": "O Big Land, parque de brinquedos gigantes do complexo Wonder Park, em Foz do Iguaçu, ganha sete novos brinquedos. Entre eles estão duas versões gigantes do Tamagotchi, aquele bichinho virtual dos anos 90 que a gente tinha que alimentar para ver crescer. A ampliação acontece apenas um ano depois da a",
+  "tipo": "passagem",
+  "destinos": [
+   "CXJ",
+   "IGU"
+  ],
+  "grupos": [
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-03-15",
+  "viagem_fim": "2027-03-15",
+  "categorias": [
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Jeri bom demais! Voos diretos para Jericoacoara a partir de R$ 707 ida e volta saindo de várias cidades",
+  "link": "https://www.melhoresdestinos.com.br/promocao/jeri-bom-demais-voos-diretos-jericoacoara-707",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-11T17:06:13-03:00",
+  "resumo": "O 12.12 chegou com uma excelente promoção para você conhecer um dos destinos mais bonitos do litoral brasileiro em 2027! Encontramos passagens aéreas para Jericoacoara, no Ceará, a partir de R$ 707 ida e volta, com diversas cidades brasileiras com tarifas abaixo de R$ 1 mil. O menor preço é saindo d",
+  "tipo": "passagem",
+  "destinos": [
+   "JJD",
+   "BSB",
+   "CGB",
+   "GYN",
+   "SAO",
+   "CNF",
+   "POA",
+   "CWB"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Várias cidades",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 707"
+ },
+ {
+  "titulo": "Entre na conversa! Já somos 5 mil participantes na Comunidade Melhores Destinos",
+  "link": "https://www.melhoresdestinos.com.br/comunidade-melhores-destinos-5-mil-inscritos.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-11T18:07:48-03:00",
+  "resumo": "A Comunidade Melhores Destinos chegou a 5 mil participantes! Por lá, leitores do Melhores Destinos e do Melhores Cartões encontram gente que também adora falar de viagem, seja para trocar dicas de destinos e hotéis ou para compartilhar o que aprenderam usando milhas e cartões de crédito. Pois é, que",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO",
+   "CUZ"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil",
+   "Peru"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Voe em dezembro! Cupom exclusivo de 10% OFF em voos na Gol – inclusive para semana de Natal e Ano Novo",
+  "link": "https://www.melhoresdestinos.com.br/promocao/desconto-voos-dezembro-gol-10-off-cupom",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-11T18:24:05-03:00",
+  "resumo": "A Gol começou sua promoção Datas Duplas 12.12, com passagens aéreas nacionais a partir de R$ 192 o trecho e internacionais a partir de R$ 1.542 ida e volta. E tem desconto extra para os leitores do Melhores Destinos: um cupom exclusivo de 10% OFF em voos nacionais operados pela Gol para viajar até 3",
+  "tipo": "passagem",
+  "destinos": [
+   "NAT",
+   "CWB"
+  ],
+  "grupos": [
+   "Nordeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Várias cidades",
+  "viagem_inicio": "2026-12-15",
+  "viagem_fim": "2026-12-15",
+  "categorias": [
+   "relampago"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "R$ 192 ou R$ 1.542"
+ },
+ {
   "titulo": "Smiles muda qualificação, acúmulo de milhas e benefícios em 2027",
   "link": "https://pontospravoar.com/smiles-muda-qualificacao-acumulo-de-milhas-e-beneficios-em-2027/",
   "fonte": "Pontos pra Voar",
@@ -9771,592 +10300,5 @@
   "exige_visto": false,
   "relevante": false,
   "preco": "80.000 pontos"
- },
- {
-  "titulo": "Azul Friday! Azul Fidelidade oferece até 18 pontos por real na Netshoes",
-  "link": "https://pontospravoar.com/azul-friday-azul-fidelidade-oferece-ate-18-pontos-real-netshoes/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-26T09:00:53-03:00",
-  "resumo": "Partiu aproveitar o Azul Friday? O Azul Fidelidade, em parceria com a Netshoes, está oferecendo até 18 pontos por real gasto na compra de produtos vendidos e entregues pela própria loja. A campanha é uma ótima oportunidade para aproveitar as compras da Black Friday e turbinar seu saldo de pontos. A ",
-  "tipo": "milhas",
-  "destinos": [
-   "MAD"
-  ],
-  "grupos": [
-   "Europa"
-  ],
-  "paises": [
-   "Espanha"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-08-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Oferta relâmpago! Clube Azul com 50% de desconto + 12% OFF com cartão Azul Itaú",
-  "link": "https://pontospravoar.com/oferta-relampago-clube-azul-50-porcento-desconto-mais-12-porcento-off-cartao-azul-itau/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-26T09:59:51-03:00",
-  "resumo": "O Azul Fidelidade lançou uma oferta relâmpago que oferece 50% de desconto na adesão a todos os planos anuais do Clube Azul. Além disso, clientes que utilizarem o cartão Azul Itaú como forma de pagamento garantem mais 12% de desconto. A promoção é válida somente hoje, 26 de novembro. Confira os detal",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-08-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Anac registra 211 ocorrências de indisciplina em voos e aeroportos após novas regras",
-  "link": "https://pontospravoar.com/anac-211-ocorrencias-passageiros-indisciplinados-2026/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-26T10:30:40-03:00",
-  "resumo": "Quase três meses após o início das novas regras para punir comportamentos inadequados em aeronaves e aeroportos brasileiros, a Agência Nacional de Aviação Civil (Anac) contabilizou 211 ocorrências. Desse total, foram 179 atos de indisciplina, 31 situações classificadas como graves e uma ocorrência g",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-05-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Alerta PPV! Voos internacionais a partir de 22 mil milhas Smiles + taxas",
-  "link": "https://pontospravoar.com/alerta-ppv-voos-internacionais-22-mil-milhas-smiles-taxas/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-26T11:00:11-03:00",
-  "resumo": "No alerta de passagens PPV de hoje, nossa equipe selecionou diversas oportunidades para conhecer destinos ao redor do mundo utilizando milhas Smiles, com emissões a partir de 22 mil milhas + taxas. Confira os trechos e as datas disponíveis e comece a planejar sua próxima viagem! Passagens internacio",
-  "tipo": "milhas",
-  "destinos": [
-   "BEL",
-   "SAO",
-   "RIO",
-   "FLN",
-   "BUE",
-   "MDZ",
-   "MVD",
-   "BOG",
-   "MAD"
-  ],
-  "grupos": [
-   "América do Sul",
-   "Europa",
-   "Norte",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Argentina",
-   "Brasil",
-   "Colômbia",
-   "Espanha",
-   "Uruguai"
-  ],
-  "origem": "Sai de Vitória",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "22 mil milhas"
- },
- {
-  "titulo": "Corre! Últimos dias para ganhar até 55 mil milhas com os cartões GOL Smiles",
-  "link": "https://pontospravoar.com/corre-ultimos-dias-para-ganhar-ate-55-mil-milhas-com-os-cartoes-gol-smiles/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-26T11:30:22-03:00",
-  "resumo": "Quem está pensando em solicitar um cartão de crédito GOL Smiles para acumular milhas precisa ficar atento ao prazo. A campanha que oferece até 55 mil milhas bônus na contratação dos cartões Visa Infinite, Platinum e Gold termina no próximo dia 30 de novembro. Ou seja, restam poucos dias para aprovei",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-03-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "55 mil milhas"
- },
- {
-  "titulo": "Pink Friday! Ganhe até 390 mil pontos no upgrade para o Clube Livelo Premium",
-  "link": "https://pontospravoar.com/pink-friday-ganhe-ate-390-mil-pontos-upgrade-clube-livelo-premium/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-26T12:00:47-03:00",
-  "resumo": "A Livelo está com uma oferta especial para os assinantes que desejam realizar o upgrade para o Clube Premium. Com a campanha, os clientes podem acumular 390 mil pontos na modalidade anual ou 384 mil pontos na modalidade mensal. A promoção é válida até o dia 29 de novembro. Confira os valores, as con",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-08-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "390 mil pontos"
- },
- {
-  "titulo": "LATAM anuncia mais seis destinos no Brasil com Embraer E195-E2",
-  "link": "https://pontospravoar.com/latam-anuncia-mais-seis-destinos-no-brasil-com-embraer-e195-e2/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-26T12:30:20-03:00",
-  "resumo": "A LATAM anunciou a segunda fase de expansão de sua malha aérea brasileira com os novos Embraer E195-E2: a companhia incluirá seis destinos nacionais em sua operação, ampliará voos em outras rotas e chegará a 73 cidades atendidas no Brasil, consolidando o crescimento de sua rede doméstica. LATAM adic",
-  "tipo": "passagem",
-  "destinos": [
-   "FOR",
-   "BSB",
-   "CGR",
-   "SAO",
-   "RIO",
-   "JOI",
-   "POA",
-   "CWB"
-  ],
-  "grupos": [
-   "Centro-Oeste",
-   "Nordeste",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-06-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "LATAM Friday! Shopping LATAM Pass oferece até 10 milhas por real na Casas Bahia",
-  "link": "https://pontospravoar.com/latam-friday-shopping-latam-pass-oferece-ate-10-milhas-real-casas-bahia/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-26T13:00:01-03:00",
-  "resumo": "Apenas hoje, dia 26 de novembro, o Shopping LATAM Pass está com uma oferta especial na LATAM Friday, oferecendo até 10 milhas por real gasto na Casas Bahia. Abaixo, confira todos os detalhes. Shopping LATAM Pass e Casas Bahia A pontuação extra está estruturada da seguinte forma nesta campanha do LAT",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-08-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Azul Friday! Garanta até 35% de desconto em voos nacionais e internacionais com pontos",
-  "link": "https://pontospravoar.com/azul-friday-garanta-ate-35-porcento-desconto-voos-nacionais-internacionais-pontos/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-26T14:00:49-03:00",
-  "resumo": "A Azul acaba de liberar novos cupons promocionais que oferecem até 35% de desconto em voos nacionais e 15% em voos internacionais na emissão de passagens com pontos. Com a campanha, é possível encontrar trechos nacionais a partir de 3.250 pontos e internacionais, como Campinas a Porto, por 71.200 po",
-  "tipo": "milhas",
-  "destinos": [
-   "REC",
-   "CGB",
-   "SAO",
-   "CNF",
-   "POA",
-   "CWB",
-   "LIS",
-   "MAD"
-  ],
-  "grupos": [
-   "Centro-Oeste",
-   "Europa",
-   "Nordeste",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil",
-   "Espanha",
-   "Portugal"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "3.250 pontos"
- },
- {
-  "titulo": "Prorrogou! Ganhe 10 pontos Livelo por real gasto em combo promocional do McDonald’s",
-  "link": "https://pontospravoar.com/prorrogou-ganhe-10-pontos-livelo-real-gasto-combo-promocional-mcdonalds/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-26T15:00:55-03:00",
-  "resumo": "A Méqui Friday continua para quem deseja acumular pontos Livelo! Em parceria com o McDonald’s, o programa prorrogou a promoção, oferecendo 10 pontos por real gasto na compra de uma McOferta Clássica + Sundae, exclusivamente pelo aplicativo do Méqui. Campanha válida até o dia 30 de novembro. McDonald",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "LATAM Friday! Voos nacionais a partir de R$ 119 ou 2.535 milhas",
-  "link": "https://pontospravoar.com/latam-friday-voos-nacionais-119-reais-2535-milhas/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-26T16:00:53-03:00",
-  "resumo": "LATAM Friday! Que tal aproveitar as ofertas desta quinta-feira para planejar sua próxima viagem pelo Brasil? No Alerta de Passagens PPV de hoje, nossa equipe selecionou diversas oportunidades de voos nacionais da LATAM, com passagens a partir de R$ 119 ou 2.535 milhas LATAM Pass, mais taxas. Confira",
-  "tipo": "milhas",
-  "destinos": [
-   "BEL",
-   "MCP",
-   "FOR",
-   "PHB",
-   "BSB",
-   "SAO",
-   "RIO",
-   "CNF",
-   "NVT",
-   "FLN",
-   "POA",
-   "CWB"
-  ],
-  "grupos": [
-   "Centro-Oeste",
-   "Nordeste",
-   "Norte",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Sai de Vitória",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "R$ 119 ou 2.535 milhas"
- },
- {
-  "titulo": "LATAM Pass e Premmia oferecem até 60% de bônus na transferência de pontos",
-  "link": "https://pontospravoar.com/latam-pass-e-premmia-oferecem-ate-60-de-bonus-na-transferencia-de-pontos/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-26T17:00:46-03:00",
-  "resumo": "O LATAM Pass, em parceria com o Premmia, programa de fidelidade da Petrobras, está oferecendo até 60% de bônus na transferência de pontos entre os programas. Além disso, os participantes podem aproveitar descontos em passagens aéreas, trocar pontos por Vale-Premmia e muito mais. A campanha é válida ",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-08-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Azul Friday! Reserve hotéis ou carros com 20% de desconto em reais ou pontos Azul Fidelidade",
-  "link": "https://pontospravoar.com/azul-friday-reserve-hoteis-carros-20-porcento-desconto-reais-pontos-azul-fidelidade/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-26T18:30:50-03:00",
-  "resumo": "Chegou a hora de garantir sua próxima hospedagem! Em comemoração a Azul Friday, é possível resgatar hotéis ou alugar carros com até 20% de desconto em reais ou pontos no Azul Fidelidade. Abaixo, veja os principais detalhes e aproveite! Azul Fidelidade com 20% de desconto em hotéis e carros O descont",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-08-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 26 de novembro de 2026",
-  "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-26-novembro-2026/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-26T20:00:53-03:00",
-  "resumo": "Mais um dia de oportunidades na semana da Black Friday! Nesta quinta-feira, reunimos os destaques que merecem atenção no universo de pontos, milhas e viagens. Confira o Radar PPV e fique por dentro das principais ofertas. Promoções de acúmulo de pontos ¹ pontos por dólar. Promoções de transferência ",
-  "tipo": "milhas",
-  "destinos": [
-   "SAO"
-  ],
-  "grupos": [
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Pink Friday! Livelo oferece até 21 pontos por real gasto em mais de 130 parceiros",
-  "link": "https://pontospravoar.com/pink-friday-livelo-oferece-ate-21-pontos-real-gasto-mais-130-parceiros/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-27T08:00:08-03:00",
-  "resumo": "Começou o festival de pontos da Pink Friday da Livelo! Nesta rodada de ofertas, os clientes podem acumular até 21 pontos por real gasto em compras realizadas em mais de 130 parceiros. Confira a lista completa de ofertas abaixo e aproveite para turbinar seu saldo de pontos! Promoções Livelo Confira n",
-  "tipo": "milhas",
-  "destinos": [
-   "SAO",
-   "NVT",
-   "PAR"
-  ],
-  "grupos": [
-   "Europa",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil",
-   "França"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Blackíssima! Esfera oferece até 18 pontos por real gasto em mais de 40 lojas",
-  "link": "https://pontospravoar.com/blackissima-esfera-oferece-ate-18-pontos-real-gasto-mais-40-lojas/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-11-27T08:30:21-03:00",
-  "resumo": "Blackíssima da Esfera! O programa está com uma série de ofertas especiais de Black Friday, permitindo que os clientes acumulem até 18 pontos por real gasto em mais de 40 lojas parceiras, incluindo marcas de diferentes categorias. Essa é uma excelente oportunidade para aproveitar as compras da Black ",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Europa de Executiva! Mega Promo Latam tem voos para Lisboa, Madri e outras cidades a partir de R$ 10.070 ida e volta!",
-  "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-executiva-europa-26-11-26",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-11-26T19:33:23-03:00",
-  "resumo": "A Latam acabou de iniciar a sua Mega Promo de Black Friday, com passagens aéreas nacionais e internacionais com até 40% de desconto. E tem bons preços também para quem não abre mão do conforto, e quer viajar para a Europa em Classe Executiva! Encontramos passagens aéreas na Premium Business para Ams",
-  "tipo": "passagem",
-  "destinos": [
-   "LIS",
-   "MAD",
-   "BCN",
-   "PAR",
-   "ROM",
-   "MIL",
-   "BER",
-   "FRA",
-   "AMS",
-   "BRU",
-   "LON"
-  ],
-  "grupos": [
-   "Europa"
-  ],
-  "paises": [
-   "Alemanha",
-   "Bélgica",
-   "Espanha",
-   "França",
-   "Itália",
-   "Países Baixos",
-   "Portugal",
-   "Reino Unido"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-02-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "R$ 10.070"
- },
- {
-  "titulo": "México e Caribe! Mega Promo Latam tem voos para Costa Rica, Cancún e mais a partir de R$ 2.348 ida e volta!",
-  "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-caribe-mexico-26-11-26",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-11-26T19:24:20-03:00",
-  "resumo": "A Latam acabou de iniciar a sua Mega Promo de Black Friday, com passagens aéreas nacionais e internacionais com até 40% de desconto. Claro que pesquisamos os principais destinos da companhia no Caribe e também no México! Encontramos passagens aéreas para Aruba, Cancún, Cidade do México, Curaçao, Mon",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "R$ 2.348"
- },
- {
-  "titulo": "[Esgotado] 20 cupons exclusivos com R$ 500 OFF na Decolar para passagem, pacote, hotel ou passeio",
-  "link": "https://www.melhoresdestinos.com.br/promocao/cupom-decolar-500-off-black-friday",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-11-26T19:09:35-03:00",
-  "resumo": "A Decolar acabou de liberar um presentão de Black Friday exclusivo para quem acompanha o Melhores Destinos. São 20 cupons com R$ 500 de desconto cada um, para compras a partir de R$ 1.000! Ou seja, você pode garantir a sua viagem pela metade do preço. O cupom é PRESENTEMD [ATUALIZAÇÃO: CUPOM ESGOTAD",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-05-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 500"
- },
- {
-  "titulo": "América do Sul! Latam, Jetsmart e Sky têm voos para Argentina, Chile, Uruguai e mais destinos a partir de R$ 940 ida e volta!",
-  "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-america-do-sul-26-11-26",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-11-26T18:38:23-03:00",
-  "resumo": "A Latam acabou de iniciar a sua Mega Promo de Black Friday, com passagens aéreas nacionais e internacionais com até 40% de desconto. Pesquisamos os melhores preços nos voos para destinos na América do Sul. Aqui a gente pesquisou também os menores preços das low-cost Jetsmart e Sky, que também estão ",
-  "tipo": "passagem",
-  "destinos": [
-   "SAO",
-   "RIO",
-   "FLN",
-   "BUE",
-   "SCL",
-   "MVD",
-   "ASU"
-  ],
-  "grupos": [
-   "América do Sul",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Argentina",
-   "Brasil",
-   "Chile",
-   "Paraguai",
-   "Uruguai"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-01-15",
-  "categorias": [
-   "proximos"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "R$ 940"
- },
- {
-  "titulo": "Oceania! Mega Promo Latam tem voos para Austrália ou Nova Zelândia a partir de R$ 6.044 ida e volta!",
-  "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-oceania-26-11-26",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-11-26T18:16:07-03:00",
-  "resumo": "A Latam acabou de iniciar a sua Mega Promo de Black Friday, com passagens aéreas nacionais e internacionais com até 40% de desconto. Apontamos nosso radar para bem longe, para buscar os menores preços de voos com destino à Austrália ou Nova Zelândia! Encontramos passagens aéreas para Auckland, Sydne",
-  "tipo": "passagem",
-  "destinos": [
-   "SAO"
-  ],
-  "grupos": [
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-05-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "R$ 6.044"
  }
 ]

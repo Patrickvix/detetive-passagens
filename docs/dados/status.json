@@ -2,13 +2,13 @@
  "bot": "destino_viagens_bot",
  "apify_gasto": {
   "2026-11": 0.22677,
-  "2026-12": 0.39446
+  "2026-12": 0.43346
  },
- "ultima_execucao": "2026-12-11T09:07-03:00",
+ "ultima_execucao": "2026-12-12T02:57-03:00",
  "ultimo_voos": "2026-12-11",
  "ultimo_cambio": "2026-12-11",
  "precos_pendente": {
-  "run": "9ITEuQbXgqyKphoac",
+  "run": "l7K0Ozes1dwe0SAhF",
   "mapa": {
    "SLZ": "SLZ",
    "JJD": "JJD",
@@ -44,6 +44,7 @@
    "LGW": "LON"
   },
   "janela": 120,
-  "desde": "2026-12-11T09:07-03:00"
+  "repeticao": true,
+  "desde": "2026-12-12T02:57-03:00"
  }
 }

@@ -2,13 +2,13 @@
  "bot": "destino_viagens_bot",
  "apify_gasto": {
   "2026-11": 0.22677,
-  "2026-12": 0.47446
+  "2026-12": 0.51346
  },
- "ultima_execucao": "2026-12-13T07:02-03:00",
+ "ultima_execucao": "2026-12-13T22:59-03:00",
  "ultimo_voos": "2026-12-13",
  "ultimo_cambio": "2026-12-13",
  "precos_pendente": {
-  "run": "RdCRRAbHlnYv8NKJt",
+  "run": "k8U7fLCvpVBcP0n9E",
   "mapa": {
    "SLZ": "SLZ",
    "JJD": "JJD",
@@ -42,6 +42,7 @@
    "BEG": "BEG"
   },
   "janela": 300,
-  "desde": "2026-12-13T07:02-03:00"
+  "repeticao": true,
+  "desde": "2026-12-13T22:59-03:00"
  }
 }

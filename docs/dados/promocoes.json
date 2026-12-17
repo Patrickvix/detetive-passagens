@@ -1,5 +1,401 @@
 [
  {
+  "titulo": "Alerta de passagens PPV: viaje para o exterior a partir de 27.500 milhas Smiles",
+  "link": "https://pontospravoar.com/alerta-passagens-ppv-viaje-exterior-27500-milhas-smiles/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-16T15:00:02-03:00",
+  "resumo": "Se você está pensando em viajar para fora do Brasil, vale conferir as oportunidades de hoje! Nossa equipe selecionou, no alerta de passagens PPV, emissões internacionais a partir de 27.500 mil milhas Smiles + taxas. Veja os trechos disponíveis e comece a organizar sua próxima viagem! Passagens inter",
+  "tipo": "milhas",
+  "destinos": [
+   "FOR",
+   "SAO",
+   "RIO",
+   "FLN",
+   "POA",
+   "MDZ",
+   "MVD"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Argentina",
+   "Brasil",
+   "Uruguai"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "27.500 milhas"
+ },
+ {
+  "titulo": "Azul fecha acordo de interline com Air France e KLM",
+  "link": "https://pontospravoar.com/azul-fecha-acordo-de-interline-com-air-france-e-klm/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-16T15:30:05-03:00",
+  "resumo": "A Azul firmou um acordo de interline com Air France e KLM para incluir destinos regionais na malha internacional. A parceria permite combinar voos das três companhias em uma única viagem, com conexões em quatro aeroportos brasileiros e acesso a cidades atendidas pela Azul. Da Europa para além dos pr",
+  "tipo": "passagem",
+  "destinos": [
+   "BEL",
+   "FOR",
+   "SSA",
+   "BPS",
+   "IOS",
+   "REC",
+   "CGB",
+   "SAO",
+   "RIO",
+   "CNF",
+   "POA",
+   "CWB",
+   "PDP",
+   "PAR",
+   "AMS"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Centro-Oeste",
+   "Europa",
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil",
+   "França",
+   "Países Baixos",
+   "Uruguai"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-01-15",
+  "categorias": [
+   "proximos"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Cupons atualizados: aproveite descontos em três grandes lojas online",
+  "link": "https://pontospravoar.com/cupons-atualizados-aproveite-descontos-tres-grandes-lojas-online/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-16T16:00:53-03:00",
+  "resumo": "Está pensando em fazer compras online e quer economizar? Reunimos os cupons ativos do Mercado Livre, Amazon e Magalu para ajudar você a pagar menos em diferentes produtos. Confira os códigos disponíveis, verifique as condições de uso de cada oferta e aproveite os descontos nas suas próximas compras!",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO"
+  ],
+  "grupos": [
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-09-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Passageiros da Iberia poderão ganhar até 100 mil Avios",
+  "link": "https://pontospravoar.com/passageiros-da-iberia-poderao-ganhar-ate-100-mil-avios/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-16T16:30:15-03:00",
+  "resumo": "Iberia prepara voos de Natal com ceia especial, brindes e até 100 mil Avios em prêmios. Companhia terá pratos e sobremesas temáticas a bordo, distribuição de espumante na virada do ano e uma ação com o tradicional Dia de Reis em janeiro. Natal aparece nos menus e no serviço de bordo Quem viajar com ",
+  "tipo": "milhas",
+  "destinos": [
+   "MAD"
+  ],
+  "grupos": [
+   "Europa"
+  ],
+  "paises": [
+   "Espanha"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-09-15",
+  "categorias": [
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Alerta PPV! Encontre passagens nacionais a partir de R$ 172",
+  "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-16T17:00:02-03:00",
+  "resumo": "Que tal aproveitar boas tarifas para viajar pelo Brasil? No Alerta de Passagens PPV dessa quarta-feira, selecionamos oportunidades de voos nacionais a partir de R$ 172. Confira os destinos disponíveis e veja quais opções combinam com seu próximo roteiro! Como emitir passagens nacionais na LATAM? Par",
+  "tipo": "passagem",
+  "destinos": [
+   "BEL",
+   "MCP",
+   "FOR",
+   "SAO",
+   "NVT",
+   "FLN",
+   "JOI",
+   "POA"
+  ],
+  "grupos": [
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-02-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 172"
+ },
+ {
+  "titulo": "GOL é a companhia aérea favorita dos brasileiros, aponta pesquisa",
+  "link": "https://pontospravoar.com/gol-e-a-companhia-aerea-favorita-dos-brasileiros-aponta-pesquisa/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-16T17:30:04-03:00",
+  "resumo": "A GOL conquistou o primeiro lugar na categoria Companhia Aérea da edição de estreia do prêmio “SBT – As Marcas Mais Queridas do Brasil”. A escolha foi baseada em uma pesquisa presencial realizada pela Nexus com 7.500 consumidores, entrevistados nas cinco regiões do país. Pesquisa ouviu consumidores ",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Várias cidades",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Compartilhando Emissões: Paris para Tirana em classe executiva",
+  "link": "https://pontospravoar.com/compartilhando-emissoes-paris-tirana-classe-executiva/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-16T18:00:39-03:00",
+  "resumo": "Dando sequência à série “Compartilhando Emissões” aqui no Pontos pra Voar, iremos, no post de hoje, continuar a falar sobre uma série de emissões realizadas pelo leitor Ricardo, sendo, neste post, para uma viagem de Paris para Tirana (Albânia), via Londres, na classe executiva da British (BA), utili",
+  "tipo": "passagem",
+  "destinos": [
+   "PAR",
+   "LON",
+   "TIA"
+  ],
+  "grupos": [
+   "Europa"
+  ],
+  "paises": [
+   "Albânia",
+   "França",
+   "Reino Unido"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-05-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Grupo Alerta de Emissões PPV: receba +400 dicas todos os meses",
+  "link": "https://pontospravoar.com/grupo-alerta-emissoes-ppv-receba-mais-400-dicas-todos-meses/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-16T19:30:46-03:00",
+  "resumo": "Pesquisar passagens com milhas em diferentes programas pode ser uma tarefa demorada, principalmente para quem busca boas oportunidades. No grupo de emissões do PPV, nossa equipe monitora diferentes programas de fidelidade e envia mais de 400 alertas por mês para o seu celular, incluindo oportunidade",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-08-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Cartão Azul Itaú oferece anuidade grátis com gastos a partir de R$ 1.000 e até 40 mil pontos bônus na adesão",
+  "link": "https://passageirodeprimeira.com/cartao-azul-itau-oferece-anuidade-gratis-com-gastos-a-partir-de-r-1-000-e-ate-40-mil-pontos-bonus-na-adesao/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-16T15:23:38-03:00",
+  "resumo": "[Oferta] Muito bom! O cartão Azul Itaú oferece anuidade grátis por 1 ano com gastos a partir de R$ 1.000 e até 40.000 pontos bônus na adesão. A promoção é válida até sexta-feira (18), então não perca essa oportunidade! O post Cartão Azul Itaú oferece anuidade grátis com gastos a partir de R$ 1.000 e",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "R$ 1.000 ou 40 mil pontos"
+ },
+ {
+  "titulo": "5 sugestões de voos em diferentes datas para os Estados Unidos com milhas Smiles",
+  "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-em-diferentes-datas-para-os-estados-unidos-com-milhas-smiles/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-16T15:50:05-03:00",
+  "resumo": "Nesta matéria, sugerimos 5 opções de resgates de voos para o país a partir de 71.800 milhas Smiles por trecho, partindo de diferentes aeroportos brasileiros e para diferentes destinos. O melhor valor é para assinantes do Clube Smiles, assine clicando aqui e usando o cupom “VEMPROCLUBE” [sem aspas] e",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "71.800 milhas"
+ },
+ {
+  "titulo": "Trecho para Miami a partir de 89 mil pontos Azul ou R$ 1.184 + taxas",
+  "link": "https://passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-16T16:50:49-03:00",
+  "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Miami (MIA). Os voos são operados pela Copa Airlines e a emissão pode ser feita a partir de 89.000 pontos Azul + taxas o trecho. Além disso, caso você não tenha pontos para reali",
+  "tipo": "milhas",
+  "destinos": [
+   "SAO"
+  ],
+  "grupos": [
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 1.184 ou 89 mil pontos"
+ },
+ {
+  "titulo": "Voe para St. Martin a partir de 76 mil pontos Azul ou R$ 1.011 + taxas",
+  "link": "https://passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-16T17:49:28-03:00",
+  "resumo": "[Alerta] Alerta direto dos Grupos do PP no WhatsApp! Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e St. Martin (SXM) a partir de 76.000 pontos Azul Fidelidade + taxas ou R$ 1.011 + taxas o trecho, com voos operados pela Copa Airlines. O post Voe para St. Martin a partir ",
+  "tipo": "milhas",
+  "destinos": [
+   "SAO"
+  ],
+  "grupos": [
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 1.011 ou 76 mil pontos"
+ },
+ {
+  "titulo": "Azul firma acordo com Air France e KLM para ampliar conexões no Brasil",
+  "link": "https://passageirodeprimeira.com/azul-firma-acordo-com-air-france-e-klm-para-ampliar-conexoes-no-brasil/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-16T18:20:24-03:00",
+  "resumo": "A Azul anunciou um acordo de interline com a Air France e a KLM, ampliando as conexões entre a Europa e destinos brasileiros. Agora, passageiros poderão acessar mais cidades no Brasil, como Curitiba, Porto Alegre e Ilhéus, a partir de quatro aeroportos: Guarulhos, Galeão, Fortaleza e Salvador. Essa ",
+  "tipo": "passagem",
+  "destinos": [
+   "FOR",
+   "SSA",
+   "IOS",
+   "SAO",
+   "RIO",
+   "POA",
+   "CWB"
+  ],
+  "grupos": [
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Cartão LATAM Pass Itaú oferece anuidade grátis com gastos a partir de R$ 1.000 e até 40 mil pontos bônus na adesão",
+  "link": "https://passageirodeprimeira.com/cartao-latam-pass-itau-oferece-anuidade-gratis-com-gastos-a-partir-de-r-1-000-e-ate-40-mil-pontos-bonus-na-adesao/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-16T18:50:09-03:00",
+  "resumo": "[Oferta] Muito bom! O cartão LATAM Pass Itaú está com uma promoção imperdível: anuidade grátis por um ano ao atingir apenas R$ 1.000 em gastos mensais e até 40.000 pontos bônus na adesão. A oferta é válida até sexta-feira (18). O post Cartão LATAM Pass Itaú oferece anuidade grátis com gastos a parti",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "R$ 1.000 ou 40 mil pontos"
+ },
+ {
   "titulo": "Natal na Livelo: acumule até 15 pontos por real em mais de 60 lojas",
   "link": "https://pontospravoar.com/natal-livelo-acumule-ate-15-pontos-real-mais-60-lojas/",
   "fonte": "Pontos pra Voar",
@@ -9884,313 +10280,5 @@
   "exige_visto": false,
   "relevante": false,
   "preco": "104 mil pontos"
- },
- {
-  "titulo": "Oferta Revolut: ganhe 3.000 RevPoints ao fazer R$ 150 em compras",
-  "link": "https://pontospravoar.com/oferta-revolut-ganhe-3-000-revpoints-ao-fazer-r-150-em-compras/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-02T14:30:00-03:00",
-  "resumo": "Uma compra de apenas R$ 150 pode render 3.000 RevPoints para quem ainda não tem conta na Revolut. Em parceria com o Pontos pra Voar, a fintech mantém uma campanha que recompensa novos clientes que abrirem uma conta pelo link exclusivo da promoção e atingirem o valor mínimo de gastos com o cartão. A ",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "proximos",
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 150"
- },
- {
-  "titulo": "Hilton Honors e LATAM Pass anunciam parceria e liberam transferência de pontos",
-  "link": "https://passageirodeprimeira.com/hilton-e-latam-pass-anunciam-parceria-e-liberam-conversao-de-pontos-em-milhas/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-01T18:45:16-03:00",
-  "resumo": "A Hilton e a LATAM anunciaram uma parceria que permite a conversão de pontos Hilton Honors em milhas LATAM Pass, onde cada 10 pontos equivalem a 1 milha. A transferência de milhas LATAM Pass para pontos Hilton Honors estará disponível a partir de 2027, mas ainda não foram divulgadas as condições. Es",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "TAP lança função para pedir refeições pelo aplicativo durante o voo",
-  "link": "https://passageirodeprimeira.com/tap-lanca-funcao-para-pedir-refeicoes-pelo-aplicativo-durante-o-voo/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-01T19:00:17-03:00",
-  "resumo": "A TAP Air Portugal lançou o In-Seat Order, uma nova funcionalidade que permite aos passageiros fazer pedidos de comida e bebida diretamente pelo aplicativo durante o voo. O serviço está disponível em voos de médio curso com vendas a bordo e oferece uma experiência mais prática, com entrega diretamen",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": null
- },
- {
-  "titulo": "Quer receber as melhores oportunidades no seu WhatsApp? Entre nos grupos do PP – é grátis!",
-  "link": "https://passageirodeprimeira.com/grupos-promo-gratuitos-whatsapp/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-01T19:30:49-03:00",
-  "resumo": "Os grupos gratuitos do grupos.promo estão bombando! Você pode entrar em cinco grupos temáticos, como Cupons e Ofertas, Radar das Milhas e Alerta Câmbio, tudo de graça e direto no seu WhatsApp. Não fique de fora das melhores oportunidades e promoções que chegam diariamente! O post Quer receber as mel",
-  "tipo": "passagem",
-  "destinos": [
-   "LON"
-  ],
-  "grupos": [
-   "Europa"
-  ],
-  "paises": [
-   "Reino Unido"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Clube Livelo Days! Acumule até 10 pontos por real gasto em diversos parceiros",
-  "link": "https://passageirodeprimeira.com/clube-livelo-days-acumule-ate-10-pontos-por-real-gasto-em-diversos-parceiros/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-02T08:00:03-03:00",
-  "resumo": "A Livelo está com uma promoção imperdível, oferecendo até 10 pontos por real gasto em parceiros como L’Occitane e Renner. As ofertas são válidas até dezembro de 2026, e você ainda pode ganhar até 300% de bônus ao assinar o Clube Livelo com o cupom 'PPCLUBE'. Não perca a chance de acumular muitos pon",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Ganhe 3 meses do AwardWallet Plus e assuma o controle das suas milhas",
-  "link": "https://passageirodeprimeira.com/ganhe-3-meses-awardwallet/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-02T08:30:16-03:00",
-  "resumo": "Ganhe 3 meses do AwardWallet Plus e assuma o controle das suas milhas O post Ganhe 3 meses do AwardWallet Plus e assuma o controle das suas milhas apareceu primeiro em Passageiro de Primeira .",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Receba até 25.000 pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 21,55",
-  "link": "https://passageirodeprimeira.com/receba-ate-25-000-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2155/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-02T09:00:55-03:00",
-  "resumo": "[Oferta] Muito bom! O Clube Livelo Essencial está oferecendo até 13.000 pontos bônus em novas assinaturas, totalizando até 25.000 pontos ao longo de 12 meses, com milheiro a partir de R$ 21,55. A promoção é válida até amanhã (3) e abrange planos mensais e anuais. O post Receba até 25.000 pontos ao a",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 21,55 ou 25.000 pontos"
- },
- {
-  "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
-  "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-02T09:16:17-03:00",
-  "resumo": "O Azul Fidelidade está oferecendo até 70% de bônus nas transferências da Livelo + até 30% por tempo de Clube. Para receber a bonificação máxima, é necessário ser assinante do Clube Azul com uma conta ativa. O post Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo apareceu primei",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Transfira pontos Livelo + dinheiro para a Azul – milheiro a partir de R$ 13,98",
-  "link": "https://passageirodeprimeira.com/transfira-pontos-livelo-dinheiro-para-a-azul-milheiro-a-partir-de-r-1398/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-02T11:20:18-03:00",
-  "resumo": "A Livelo está oferecendo uma oportunidade imperdível para transferir pontos para o Azul Fidelidade com CPM a partir de R$ 13,98 na modalidade pontos + dinheiro. Até sexta-feira (4), você pode garantir até 70% de bônus nas transferências, além de até 30% extra para assinantes do Clube Azul. Não perca",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 13,98"
- },
- {
-  "titulo": "Voltou: Ganhe 10 mil milhas bônus assinando o Clube Smiles 1.000",
-  "link": "https://passageirodeprimeira.com/voltou-ganhe-10-mil-milhas-bonus-assinando-o-clube-smiles-1-000/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-02T11:40:44-03:00",
-  "resumo": "A Smiles está oferecendo até 10 mil milhas bônus para quem realizar a contratação do Clube no Plano 1.000. Com a oferta, que é válida até 21h do dia 31 de dezembro, é possível gerar o milheiro a partir de R$ 15,52. O post Voltou: Ganhe 10 mil milhas bônus assinando o Clube Smiles 1.000 apareceu prim",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "10 mil milhas"
- },
- {
-  "titulo": "Classe Executiva da Air France para Londres por R$ 5.529 ou 63 mil milhas Flying Blue",
-  "link": "https://passageirodeprimeira.com/classe-executiva-da-air-france-para-londres-por-r-5-529-ou-63-mil-milhas-flying-blue/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-02T12:00:10-03:00",
-  "resumo": "Que viajar para a Europa no conforto de uma cabine premium? Nesta matéria, vamos te mostrar como é possível emitir um voo em Classe Executiva entre São Paulo e Londres por R$ 5.529, já com taxas, ou 63.750 milhas do Flying Blue + taxas comprando o saldo no programa aéreo. O post Classe Executiva da ",
-  "tipo": "milhas",
-  "destinos": [
-   "SAO",
-   "PDP",
-   "LON"
-  ],
-  "grupos": [
-   "América do Sul",
-   "Europa",
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil",
-   "Reino Unido",
-   "Uruguai"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "R$ 5.529 ou 63 mil milhas"
- },
- {
-  "titulo": "Como garantir um Natal ainda melhor acumulando pontos Livelo",
-  "link": "https://passageirodeprimeira.com/como-garantir-um-natal-ainda-melhor-acumulando-pontos-livelo/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-02T13:00:40-03:00",
-  "resumo": "O Natal está chegando e a Livelo oferece várias oportunidades para acumular pontos enquanto você faz suas compras. Aproveite as ofertas em lojas parceiras e considere usar um cartão de crédito que acumule pontos na Livelo para maximizar seus ganhos. Além disso, quem assinar o Clube Livelo pode receb",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "São Paulo para Roma na Classe Executiva a partir de 198 mil milhas LATAM Pass + taxas",
-  "link": "https://passageirodeprimeira.com/oma-na-classe-executiva-a-partir-de-198-mil-milhas-latam-pass-taxas/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-02T13:30:01-03:00",
-  "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Roma (FCO) em Classe Executiva. Os voos são operados pela LATAM e a emissão pode ser feita a partir de 198.188 milhas LATAM Pass + taxas. Confira! O post São Paulo para Roma n",
-  "tipo": "milhas",
-  "destinos": [
-   "SAO",
-   "ROM"
-  ],
-  "grupos": [
-   "Europa",
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil",
-   "Itália"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "198 mil milhas"
- },
- {
-  "titulo": "Azul Fidelidade oferece até 16 pontos por real gasto na Camicado e Netshoes",
-  "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-16-pontos-por-real-gasto-na-camicado-e-netshoes/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-02T14:00:28-03:00",
-  "resumo": "Oportunidade para quem está pensando em realizar compras 🛍️ O Azul Fidelidade está oferecendo até 16 pontos por real gasto na Camicado e Netshoes. As ofertas contam com validades diferentes. Confira! O post Azul Fidelidade oferece até 16 pontos por real gasto na Camicado e Netshoes apareceu primeiro",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
  }
 ]

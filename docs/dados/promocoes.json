@@ -1,5 +1,57 @@
 [
  {
+  "titulo": "Smiles oferece até 80% de bônus na transferência de pontos de parceiros",
+  "link": "https://pontospravoar.com/smiles-oferece-ate-80-porcento-bonus-transferencia-pontos-parceiros/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-17T10:30:56-03:00",
+  "resumo": "A Smiles deu início a uma nova promoção envolvendo todos os parceiros, exceto Esfera, em que oferece até 80% de bônus na transferência de pontos. Pensando em aproveitar? Confira os detalhes abaixo desta oferta válida até amanhã, dia 18 de dezembro. Promoção Smiles e parceiros Nesta campanha de trans",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-07",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 17 de dezembro de 2026",
+  "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-17-dezembro-2026/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-17T20:00:48-03:00",
+  "resumo": "Mais um dia de oportunidades para quem quer viajar pagando menos! Nossa equipe reuniu as principais novidades sobre pontos, milhas e viagens para você acompanhar tudo em mais um Radar PPV. Promoções de acúmulo de pontos ¹ pontos por dólar. Promoções de transferência de pontos Compra de pontos com de",
+  "tipo": "milhas",
+  "destinos": [
+   "PAR"
+  ],
+  "grupos": [
+   "Europa"
+  ],
+  "paises": [
+   "França"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
   "titulo": "Compras de Natal: ganhe até 15 pontos por real na Livelo",
   "link": "https://pontospravoar.com/compras-natal-ganhe-ate-15-pontos-real-livelo/",
   "fonte": "Pontos pra Voar",
@@ -10235,48 +10287,5 @@
   "exige_visto": false,
   "relevante": false,
   "preco": "1.500 milhas"
- },
- {
-  "titulo": "É Natal! Esfera oferece até 15 pontos por real gasto em lojas parceiras",
-  "link": "https://pontospravoar.com/esfera-oferece-ate-15-pontos-real-gasto-lojas-parceiras/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-03T13:00:36-03:00",
-  "resumo": "De olho nas ofertas para fazer as compras de Natal? O programa Esfera está com diversas ofertas disponíveis, em que oferece até 15 pontos por real gasto em lojas parceiras. Lembre-se de conferir o regulamento completo na página do parceiro antes de efetuar sua compra. Promoções Esfera Confira na tab",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Monte Fuji além dos cartões-postais: 4 lugares para conhecer longe das multidões",
-  "link": "https://pontospravoar.com/monte-fuji-alem-dos-cartoes-postais-4-lugares-para-conhecer-longe-das-multidoes/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-03T13:30:17-03:00",
-  "resumo": "Para escapar das multidões nos pontos turísticos tradicionais ao redor do Monte Fuji, explorar atrações menos acessíveis garante uma experiência mais exclusiva. Monte Fuji fora do óbvio Ver o Monte Fuji de perto é um sonho. Você reserva a sua passagem, pega um hotel para dormir pelo menos uma noite ",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-05-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
  }
 ]

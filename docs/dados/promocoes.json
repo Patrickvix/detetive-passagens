@@ -1,5 +1,28 @@
 [
  {
+  "titulo": "É Natal na Esfera: turbine seu saldo com até 13 pontos por real",
+  "link": "https://pontospravoar.com/natal-esfera-turbine-saldo-ate-13-pontos-real/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-19T08:00:44-03:00",
+  "resumo": "Quer tal aproveitar que falta apenas uma semana para o Natal e aumentar seu saldo de pontos? A Esfera está oferecendo até 13 pontos por real gasto em lojas parceiras. Confira a seleção de ofertas e aproveite para turbinar seu saldo! Promoções Esfera Confira na tabela abaixo as promoções em destaque ",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
   "titulo": "Alerta de passagens PPV: oportunidades de voos nacionais a partir de R$ 173",
   "link": "https://pontospravoar.com/alerta-passagens-ppv-oportunidades-voos-nacionais-173-reais/",
   "fonte": "Pontos pra Voar",
@@ -10098,31 +10121,5 @@
   "exige_visto": false,
   "relevante": true,
   "preco": "6.600 milhas"
- },
- {
-  "titulo": "Como funciona o trem-bala no Japão? Saiba tudo sobre os tipos de Shinkansen, bilhetes, assentos e baldeações",
-  "link": "https://pontospravoar.com/como-funciona-o-trem-bala-no-japao-saiba-tudo-sobre-os-tipos-de-shinkansen-bilhetes-assentos-e-baldeacoes/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-04T09:30:12-03:00",
-  "resumo": "Entenda como comprar passagens, escolher o tipo de trem, viajar sem assento marcado, fazer conexões e transportar malas grandes no famoso trem-bala japonês. Viajar de trem-bala é uma das experiências mais interessantes de uma viagem pelo Japão. O Shinkansen conecta as principais cidades do país com ",
-  "tipo": "passagem",
-  "destinos": [
-   "ZRH"
-  ],
-  "grupos": [
-   "Europa"
-  ],
-  "paises": [
-   "Suíça"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-05-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
  }
 ]

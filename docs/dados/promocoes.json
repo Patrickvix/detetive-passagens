@@ -1,5 +1,266 @@
 [
  {
+  "titulo": "Alerta de passagens PPV: oportunidades de voos nacionais a partir de R$ 173",
+  "link": "https://pontospravoar.com/alerta-passagens-ppv-oportunidades-voos-nacionais-173-reais/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-18T14:00:46-03:00",
+  "resumo": "Que tal aproveitar esta sexta-feira para planejar sua próxima viagem? No alerta de passagens PPV desta quinta-feira, reunimos oportunidades de voos nacionais a partir de R$ 173. Confira os destinos e as datas disponíveis e escolha seu próximo roteiro! Como emitir passagens nacionais na LATAM? Para g",
+  "tipo": "passagem",
+  "destinos": [
+   "BEL",
+   "MCP",
+   "FOR",
+   "SAO",
+   "NVT",
+   "FLN",
+   "JOI",
+   "POA"
+  ],
+  "grupos": [
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-02-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 173"
+ },
+ {
+  "titulo": "LATAM chega a 400 aeronaves e entra para o grupo das 15 maiores frotas comerciais do mundo",
+  "link": "https://pontospravoar.com/latam-chega-a-400-aeronaves-e-entra-para-o-grupo-das-15-maiores-frotas-comerciais-do-mundo/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-18T14:30:29-03:00",
+  "resumo": "Grupo LATAM alcançou a marca de 400 aeronaves em sua frota com a chegada de mais um Embraer E195-E2 ao Brasil, e planeja incorporar mais de 100 aviões até 2030. Novo Embraer E195-E2 será incorporado à frota brasileira em janeiro O LATAM Airlines Group chegou à marca de 400 aeronaves em sua frota com",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO"
+  ],
+  "grupos": [
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Acaba hoje! Azul Fidelidade oferece até 100% de bônus na transferência de parceiros",
+  "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-18T15:00:26-03:00",
+  "resumo": "Hoje é o último dia para aproveitar a promoção do Azul Fidelidade, em que oferece aos seus clientes até 100% de bônus na transferência de pontos de todos os parceiros, exceto Alloyal, Esfera e Porto Bank. Vai participar? Confira os detalhes a seguir. Azul Fidelidade e parceiros Para esta campanha, a",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-09-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Bradesco e Mastercard sorteiam cinco viagens para Paris e cartões de R$ 10 mil",
+  "link": "https://pontospravoar.com/bradesco-e-mastercard-sorteiam-cinco-viagens-para-paris-e-cartoes-de-r-10-mil/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-18T15:30:21-03:00",
+  "resumo": "Promoção Surpresas em Paris distribui R$ 1 milhão em prêmios: clientes podem participar com compras no crédito usando cartões Mastercard emitidos pelo Bradesco ou Bradescard. Como participar da promoção Surpresas em Paris? Quem tem cartão de crédito Mastercard emitido pelo Bradesco ou Bradescard pod",
+  "tipo": "passagem",
+  "destinos": [
+   "PAR"
+  ],
+  "grupos": [
+   "Europa"
+  ],
+  "paises": [
+   "França"
+  ],
+  "origem": "Várias cidades",
+  "viagem_inicio": "2027-01-11",
+  "viagem_fim": "2027-06-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "R$ 10"
+ },
+ {
+  "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 43.800 milhas Smiles + taxas",
+  "link": "https://pontospravoar.com/alerta-ppv-passagens-estados-unidos-43800-milhas-smiles-taxas/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-18T16:00:37-03:00",
+  "resumo": "No alerta de passagens PPV desta sexta-feira, nossa equipe reuniu diversas oportunidades de resgate para os Estados Unidos a partir de 43.800 milhas Smiles + taxas. A seguir, confira as disponibilidades e aproveite. Passagens para os Estados Unidos com milhas Smiles Atenção: A busca dessas emissões ",
+  "tipo": "milhas",
+  "destinos": [
+   "MAO",
+   "BSB",
+   "GYN",
+   "SAO",
+   "RIO"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Norte",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "43.800 milhas"
+ },
+ {
+  "titulo": "Alerta de passagens PPV! Trechos internacionais a partir de 7.120 pontos Azul Fidelidade + taxas",
+  "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-azul-fidelidade-taxas/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-18T19:00:37-03:00",
+  "resumo": "Na última edição do alerta de passagens PPV desta sexta-feira, reunimos trechos internacionais para você viajar nos próximos meses usando seus pontos do Azul Fidelidade, com emissões a partir de 7.120 pontos + taxas. Abaixo, confira os detalhes! Passagens internacionais com Pontos Azul Fidelidade Co",
+  "tipo": "milhas",
+  "destinos": [
+   "BEL",
+   "REC",
+   "CNF",
+   "POA",
+   "MVD",
+   "PDP",
+   "MAD"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Europa",
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil",
+   "Espanha",
+   "Uruguai"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "7.120 pontos"
+ },
+ {
+  "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 18 de dezembro de 2026",
+  "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-18-dezembro-2026/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-18T20:00:08-03:00",
+  "resumo": "Sextou com novas oportunidades para quem gosta de viajar e economizar! Nossa equipe reuniu as principais novidades sobre pontos, milhas e viagens em mais uma edição do Radar PPV. Confira os destaques desta sexta-feira e fique por dentro das ofertas e oportunidades do dia! Promoções de acúmulo de pon",
+  "tipo": "milhas",
+  "destinos": [
+   "PAR"
+  ],
+  "grupos": [
+   "Europa"
+  ],
+  "paises": [
+   "França"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Qatar oferece até 40 Avios por dólar em aluguel de carros na Turo",
+  "link": "https://passageirodeprimeira.com/qatar-oferece-ate-40-avios-por-dolar-em-aluguel-de-carros-na-turo/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-18T19:00:40-03:00",
+  "resumo": "A Qatar Airways lançou uma promoção incrível em parceria com a Turo, permitindo acumular até 40 Avios por dólar gasto no aluguel de carros. A oferta é válida para membros do Privilege Club e é válida para reservas feitas entre 18 de novembro de 2026 e 31 de janeiro de 2027. Não perca a chance de mul",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-01-15",
+  "categorias": [
+   "relampago"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Últimas horas! Cartão LATAM Pass Itaú oferece anuidade grátis com meta de gastos reduzida e até 40 mil pontos bônus",
+  "link": "https://passageirodeprimeira.com/ultimas-horas-cartao-latam-pass-itau-oferece-anuidade-gratis-com-meta-de-gastos-reduzida-e-ate-40-mil-pontos-bonus/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-18T19:40:11-03:00",
+  "resumo": "[Oferta] Último dia! O cartão LATAM Pass Itaú está oferecendo anuidade grátis com meta de gastos reduzida e até 40 mil pontos bônus para novos clientes. Para garantir a isenção, basta atingir apenas 25% da meta padrão de gastos mensais até hoje (18). O post Últimas horas! Cartão LATAM Pass Itaú ofer",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "40 mil pontos"
+ },
+ {
   "titulo": "United estreia Airbus A321neo Coastliner com classe executiva Polaris",
   "link": "https://pontospravoar.com/united-estreia-airbus-a321neo-coastliner-com-classe-executiva-polaris/",
   "fonte": "Pontos pra Voar",
@@ -9859,285 +10120,6 @@
   "viagem_fim": "2027-05-15",
   "categorias": [
    "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Iberia terá voos para Malta e Cefalônia no verão de 2027",
-  "link": "https://pontospravoar.com/iberia-tera-voos-para-malta-e-cefalonia-no-verao-de-2027/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-04T10:30:35-03:00",
-  "resumo": "A Iberia anunciou duas novas rotas para o verão europeu de 2027: Malta e Cefalônia, na Grécia, ambas com três voos semanais a partir de Madri. A companhia também ampliará a operação para Tóquio, que passará a contar com quatro frequências por semana, e manterá os voos para Toronto durante toda a tem",
-  "tipo": "passagem",
-  "destinos": [
-   "FOR",
-   "REC",
-   "SAO",
-   "RIO",
-   "MAD",
-   "ATH",
-   "MLA"
-  ],
-  "grupos": [
-   "Europa",
-   "Nordeste",
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil",
-   "Espanha",
-   "Grécia",
-   "Malta"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": null
- },
- {
-  "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
-  "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-04T11:02:42-03:00",
-  "resumo": "A Livelo acabou de liberar uma promoção de compra de pontos, oferecendo aos assinantes do clube 56% de desconto, com possibilidade de parcelamento. Além disso, quem optar pelo pagamento via Pix pode garantir 3% de desconto adicional! A oferta é válida até 6 de dezembro de 2026 e você confere os deta",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-09-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Governo anuncia socorro financeiro às companhias aéreas com R$ 3 bilhões",
-  "link": "https://pontospravoar.com/governo-anuncia-socorro-financeiro-as-companhias-aereas-com-r-3-bilhoes/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-04T11:30:30-03:00",
-  "resumo": "O governo federal anunciou nesta quinta-feira (3) um pacote de medidas para aliviar a situação financeira das companhias aéreas brasileiras. As iniciativas incluem uma linha de financiamento de R$ 3 bilhões para capital de giro, a manutenção da alíquota de 3% do Imposto de Renda sobre o aluguel de a",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-07-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 3"
- },
- {
-  "titulo": "Azul Fidelidade e Livelo: milheiro a partir de R$ 13,38 usando o pontos + dinheiro",
-  "link": "https://pontospravoar.com/azul-fidelidade-livelo-milheiro-13-reais-38-centavos-usando-pontos-dinheiro/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-04T12:00:40-03:00",
-  "resumo": "Nesta sexta-feira, termina a promoção do Azul Fidelidade de transferência bonificada em parceria com a Livelo. Neste artigo, vamos mostrar como é possível gerar o milheiro Livelo a partir de R$ 26,75 usando a opção pontos + dinheiro, o que significa um milheiro Azul a partir de R$ 13,38. Promoção Az",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 13,38"
- },
- {
-  "titulo": "Alerta PPV! Confira passagens nacionais a partir de 6.500 milhas Smiles",
-  "link": "https://pontospravoar.com/alerta-ppv-confira-passagens-nacionais-6500-milhas-smiles/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-04T17:00:55-03:00",
-  "resumo": "Na edição do alerta de passagens PPV desta sexta-feira, selecionamos diversas sugestões de emissões nacionais a partir de apenas 6.500 milhas Smiles + taxas. Abaixo, veja os destinos e as datas disponíveis e aproveite antes que os valores sofram alterações! Passagens nacionais com milhas Smiles Aten",
-  "tipo": "milhas",
-  "destinos": [
-   "AJU",
-   "BSB",
-   "SAO",
-   "RIO",
-   "NVT",
-   "FLN",
-   "POA",
-   "CWB"
-  ],
-  "grupos": [
-   "Centro-Oeste",
-   "Nordeste",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Sai de Vitória",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "6.500 milhas"
- },
- {
-  "titulo": "Natal na Livelo! Ganhe até 18 pontos por real em lojas parceiras",
-  "link": "https://pontospravoar.com/natal-livelo-ganhe-ate-18-pontos-real-lojas-parceiras/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-04T18:00:37-03:00",
-  "resumo": "A Livelo está com uma nova rodada de ofertas para quem deseja aumentar o saldo de pontos por meio das compras online. Desta vez, os clientes podem acumular até 18 pontos por real gasto em mais de 50 lojas parceiras. Confira a lista completa de ofertas, veja as condições de cada parceiro e aproveite ",
-  "tipo": "milhas",
-  "destinos": [
-   "PAR"
-  ],
-  "grupos": [
-   "Europa"
-  ],
-  "paises": [
-   "França"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Alerta PPV! Passagens internacionais a partir de 7.120 pontos Azul Fidelidade + taxas",
-  "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-azul-fidelidade-taxas/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-04T19:01:00-03:00",
-  "resumo": "Na última edição do alerta de passagens PPV desta sexta-feira, nossa equipe reuniu trechos para você viajar nos próximos meses usando seus pontos do Azul Fidelidade, com emissões a partir de 7.120 pontos + taxas. Vamos aos detalhes! Passagens internacionais com Pontos Azul Fidelidade Confira na tabe",
-  "tipo": "milhas",
-  "destinos": [
-   "REC",
-   "POA",
-   "MVD",
-   "PDP",
-   "LIS",
-   "MAD"
-  ],
-  "grupos": [
-   "América do Sul",
-   "Europa",
-   "Nordeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil",
-   "Espanha",
-   "Portugal",
-   "Uruguai"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "7.120 pontos"
- },
- {
-  "titulo": "Por pouco tempo! Resgate passagens pelo Brasil na LATAM a partir de R$ 129",
-  "link": "https://pontospravoar.com/resgate-passagens-brasil-latam-129-reais/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-04T20:03:08-03:00",
-  "resumo": "Planejando sua próxima viagem, mas quer dar aquela economizada? Por pouco tempo, é possível resgatar passagens na LATAM para viajar pelo Brasil, gastando a partir de R$ 129. A seguir, confira os trechos disponíveis e aproveite antes que os preços sofram alterações. Como emitir passagens nacionais na",
-  "tipo": "passagem",
-  "destinos": [
-   "BEL",
-   "MCP",
-   "BSB",
-   "SAO",
-   "NVT",
-   "FLN",
-   "JOI",
-   "POA",
-   "CWB"
-  ],
-  "grupos": [
-   "Centro-Oeste",
-   "Norte",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Sai de Vitória",
-  "viagem_inicio": "2027-02-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "R$ 129"
- },
- {
-  "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 4 de dezembro de 2026",
-  "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-4-dezembro-2026/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-04T20:30:46-03:00",
-  "resumo": "Sextou com o Radar PPV! Chegou a sexta-feira e nossa equipe reuniu as principais oportunidades do universo de pontos, milhas, viagens e promoções. Confira os destaques do dia, acompanhe as ofertas disponíveis e aproveite para começar o fim de semana economizando! Promoções de acúmulo de pontos ¹ pon",
-  "tipo": "milhas",
-  "destinos": [
-   "PAR"
-  ],
-  "grupos": [
-   "Europa"
-  ],
-  "paises": [
-   "França"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
   ],
   "exige_visto": false,
   "relevante": false,

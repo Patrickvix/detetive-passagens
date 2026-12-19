@@ -1,5 +1,158 @@
 [
  {
+  "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 2.800 pontos + taxas",
+  "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-brasil-2800-pontos-taxas/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-19T16:00:27-03:00",
+  "resumo": "Planejando sua próxima viagem? Confira na edição do alerta de passagens deste sábado, 15 opções de trechos pelo Brasil para você emitir, gastando a partir de 2.800 pontos + taxas. Confira as disponibilidades a seguir e aproveite antes que os preços mudem. Passagens nacionais com pontos e milhas Na t",
+  "tipo": "milhas",
+  "destinos": [
+   "BEL",
+   "MCP",
+   "FOR",
+   "SSA",
+   "BPS",
+   "SAO",
+   "RIO",
+   "CNF",
+   "NVT",
+   "JOI",
+   "POA",
+   "CXJ",
+   "CWB"
+  ],
+  "grupos": [
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "2.800 pontos"
+ },
+ {
+  "titulo": "Dois Brasis nas férias: gasto recorde no exterior e tendências de viagens nacionais com orçamento curto",
+  "link": "https://pontospravoar.com/dois-brasis-ferias-gasto-recorde-exterior-tendencias-viagens-nacionais-orcamento-curto/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-19T17:00:30-03:00",
+  "resumo": "As férias de verão de 2026/2027 apresentam duas perspectivas distintas para o viajante brasileiro. De um lado, dados revelam que os brasileiros têm gasto mais em viagens para fora do país do que nunca, com vários destinos novos ganhando espaço. Por outro lado, as pesquisas de intenção recentes també",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-09-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Ainda dá tempo! Cartões GOL Smiles oferecem 1 milha extra por dólar em compras internacionais",
+  "link": "https://pontospravoar.com/ainda-tempo-cartoes-gol-smiles-oferecem-1-milha-extra-dolar-compras-internacionais/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-19T18:00:57-03:00",
+  "resumo": "Ainda dá tempo de aproveitar a oferta destina aos portadores do cartão de crédito GOL Smiles Visa Infinite ou Platinum. Até o dia 31 de dezembro, a Smiles está oferecendo 1 milha bônus por dólar gasto em compras internacionais, tanto pela internet quanto em estabelecimentos físicos. Vamos aos detalh",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Austrian Airlines será a primeira companhia europeia a operar voos diretos para Austrália",
+  "link": "https://passageirodeprimeira.com/austrian-airlines-sera-primeira-companhia-europeia-operar-voos-diretos-australia/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-19T15:40:27-03:00",
+  "resumo": "A partir de 2 de dezembro de 2027, a Austrian Airlines lançará o seu primeiro voo direito para a Austrália, ligando Viena a Perth. Até o momento, nenhuma companhia aérea europeia oferecia um voo sem escalas entre a Europa e o continente australiano. O post Austrian Airlines será a primeira companhia",
+  "tipo": "passagem",
+  "destinos": [
+   "VIE"
+  ],
+  "grupos": [
+   "Europa"
+  ],
+  "paises": [
+   "Áustria"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-12-15",
+  "viagem_fim": "2027-12-15",
+  "categorias": [
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Asiana Airlines realiza últimos voos e encerra 38 anos de história antes de integração à Korean Air",
+  "link": "https://passageirodeprimeira.com/asiana-airlines-realiza-ultimos-voos-e-encerra-38-anos-de-historia-antes-de-integracao-a-korean-air/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-19T18:10:56-03:00",
+  "resumo": "A Asiana Airlines realiza nesta quarta-feira (16) seus últimos voos, encerrando 38 anos de história na aviação. A partir de quinta-feira (17), a companhia se integra à Korean Air, que passará a operar como uma única empresa. O último voo da Asiana será o OZ1073, entre Tóquio-Narita e Seul-Incheon, c",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "American Airlines faz parceria com DoorDash e permite acumular milhas AAdvantage em pedidos de delivery",
+  "link": "https://passageirodeprimeira.com/american-airlines-faz-parceria-com-doordash-e-permite-acumular-milhas-aadvantage-em-pedidos-de-delivery/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-19T19:00:49-03:00",
+  "resumo": "A American Airlines anunciou uma parceria com o DoorDash que permite acumular milhas AAdvantage em pedidos de delivery. Membros elegíveis nos Estados Unidos ganham 1 milha e 1 Loyalty Point para cada dólar gasto, além de um bônus de 2.000 milhas para novos usuários que realizarem um pedido mínimo de",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "2.000 milhas"
+ },
+ {
   "titulo": "Ganhe até 18 mil pontos Azul Fidelidade na primeira conversão da Nomad",
   "link": "https://pontospravoar.com/ganhe-ate-18-mil-pontos-azul-fidelidade-primeira-conversao-nomad/",
   "fonte": "Pontos pra Voar",
@@ -10020,135 +10173,6 @@
   ],
   "exige_visto": false,
   "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Bate-Papo PPV: participe da comunidade gratuita sobre pontos, milhas e viagens",
-  "link": "https://pontospravoar.com/bate-papo-ppv-participe-comunidade-gratuita-sobre-pontos-milhas-viagens/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-05T14:00:15-03:00",
-  "resumo": "Se você gosta de viajar, acumular pontos e milhas e acompanhar os programas de fidelidade, o Bate-Papo PPV é o lugar certo para trocar experiências com outros viajantes. A comunidade é 100% gratuita e reúne pessoas interessadas no universo das viagens, que compartilham dicas, tiram dúvidas e convers",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Tem vídeo novo no YouTube: Como a inteligência artificial está transformando o planejamento de viagens",
-  "link": "https://pontospravoar.com/inteligencia-artificial-nas-viagens-tendencias/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-05T15:00:24-03:00",
-  "resumo": "Tem vídeo novo do Pontos pra Voar no YouTube! No vídeo de hoje, o Welerson Silva comenta 5 tendências divulgadas pela Decolar que mostram como o turismo na América Latina e o uso da inteligência artificial estão evoluindo, além de trazer um alerta essencial para quem usa pontos e milhas. Como a inte",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-05-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Ganhe até 1.000 pontos Esfera com Google Pay e cartões Santander",
-  "link": "https://pontospravoar.com/ganhe-ate-1000-pontos-esfera-com-google-pay-santander/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-05T16:00:58-03:00",
-  "resumo": "O Santander lançou uma campanha promocional que concede até 1.000 pontos Esfera com Google Pay para titulares de cartões elegíveis que cadastrarem seus plásticos ou vincularem suas contas na Carteira do Google até 30 de dezembro de 2026. Como ganhar pontos Esfera com Google Pay Para acumular os pont",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-02-15",
-  "categorias": [
-   "relampago",
-   "proximos"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "1.000 pontos"
- },
- {
-  "titulo": "Vai viajar? Deixe seu carro na Estapar do aeroporto e garanta 10% OFF",
-  "link": "https://passageirodeprimeira.com/vai-viajar-deixe-seu-carro-na-estapar-do-aeroporto-e-garanta-10-off/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-05T11:00:34-03:00",
-  "resumo": "Você sabia que o Passageiro de Primeira tem um cupom exclusivo para economizar na hora de estacionar? Se você for viajar e precisar deixar o seu carro em algum local, use o código 'PP10' [sem aspas] para garantir 10% de desconto em reservas de estacionamento com a Estapar em aeroportos brasileiros. ",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Bradesco Lounge ganha decoração de Natal da Livelo em três aeroportos",
-  "link": "https://passageirodeprimeira.com/bradesco-lounge-ganha-decoracao-de-natal-da-livelo-em-tres-aeroportos/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-05T12:50:13-03:00",
-  "resumo": "Salas Bradesco Lounge de GRU, Congonhas e Curitiba recebem decoração natalina da Livelo, assinada pela arquiteta Kika Mattos. O post Bradesco Lounge ganha decoração de Natal da Livelo em três aeroportos apareceu primeiro em Passageiro de Primeira .",
-  "tipo": "milhas",
-  "destinos": [
-   "SAO",
-   "CWB"
-  ],
-  "grupos": [
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Etihad Guest passa a permitir resgate de milhas em voos domésticos da Maldivian",
-  "link": "https://passageirodeprimeira.com/etihad-guest-passa-a-permitir-resgate-de-milhas-em-voos-domesticos-da-maldivian/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-05T13:40:48-03:00",
-  "resumo": "O Etihad Guest anunciou uma nova parceria com a Maldivian, permitindo que os clientes usem milhas para resgatar passagens em voos operados pela companhia aérea das Maldivas. Agora, é possível emitir bilhetes não só para Malé, mas também para outros destinos nas ilhas, ampliando as opções de viagem p",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": true,
   "preco": null
  }
 ]

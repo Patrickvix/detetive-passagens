@@ -1,5 +1,483 @@
 [
  {
+  "titulo": "Radisson Rewards oferece status VIP após uma única noite",
+  "link": "https://pontospravoar.com/radisson-rewards-oferece-status-vip-apos-uma-unica-hospedagem/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-21T10:00:51-03:00",
+  "resumo": "Promoção do Radisson Rewards permite conquistar o status VIP, categoria mais alta do programa, após apenas uma estadia elegível. Clientes que já têm o status também podem estender sua validade por mais 24 meses. Consiga status VIP do Radisson Rewards O Radisson Rewards está oferecendo um caminho mai",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-12-15",
+  "viagem_fim": "2027-12-15",
+  "categorias": [
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Clientes elite da Delta perdem acesso a lounges da Air France e KLM em voos na Europa",
+  "link": "https://pontospravoar.com/clientes-elite-da-delta-perdem-acesso-a-lounges-da-air-france-e-klm-em-voos-na-europa/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-21T10:30:40-03:00",
+  "resumo": "Delta restringe acesso a salas VIP na Europa para clientes elite que voam com Air France e KLM.  Associados Gold, Platinum e Diamond do SkyMiles deixam de ter entrada gratuita em lounges em viagens realizadas exclusivamente entre países do Espaço Schengen nos voos das duas companhias. Restrição vale",
+  "tipo": "passagem",
+  "destinos": [
+   "BCN",
+   "PAR",
+   "ROM",
+   "AMS"
+  ],
+  "grupos": [
+   "Europa"
+  ],
+  "paises": [
+   "Espanha",
+   "França",
+   "Itália",
+   "Países Baixos"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-05-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 9.800 milhas Smiles + taxas",
+  "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-brasil-9800-milhas-smiles-taxas/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-21T16:13:35-03:00",
+  "resumo": "Quer viajar nos próximos meses, mas o saldo de milhas está baixo? Na edição do alerta de passagens PPV desta segunda-feira, trouxemos opções de voos pelo Brasil na Smiles a partir de 9.800 milhas + taxas. Vamos aos detalhes! Passagens pelo Brasil com milhas Smiles Atenção: A busca dessas emissões fo",
+  "tipo": "milhas",
+  "destinos": [
+   "SSA",
+   "BSB",
+   "SAO",
+   "RIO",
+   "CNF",
+   "POA",
+   "CWB"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "9.800 milhas"
+ },
+ {
+  "titulo": "Etihad Airways terá voos diários para Malta durante o verão europeu",
+  "link": "https://pontospravoar.com/etihad-airways-tera-voos-diarios-para-malta-durante-o-verao-europeu/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-21T16:30:12-03:00",
+  "resumo": "A Etihad Airways incluiu Malta em sua programação para o verão europeu de 2027. A partir de 18 de junho, a companhia ligará Abu Dhabi ao arquipélago mediterrâneo com voos diários, oferecendo aos passageiros novas opções de viagem e conexão entre a Europa, o Oriente Médio, a Ásia e a Austrália. Etiha",
+  "tipo": "passagem",
+  "destinos": [
+   "BSB",
+   "MLA"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Europa"
+  ],
+  "paises": [
+   "Brasil",
+   "Malta"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-06-15",
+  "viagem_fim": "2027-10-15",
+  "categorias": [
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Segue valendo! Ganhe até 18 mil pontos Azul Fidelidade na primeira conversão da Nomad",
+  "link": "https://pontospravoar.com/segue-valendo-ganhe-ate-18-mil-pontos-azul-fidelidade-primeira-conversao-nomad/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-21T17:00:16-03:00",
+  "resumo": "A campanha da Nomad em parceria com o Azul Fidelidade segue valendo! Clientes que abrirem uma conta internacional utilizando o cupom “VOAR18K“ podem ganhar até 18.000 pontos na primeira conversão de reais para dólares ou euros. A promoção é válida até 31 de dezembro. Confira os detalhes e aproveite ",
+  "tipo": "milhas",
+  "destinos": [
+   "SSA",
+   "AMS",
+   "LUX",
+   "ZRH",
+   "ZAG",
+   "ATH",
+   "OSL",
+   "REK",
+   "LCA",
+   "DUB"
+  ],
+  "grupos": [
+   "Europa",
+   "Nordeste"
+  ],
+  "paises": [
+   "Brasil",
+   "Chipre",
+   "Croácia",
+   "Grécia",
+   "Irlanda",
+   "Islândia",
+   "Luxemburgo",
+   "Noruega",
+   "Países Baixos",
+   "Suíça"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-05-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "18 mil pontos"
+ },
+ {
+  "titulo": "Como aproveitar os pontos Esfera para viajar nos feriados de 2027",
+  "link": "https://pontospravoar.com/como-aproveitar-os-pontos-esfera-para-viajar-nos-feriados-de-2027/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-21T17:30:22-03:00",
+  "resumo": "O calendário de feriados de 2027 oferece diversas oportunidades para viajar sem precisar tirar muitos dias de férias. Com um bom planejamento, é possível aproveitar as diferentes formas de acúmulo e resgate de pontos Esfera para economizar em passagens aéreas, hospedagens e outros serviços de viagem",
+  "tipo": "milhas",
+  "destinos": [
+   "FOR",
+   "SSA",
+   "BPS",
+   "REC",
+   "MCZ",
+   "RIO",
+   "CNF",
+   "FLN",
+   "CWB",
+   "IGU",
+   "BUE",
+   "SCL",
+   "MVD"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Argentina",
+   "Brasil",
+   "Chile",
+   "Uruguai"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Alerta de passagens PPV! Trechos no Azul Fidelidade a partir de 3.500 pontos + taxas",
+  "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-azul-fidelidade-3500-pontos-taxas/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-21T18:00:33-03:00",
+  "resumo": "Na última edição do alerta de passagens PPV desta segunda-feira, nossa equipe reuniu opções de trechos nacionais a partir de 3.500 pontos + taxas. Aproveite as disponibilidades a seguir e garanta sua próxima viagem. Passagens nacionais com pontos Azul Fidelidade Atenção: A busca dessas emissões foi ",
+  "tipo": "milhas",
+  "destinos": [
+   "SSA",
+   "BPS",
+   "SAO",
+   "RIO",
+   "CNF",
+   "POA",
+   "CWB",
+   "IGU"
+  ],
+  "grupos": [
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "3.500 pontos"
+ },
+ {
+  "titulo": "Categorias da Smiles – Como conquistar cada status e quais os benefícios",
+  "link": "https://pontospravoar.com/categorias-smiles/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-21T18:30:08-03:00",
+  "resumo": "Conheça as diferentes categorias da Smiles, os benefícios oferecidos aos clientes de cada uma delas e saiba o que é preciso fazer para subir de categoria no programa de fidelidade da GOL. Se você viaja com uma certa frequência, muito provavelmente já sabe que ter status em um programa de fidelidade ",
+  "tipo": "milhas",
+  "destinos": [
+   "FOR",
+   "SAO",
+   "RIO",
+   "POA",
+   "BUE"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Argentina",
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-12-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Natal Sam’s Club! Aproveite 50% de desconto na assinatura e ganhe cupom de R$ 70 OFF",
+  "link": "https://pontospravoar.com/natal-sams-club-aproveite-50-porcento-desconto-assinatura-ganhe-cupom-70-porcento-off/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-21T19:00:49-03:00",
+  "resumo": "Aproveite a oferta de Natal do Sam’s Club! Em parceria com o Pontos pra Voar, o clube de compras está com 50% de desconto na assinatura anual. Além disso, oferece um cupom de R$ 70 OFF em compras e um adicional totalmente gratuito. A seguir, confira os detalhes e não deixe para a última hora.…",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-05-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "R$ 70"
+ },
+ {
+  "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 21 de dezembro de 2026",
+  "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-21-dezembro-2026/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-21T20:00:22-03:00",
+  "resumo": "Segunda-feira é dia de começar a semana bem informado! Reunimos as principais notícias e oportunidades do universo de pontos, milhas e viagens para você acompanhar as novidades no Radar PPV. Confira! Promoções de acúmulo de pontos ¹ pontos por dólar. Promoções de transferência de pontos Compra de po",
+  "tipo": "milhas",
+  "destinos": [
+   "PAR"
+  ],
+  "grupos": [
+   "Europa"
+  ],
+  "paises": [
+   "França"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "LATAM anuncia voos diretos de Brasília, Curitiba e Fortaleza para Buenos Aires em 2027",
+  "link": "https://passageirodeprimeira.com/latam-anuncia-voos-diretos-de-brasilia-curitiba-e-fortaleza-para-buenos-aires-em-2027/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-21T17:00:36-03:00",
+  "resumo": "A LATAM anunciou novas rotas diretas entre Brasília, Curitiba e Fortaleza para Buenos Aires em 2027, com operações começando entre março e junho. As passagens já estão disponíveis e as frequências variam entre três a quatro voos semanais, dependendo da cidade de origem. Com essa expansão, a companhi",
+  "tipo": "passagem",
+  "destinos": [
+   "FOR",
+   "BSB",
+   "CWB",
+   "BUE"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Centro-Oeste",
+   "Nordeste",
+   "Sul"
+  ],
+  "paises": [
+   "Argentina",
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-03-15",
+  "viagem_fim": "2027-06-15",
+  "categorias": [
+   "proximos",
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Segue valendo! Abra a sua Conta Global Revolut e garanta 5.000 pontos",
+  "link": "https://passageirodeprimeira.com/segue-valendo-abra-a-sua-conta-global-revolut-e-garanta-5-000-pontos/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-21T17:30:29-03:00",
+  "resumo": "A Revolut está oferecendo 5.000 pontos para abrir sua Conta Global através do nosso link e acumular R$ 150 em gastos com o cartão. A oferta é válida até 31 de dezembro de 2026. Confira! O post Segue valendo! Abra a sua Conta Global Revolut e garanta 5.000 pontos apareceu primeiro em Passageiro de Pr",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "5.000 pontos"
+ },
+ {
+  "titulo": "Resgate passagens aéreas na Livelo a partir de 5.300 pontos + taxas",
+  "link": "https://passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-21T18:00:21-03:00",
+  "resumo": "A Livelo está oferecendo passagens aéreas a partir de 5.300 pontos + taxas. Nessa matéria, te mostramos alguns exemplos para destinos nacionais. A oferta é válida até 4 de janeiro. Confira! O post Resgate passagens aéreas na Livelo a partir de 5.300 pontos + taxas apareceu primeiro em Passageiro de ",
+  "tipo": "milhas",
+  "destinos": [
+   "FOR",
+   "PAR"
+  ],
+  "grupos": [
+   "Europa",
+   "Nordeste"
+  ],
+  "paises": [
+   "Brasil",
+   "França"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "5.300 pontos"
+ },
+ {
+  "titulo": "Retrospectiva 2026! As melhores passagens dos Grupos de Alerta do PP publicadas no site",
+  "link": "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-passagens-dos-grupos-de-alerta-do-pp-publicadas-no-site/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-21T18:30:48-03:00",
+  "resumo": "Nesta Retrospectiva de 2026, relembramos as melhores passagens compartilhadas nos Grupos de Alertas do PP, como voos para Madri a partir de 79 mil milhas Smiles e trechos para Nova York por apenas 26 mil milhas. Também destacamos ofertas incríveis, como voos para Buenos Aires a partir de 15 mil pont",
+  "tipo": "passagem",
+  "destinos": [
+   "BUE",
+   "MAD"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Europa"
+  ],
+  "paises": [
+   "Argentina",
+   "Espanha"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "79 mil milhas ou 26 mil milhas"
+ },
+ {
+  "titulo": "Voe de Fortaleza para Paris a partir de 89 mil milhas Smiles + taxas",
+  "link": "https://passageirodeprimeira.com/voe-de-fortaleza-para-paris-a-partir-de-89-mil-milhas-smiles-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-21T19:00:14-03:00",
+  "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes ida e volta entre Fortaleza (FOR) e Paris (CDG). Os voos são operados pela Air France e a emissão pode ser feita a partir de 89.700 milhas Smiles + taxas o trecho. Confira! O post Voe de Fortaleza para Paris a part",
+  "tipo": "milhas",
+  "destinos": [
+   "FOR",
+   "PAR"
+  ],
+  "grupos": [
+   "Europa",
+   "Nordeste"
+  ],
+  "paises": [
+   "Brasil",
+   "França"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "89 mil milhas"
+ },
+ {
   "titulo": "Natal na Livelo! Ganhe até 15 pontos por real em mais de 80 lojas parceiras",
   "link": "https://pontospravoar.com/natal-livelo-ganhe-ate-15-pontos-real-mais-80-lojas-parceiras/",
   "fonte": "Pontos pra Voar",
@@ -9762,426 +10240,5 @@
   "exige_visto": false,
   "relevante": false,
   "preco": null
- },
- {
-  "titulo": "Reserve uma hospedagem e ganhe um bônus de 5.000 pontos Reward no ALL Accor",
-  "link": "https://pontospravoar.com/reserve-hospedagem-ganhe-bonus-5000-pontos-reward-all-accor/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-07T13:00:19-03:00",
-  "resumo": "O ALL Accor está oferecendo 5.000 pontos Reward bônus, equivalentes a € 100, para os associados selecionados que realizarem uma reserva até o dia 20 de dezembro e se hospedarem até o dia 22 de janeiro. Abaixo, confira os detalhes da promoção. Ganhe 5.000 pontos Reward no ALL Accor O ALL Accor lançou",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-01-15",
-  "categorias": [
-   "relampago",
-   "proximos"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "5.000 pontos"
- },
- {
-  "titulo": "Voos da LATAM em Ji-Paraná estreiam e ligam Rondônia a Guarulhos com o Embraer E195-E2",
-  "link": "https://pontospravoar.com/voos-da-latam-em-ji-parana-rondonia-embraer-e195-e2/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-07T13:30:01-03:00",
-  "resumo": "A LATAM Airlines Brasil inaugurou nesta segunda-feira (7) os voos da LATAM em Ji-Paraná (RO), conectando um dos principais polos econômicos do interior de Rondônia diretamente ao aeroporto de São Paulo/Guarulhos. A nova rota conta com quatro frequências semanais operadas pelos modernos jatos Embraer",
-  "tipo": "passagem",
-  "destinos": [
-   "SAO",
-   "FLN"
-  ],
-  "grupos": [
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": null
- },
- {
-  "titulo": "Transfira pontos do Itaú para o Azul Fidelidade e ganhe até 100% de bônus",
-  "link": "https://pontospravoar.com/transfira-pontos-itau-azul-fidelidade-ganhe-ate-100-porcento-bonus/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-07T14:00:22-03:00",
-  "resumo": "O Azul Fidelidade lançou uma nova oportunidade para quem deseja turbinar o saldo de milhas. Desta vez, os clientes podem garantir até 100% de bônus na transferência de pontos do Itaú. Confira os detalhes da campanha e saiba como participar! Azul Fidelidade e Itaú Para esta campanha, a bonificação es",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Alerta PPV: encontre passagens a partir de 3.273 milhas LATAM Pass",
-  "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-07T15:00:14-03:00",
-  "resumo": "O Alerta PPV está no ar com novas oportunidades para quem deseja viajar usando milhas LATAM Pass. Encontramos passagens a partir de 3.273 milhas + taxas em diferentes trechos. Confira a seleção e veja onde é possível aproveitar. Passagens nacionais no LATAM Pass Para garantir as suas passagens nacio",
-  "tipo": "milhas",
-  "destinos": [
-   "BEL",
-   "MCP",
-   "FOR",
-   "SAO",
-   "NVT",
-   "FLN",
-   "POA",
-   "CWB"
-  ],
-  "grupos": [
-   "Nordeste",
-   "Norte",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-02-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "3.273 milhas"
- },
- {
-  "titulo": "Alerta PPV! Passagens internacionais a partir de 35.500 milhas Smiles + taxas",
-  "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-35500-milhas-smiles-taxas/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-07T17:00:38-03:00",
-  "resumo": "No alerta de passagens PPV de hoje, reunimos diversas oportunidades de resgate para destinos internacionais a partir de apenas 35.500 milhas Smiles + taxas. Abaixo, veja as opções e as datas disponíveis! Passagens internacionais com milhas Smiles Atenção: A busca dessas emissões foi realizada no mom",
-  "tipo": "milhas",
-  "destinos": [
-   "BEL",
-   "MAO",
-   "SSA",
-   "REC",
-   "BSB",
-   "SAO",
-   "RIO",
-   "POA",
-   "BUE",
-   "VVI"
-  ],
-  "grupos": [
-   "América do Sul",
-   "Centro-Oeste",
-   "Nordeste",
-   "Norte",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Argentina",
-   "Bolívia",
-   "Brasil"
-  ],
-  "origem": "Sai de Vitória",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "35.500 milhas"
- },
- {
-  "titulo": "Nomad e Smiles: aproveite até 45.000 milhas na primeira conversão",
-  "link": "https://pontospravoar.com/nomad-smiles-aproveite-ate-45000-milhas-primeira-conversao/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-07T18:00:35-03:00",
-  "resumo": "A Nomad está com uma oferta para novos clientes que desejam acumular milhas Smiles. Ao abrir uma conta utilizando o cupom PONTOS45M, é possível garantir até 45.000 milhas Smiles na primeira conversão. Confira os principais detalhes da campanha, veja as condições e saiba como aproveitar! Promoção Nom",
-  "tipo": "milhas",
-  "destinos": [
-   "SSA",
-   "AMS",
-   "LUX",
-   "ZRH",
-   "ZAG",
-   "ATH",
-   "OSL",
-   "REK",
-   "LCA",
-   "DUB"
-  ],
-  "grupos": [
-   "Europa",
-   "Nordeste"
-  ],
-  "paises": [
-   "Brasil",
-   "Chipre",
-   "Croácia",
-   "Grécia",
-   "Irlanda",
-   "Islândia",
-   "Luxemburgo",
-   "Noruega",
-   "Países Baixos",
-   "Suíça"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-05-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "45.000 milhas"
- },
- {
-  "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 2.800 pontos Azul Fidelidade + taxas",
-  "link": "https://pontospravoar.com/alerta-ppv-passagens-brasil-2800-pontos-azul-fidelidade-taxas/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-07T18:37:56-03:00",
-  "resumo": "Na última edição do alerta de passagens PPV desta segunda-feira, reunimos opções de trechos para emitir com pontos Azul Fidelidade. Abaixo, confira opções a partir de 2.800 pontos + taxas! Passagens nacionais com pontos Azul Fidelidade Atenção: A busca dessas emissões foi realizada no momento da pro",
-  "tipo": "milhas",
-  "destinos": [
-   "BPS",
-   "REC",
-   "BSB",
-   "SAO",
-   "RIO",
-   "CNF",
-   "FLN",
-   "POA",
-   "CWB"
-  ],
-  "grupos": [
-   "Centro-Oeste",
-   "Nordeste",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "2.800 pontos"
- },
- {
-  "titulo": "Promoção Milhanário da Smiles sorteará 4,5 milhões de milhas",
-  "link": "https://pontospravoar.com/promocao-milhanario-smiles-sorteara-4-5-milhoes-milhas/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-07T19:00:10-03:00",
-  "resumo": "A Smiles lançou a Promoção Milhanário da Smiles, campanha voltada aos titulares dos Cartões de Crédito GOL Smiles que distribuirá 4,5 milhões de milhas ao longo de três sorteios mensais pela Loteria Federal. Com o tema “Você pode ser um Milhanário”, a ação permanece válida entre 4 de dezembro de 202",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-03-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Turbo Livelo: multiplique em até 15x seus pontos com desconto",
-  "link": "https://pontospravoar.com/turbo-livelo-multiplique-ate-15x-pontos-desconto/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-07T19:30:12-03:00",
-  "resumo": "A Livelo liberou uma nova oferta no Turbo Livelo! Desta vez, oferece a possibilidade de multiplicar seus pontos em até 15x. Além disso, se optar pelo pagamento via Pix, consegue um desconto extra. Confira os detalhes a seguir. Turbo Livelo A Livelo oferece a seus clientes a possibilidade de multipli",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2026-12-15",
-  "categorias": [
-   "relampago"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 7 de dezembro de 2026",
-  "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-7-dezembro-2026/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-07T20:00:02-03:00",
-  "resumo": "A semana começa com novas oportunidades no universo de pontos, milhas e viagens! Nossa equipe reuniu os principais destaques desta segunda-feira para facilitar sua busca por promoções e ajudar você a aproveitar boas oportunidades. Confira o Radar PPV! Promoções de acúmulo de pontos ¹ pontos por dóla",
-  "tipo": "milhas",
-  "destinos": [
-   "NVT",
-   "PAR"
-  ],
-  "grupos": [
-   "Europa",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil",
-   "França"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Transfira pontos Sicredi para a Smiles com até 70% de bônus",
-  "link": "https://passageirodeprimeira.com/transfira-pontos-sicredi-para-smiles-com-ate-70-bonus/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-07T10:56:33-03:00",
-  "resumo": "A Smiles está oferecendo até 70% de bônus nas transferências de pontos do Sicredi. A oferta é válida até amanhã (8). Confira! O post Transfira pontos Sicredi para a Smiles com até 70% de bônus apareceu primeiro em Passageiro de Primeira .",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Hotéis de luxo no Nordeste a partir de R$ 1.442 por noite para duas pessoas na Azul Viagens",
-  "link": "https://passageirodeprimeira.com/hoteis-luxo-nordeste-a-partir-r-1-442-por-noite-duas-pessoas-azul-viagens/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-07T11:26:50-03:00",
-  "resumo": "A Azul Viagens está com ofertas de hospedagem em reais para diferentes destinos do Nordeste, com estadias de até sete dias a partir de R$ 1.442 para duas pessoas. As opções estão disponíveis no site da Azul. Confira! O post Hotéis de luxo no Nordeste a partir de R$ 1.442 por noite para duas pessoas ",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 1.442"
- },
- {
-  "titulo": "Livelo oferece até 20% OFF em voos para Navegantes",
-  "link": "https://passageirodeprimeira.com/livelo-oferece-ate-20-off-em-voos-para-navegantes/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-07T11:56:05-03:00",
-  "resumo": "A Livelo está oferecendo até 20% de desconto na emissão de passagens aéreas para Navegantes com o cupom \"BETOCAR20\", exclusivo para assinantes do Clube Livelo. A promoção é válida até 23h59 de quarta-feira (9) e se aplica tanto para resgates em pontos quanto na opção de 'Pontos + Dinheiro'. Não perc",
-  "tipo": "milhas",
-  "destinos": [
-   "NVT"
-  ],
-  "grupos": [
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos do Itaú",
-  "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-itau-3/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-07T12:26:09-03:00",
-  "resumo": "A Azul Fidelidade está oferecendo até 70% de bônus nas transferências de pontos do Itaú, além de até 30% de bônus extra para assinantes do Clube Azul. A promoção é válida até amanhã (8) e os pontos bônus serão creditados em até 15 dias úteis após o término da campanha. Não perca a chance de maximiza",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Acumule até 170 mil milhas em 12 meses com o Club TAP Miles&Go – CPM a partir de R$ 44,64",
-  "link": "https://passageirodeprimeira.com/acumule-ate-170-mil-milhas-em-12-meses-com-o-club-tap-milesgo-cpm-a-partir-de-r-4464/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-07T13:30:47-03:00",
-  "resumo": "O Club TAP Miles&Go está oferecendo até 170 mil milhas ao longo de 12 meses na assinatura ou renovação dos planos Top, Platinum e Platinum+. Na oferta, que é válida até o dia 16 de dezembro, é possível gerar o milheiro a partir de R$ 44,64. O post Acumule até 170 mil milhas em 12 meses com o Club TA",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 44,64 ou 170 mil milhas"
  }
 ]

@@ -1,5 +1,56 @@
 [
  {
+  "titulo": "LATAM anuncia três novas rotas diretas do Brasil para Buenos Aires em 2027",
+  "link": "https://pontospravoar.com/latam-anuncia-tres-novas-rotas-diretas-do-brasil-para-buenos-aires-em-2027/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-23T15:00:14-03:00",
+  "resumo": "A LATAM anunciou três novas rotas diretas para Buenos Aires, na Argentina, com partidas de Brasília, Curitiba e Fortaleza em 2027. As passagens já estão à venda e os novos voos terão até quatro frequências semanais, dependendo da cidade de origem. latamairlines.com Novos voos da LATAM para Buenos Ai",
+  "tipo": "passagem",
+  "destinos": [
+   "FOR",
+   "REC",
+   "MCZ",
+   "BSB",
+   "SAO",
+   "RIO",
+   "FLN",
+   "POA",
+   "CWB",
+   "BUE",
+   "BRC",
+   "MDZ",
+   "USH",
+   "PAR",
+   "TIA"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Centro-Oeste",
+   "Europa",
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Albânia",
+   "Argentina",
+   "Brasil",
+   "França"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-10-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
   "titulo": "Alerta PPV! 15 opções de voos para o Nordeste a partir de 7 mil pontos Azul Fidelidade",
   "link": "https://pontospravoar.com/alerta-ppv-15-opcoes-de-voos-para-o-nordeste-a-partir-de-7-mil-pontos-azul-fidelidade/",
   "fonte": "Pontos pra Voar",
@@ -10230,26 +10281,6 @@
    "proximos",
    "medio",
    "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Livelo oferece 20% de desconto em passagens para Cancún e Punta Cana",
-  "link": "https://passageirodeprimeira.com/livelo-oferece-20-de-desconto-em-passagens-para-cancun-e-punta-cana/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-09T12:20:35-03:00",
-  "resumo": "A Livelo está oferecendo 20% de desconto na compra de passagens para Cancún e Punta Cana. É necessário utilizar o cupom \"CARIBE20\" [sem aspas]. A promoção é válida até 10h de segunda-feira (14). O post Livelo oferece 20% de desconto em passagens para Cancún e Punta Cana apareceu primeiro em Passagei",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
   ],
   "exige_visto": false,
   "relevante": false,

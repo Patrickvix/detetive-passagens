@@ -1,5 +1,62 @@
 [
  {
+  "titulo": "Vai viajar? Conheça os benefícios do cartão Azul Itaú",
+  "link": "https://pontospravoar.com/vai-viajar-conheca-beneficios-cartao-azul-itau/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-24T08:00:13-03:00",
+  "resumo": "Os benefícios do cartão Azul Itaú incluem acúmulo de pontos nas compras e, conforme a versão, bagagem gratuita, embarque preferencial, acesso a salas VIP e vantagens exclusivas em passagens. Para quem viaja com a Azul, essas facilidades podem trazer economia e conforto antes mesmo de chegar ao desti",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO",
+   "PAR",
+   "TIA"
+  ],
+  "grupos": [
+   "Europa",
+   "Sudeste"
+  ],
+  "paises": [
+   "Albânia",
+   "Brasil",
+   "França"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-05-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Quando vale a pena transferir pontos Livelo para o LATAM Pass?",
+  "link": "https://passageirodeprimeira.com/quando-vale-a-pena-transferir-pontos-livelo-para-o-latam-pass/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-24T08:00:08-03:00",
+  "resumo": "Transferir pontos Livelo para o LATAM Pass pode ser vantajoso, especialmente durante promoções de transferência bonificada. Com campanhas que oferecem milhas extras, é possível aumentar seu saldo e garantir passagens com condições melhores. Neste guia, explicamos quando essa estratégia faz sentido e",
+  "tipo": "milhas",
+  "destinos": [
+   "SAO"
+  ],
+  "grupos": [
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
   "titulo": "LATAM anuncia três novas rotas diretas do Brasil para Buenos Aires em 2027",
   "link": "https://pontospravoar.com/latam-anuncia-tres-novas-rotas-diretas-do-brasil-para-buenos-aires-em-2027/",
   "fonte": "Pontos pra Voar",
@@ -10230,60 +10287,5 @@
   "exige_visto": false,
   "relevante": false,
   "preco": "28 mil milhas"
- },
- {
-  "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Inter Loop",
-  "link": "https://pontospravoar.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-do-inter-loop/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-09T19:00:58-03:00",
-  "resumo": "Não perca o prazo! A promoção do Azul Fidelidade em parceria com o Inter Loop, que oferece até 100% de bônus nas transferências de pontos, termina hoje. Além disso, os clientes podem garantir 1.000 pontos bônus na primeira transferência. Confira as condições da campanha e saiba como aproveitar antes",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "1.000 pontos"
- },
- {
-  "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 9 de dezembro de 2026",
-  "link": "https://pontospravoar.com/radar-ppv-resumo-das-promocoes-de-acumulo-e-transferencia-de-pontos-do-dia-9-de-dezembro-de-2026/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-09T20:00:51-03:00",
-  "resumo": "Chegamos à metade da semana com novas oportunidades para quem gosta de viajar e economizar! Nesta quarta-feira, reunimos os principais destaques do universo de pontos, milhas e viagens em mais uma edição do Radar PPV. Confira! Promoções de acúmulo de pontos ¹ pontos por dólar. Promoções de transferê",
-  "tipo": "milhas",
-  "destinos": [
-   "NVT",
-   "PAR"
-  ],
-  "grupos": [
-   "Europa",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil",
-   "França"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
  }
 ]

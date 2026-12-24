@@ -1,5 +1,553 @@
 [
  {
+  "titulo": "Alerta PPV! Azul pelo Mundo tem voos para Buenos Aires a partir de 18.500 pontos",
+  "link": "https://pontospravoar.com/alerta-ppv-azul-pelo-mundo-tem-voos-para-buenos-aires-a-partir-de-18-500-pontos/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-24T10:00:48-03:00",
+  "resumo": "Buenos Aires é o destaque do Alerta de Passagens PPV desta quinta-feira! Nossa equipe encontrou boas oportunidades de emissões no Azul pelo Mundo, com voos saindo de São Paulo para Buenos Aires, operados pela Air Canada, a partir de apenas 18.500 pontos Azul Fidelidade + taxas. Confira as datas disp",
+  "tipo": "milhas",
+  "destinos": [
+   "SAO",
+   "BUE"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Sudeste"
+  ],
+  "paises": [
+   "Argentina",
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "18.500 pontos"
+ },
+ {
+  "titulo": "Voo da Azul entre Confins e Punta del Este estreia nesta sexta-feira",
+  "link": "https://pontospravoar.com/voo-da-azul-entre-confins-e-punta-del-este/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-24T11:00:10-03:00",
+  "resumo": "Inicia nesta sexta-feira, 25 de dezembro de 2026, o novo voo da Azul entre Confins e Punta del Este, no Uruguai, ampliando as opções internacionais diretas a partir de Minas Gerais. A operação sazonal para a alta temporada de verão seguirá até fevereiro de 2027, contando com duas frequências semanai",
+  "tipo": "passagem",
+  "destinos": [
+   "BSB",
+   "RIO",
+   "CNF",
+   "PDP",
+   "LIS"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Centro-Oeste",
+   "Europa",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil",
+   "Portugal",
+   "Uruguai"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-02-15",
+  "categorias": [
+   "relampago",
+   "proximos"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Clube Livelo Essencial oferece 23 mil pontos para novos assinantes",
+  "link": "https://pontospravoar.com/clube-livelo-essencial-oferece-23-mil-pontos-para-novos-assinantes/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-24T12:00:17-03:00",
+  "resumo": "A Livelo está com uma campanha de adesão ao Clube Livelo Essencial, que permite aos novos assinantes acumular 23 mil pontos, tanto na modalidade mensal quanto na anual. A promoção é válida até o dia 30 de dezembro. Confira os valores de cada modalidade, as condições da campanha e veja como aproveita",
+  "tipo": "milhas",
+  "destinos": [
+   "BUE"
+  ],
+  "grupos": [
+   "América do Sul"
+  ],
+  "paises": [
+   "Argentina"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-09-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "23 mil pontos"
+ },
+ {
+  "titulo": "TAP terá 15 voos semanais entre o Rio de Janeiro e Lisboa em 2027",
+  "link": "https://pontospravoar.com/voos-tap-rio-lisboa-2027/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-24T13:00:05-03:00",
+  "resumo": "A oferta de voos da TAP entre Rio e Lisboa aumentará a partir de 28 de março de 2027, quando terá início a temporada de verão europeu. Com a inclusão de mais uma frequência semanal, a companhia portuguesa passará a oferecer 15 voos por semana entre as duas cidades. Pelo visto, a TAP está bastante…",
+  "tipo": "passagem",
+  "destinos": [
+   "SLZ",
+   "BSB",
+   "SAO",
+   "RIO",
+   "CNF",
+   "CWB",
+   "PDP",
+   "LIS"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Centro-Oeste",
+   "Europa",
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil",
+   "Portugal",
+   "Uruguai"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-09-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Alerta PPV! Confira 15 trechos internacionais a partir de 30 mil milhas Smiles",
+  "link": "https://pontospravoar.com/alerta-ppv-confira-15-trechos-internacionais-a-partir-de-30-mil-milhas-smiles/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-24T14:00:47-03:00",
+  "resumo": "Já começou a pensar nas viagens de 2027? Se conhecer um novo país está entre os seus planos, vale dar uma olhada na seleção de hoje do Alerta de Passagens PPV. Encontramos voos para diferentes destinos internacionais a partir de 30 mil milhas Smiles + taxas. Quem sabe a sua próxima viagem não está e",
+  "tipo": "milhas",
+  "destinos": [
+   "BEL",
+   "MAO",
+   "FOR",
+   "REC",
+   "MCZ",
+   "SAO",
+   "RIO",
+   "CNF",
+   "FLN",
+   "CWB",
+   "IGU",
+   "BUE",
+   "SCL",
+   "MVD",
+   "VVI",
+   "LIS",
+   "PAR"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Europa",
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Argentina",
+   "Bolívia",
+   "Brasil",
+   "Chile",
+   "França",
+   "Portugal",
+   "Uruguai"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "30 mil milhas"
+ },
+ {
+  "titulo": "Banco do Brasil confirma nova sala VIP no Aeroporto de Brasília para 2027",
+  "link": "https://pontospravoar.com/sala-vip-banco-do-brasil-brasilia/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-24T15:00:53-03:00",
+  "resumo": "A nova sala VIP do Banco do Brasil em Brasília deverá ser inaugurada até março de 2027. Esta será a segunda unidade da Casa BB, estratégia do banco para atrair e fidelizar clientes de alta renda, principalmente dos segmentos Estilo e Private. Nova sala VIP do Banco do Brasil em Brasília Depois de in",
+  "tipo": "passagem",
+  "destinos": [
+   "FOR",
+   "BSB",
+   "SAO",
+   "RIO",
+   "CNF",
+   "POA",
+   "PDP",
+   "LIS"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Centro-Oeste",
+   "Europa",
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil",
+   "Portugal",
+   "Uruguai"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-09-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Oportunidade para emitir a Primeira Classe da Lufthansa comprando milhas no Miles&More",
+  "link": "https://passageirodeprimeira.com/oportunidade-para-emitir-a-primeira-classe-da-lufthansa-comprando-milhas-no-milesmore-2/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-24T10:17:24-03:00",
+  "resumo": "A Lufthansa está oferecendo uma oportunidade imperdível para emitir passagens na Primeira Classe através do Miles&More, com uma campanha que garante 60% de bônus na compra de milhas. Os pacotes variam de 8.000 a 240.000 milhas, com CPM a partir de € 11,04, tornando a compra em euros mais vantajosa. ",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "240.000 milhas"
+ },
+ {
+  "titulo": "Voe para Lima a partir de 13 mil Avios + taxas o trecho",
+  "link": "https://passageirodeprimeira.com/voe-para-lima-a-partir-de-13-mil-avios-taxas-o-trecho/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-24T11:32:21-03:00",
+  "resumo": "[Alerta] Alerta direto dos Grupos do PP no WhatsApp! Encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Lima (LIM) a partir de 13.000 Avios Privilege Club + taxas o trecho. Os voos são operados pela LATAM e essa é uma ótima oportunidade para quem quer explorar a capital p",
+  "tipo": "milhas",
+  "destinos": [
+   "SAO",
+   "LIM"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil",
+   "Peru"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "É NATAL! Últimos cupons com 30% OFF nos Alertas do PP",
+  "link": "https://passageirodeprimeira.com/e-natal-liberamos-apenas-5-cupons-com-30-off-nos-alertas-do-pp/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-24T12:20:20-03:00",
+  "resumo": "Corre! O Papai Noel deixou apenas 5 cupons de uso único com 30% OFF no plano anual dos Alertas de Viagem do PP, e eles podem acabar em minutos. Garanta o seu presente de Natal e comece 2024 recebendo as melhores oportunidades de passagens com milhas. O post É NATAL! Últimos cupons com 30% OFF nos Al",
+  "tipo": "passagem",
+  "destinos": [
+   "NAT"
+  ],
+  "grupos": [
+   "Nordeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "5 sugestões de voos à Europa em 2027 com milhas Smiles",
+  "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-a-europa-em-2027-com-milhas-smiles/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-24T12:40:45-03:00",
+  "resumo": "Pensando em viajar para a Europa em 2027? 🛫 Nesta matéria, sugerimos 5 opções de resgates de voos para lá a partir de 85.000 milhas Smiles por trecho. O melhor valor é para assinantes do Clube Smiles, assine clicando aqui e usando o cupom “VEMPROCLUBE” [sem aspas] e ganhe até 14 mil milhas na hora. ",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "14 mil milhas ou 85.000 milhas"
+ },
+ {
+  "titulo": "LATAM distribui mais de 50 mil fatias de panetone em voos no Natal",
+  "link": "https://passageirodeprimeira.com/latam-distribui-mais-de-50-mil-fatias-de-panetone-em-voos-no-natal/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-24T14:00:06-03:00",
+  "resumo": "A LATAM e a Bauducco vão distribuir mais de 50 mil fatias de panetone em 280 voos domésticos nos dias 24 e 25 de dezembro. A ação será realizada em voos com partida dos aeroportos de Congonhas e Guarulhos, levando o clima natalino a mais de 50 cidades brasileiras. Além disso, haverá degustação do pa",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO"
+  ],
+  "grupos": [
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Várias cidades",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Receba até 40 mil milhas na adesão do Cartão LATAM Pass Itaú",
+  "link": "https://passageirodeprimeira.com/receba-ate-40-mil-milhas-na-adesao-do-cartao-latam-pass-itau/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-24T15:40:05-03:00",
+  "resumo": "[Oferta] Muito bom! Ao solicitar os cartões LATAM Pass Itaú Black ou Platinum, você pode ganhar até 40.000 milhas bônus ao atingir a meta de gastos nas três primeiras faturas. A promoção é uma ótima oportunidade para quem quer turbinar seu saldo no LATAM Pass! O post Receba até 40 mil milhas na ades",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "40 mil milhas"
+ },
+ {
+  "titulo": "Última chamada! Mais de 300 mil voos nacionais da Azul, Gol e Latam a partir de R$ 304 ida e volta!",
+  "link": "https://www.melhoresdestinos.com.br/promocao/passagens-nacionais-23-12-26",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-23T17:44:38-03:00",
+  "resumo": "Este é oficialmente o último post de promoções de passagens aéreas do ano (ou não, afinal a gente tá sempre de olho!). Bora aproveitar os melhores preços da Azul, Gol e Latam, com voos a partir de R$ 304 ida e volta! Dentre os destaques estão os preços para voar para Floripa no verão! Tem…",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO",
+   "FLN",
+   "POA"
+  ],
+  "grupos": [
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 304"
+ },
+ {
+  "titulo": "Prometido para janeiro pelo governo, primeiro voo internacional de Cuiabá ainda não tem data de estreia",
+  "link": "https://www.melhoresdestinos.com.br/voos-cuiaba-buenos-aires.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-23T18:01:04-03:00",
+  "resumo": "O primeiro voo internacional da história do Aeroporto de Cuiabá, que deverá ligar a capital de Mato Grosso a Buenos Aires, na Argentina, ainda não tem data de estreia confirmada. Em setembro, quando a notícia da operação surgiu pela primeira vez, a promessa do governo estadual era de que a Gol inici",
+  "tipo": "passagem",
+  "destinos": [
+   "CGB",
+   "BUE"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Centro-Oeste"
+  ],
+  "paises": [
+   "Argentina",
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-09-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Boas festas! Iberia prepara fim de ano com comidas especiais, carta para o Papai Noel e filmes clássicos",
+  "link": "https://www.melhoresdestinos.com.br/iberia-acoes-natal.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-24T05:00:08-03:00",
+  "resumo": "A companhia aérea espanhola Iberia está com uma série de ações especiais para os passageiros neste fim de ano. De comidas especiais a filmes de Natal a bordo, a empresa preparou uma programação para quem embarcar nos próximos dias e que segue até 6 de janeiro. Atualmente, a Iberia conta com voos dir",
+  "tipo": "passagem",
+  "destinos": [
+   "FOR",
+   "REC",
+   "SAO",
+   "RIO",
+   "MAD"
+  ],
+  "grupos": [
+   "Europa",
+   "Nordeste",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil",
+   "Espanha"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-09-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Oportunidade! Mala de bordo Swiss Move por apenas R$ 130 com cupom na loja oficial",
+  "link": "https://www.melhorescartoes.com.br/mala-bordo-swiss-move-cupom-mercado-livre-24dez26.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-24T08:38:59-03:00",
+  "resumo": "A loja oficial da Swiss Move no Mercado Livre está com uma ótima oportunidade para quem precisa de uma mala nova para as próximas viagens. O modelo de bordo Tokio 10kg está saindo por apenas R$ 130,50 com cupom de desconto, em 1x no cartão de crédito ou no Pix. Para efeito de comparação, no…",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2026-12-24",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "R$ 130"
+ },
+ {
+  "titulo": "Fim de uma era! Famoso aquário de Miami dará lugar a novo complexo turístico",
+  "link": "https://www.melhoresdestinos.com.br/novo-complexo-turistico-miami-seaquarium.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-24T09:14:25-03:00",
+  "resumo": "O antigo Miami Seaquarium, que durante décadas foi uma das atrações mais populares de Miami e fechou as portas em 2025, dará lugar a um novo complexo turístico. Com investimento previsto de pelo menos US$ 100 milhões, o empreendimento contará com aquário, restaurantes, lojas, marina e áreas de lazer",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Azul estreia amanhã voos inéditos e de curta duração entre Belo Horizonte para Punta del Este",
+  "link": "https://www.melhoresdestinos.com.br/voos-bh-punta-del-este-azul.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-24T10:36:05-03:00",
+  "resumo": "No dia de Natal, a companhia aérea Azul estreará voos diretos entre Belo Horizonte e Punta del Este, no Uruguai. A operação é inédita e terá como foco a alta temporada de verão – por isso, será encerrada em 12 de fevereiro. A empresa alocou duas frequências semanais na rota, com saída de BH no…",
+  "tipo": "passagem",
+  "destinos": [
+   "CNF",
+   "POA",
+   "PDP"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil",
+   "Uruguai"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-02-15",
+  "categorias": [
+   "relampago",
+   "proximos"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
   "titulo": "Vai viajar? Conheça os benefícios do cartão Azul Itaú",
   "link": "https://pontospravoar.com/vai-viajar-conheca-beneficios-cartao-azul-itau/",
   "fonte": "Pontos pra Voar",
@@ -9743,549 +10291,5 @@
   "exige_visto": false,
   "relevante": false,
   "preco": null
- },
- {
-  "titulo": "Conheça Machu Picchu! Pacotes com voos e hotel em Cusco a partir de R$ 2.579 por pessoa + cupom de desconto",
-  "link": "https://www.melhoresdestinos.com.br/promocao/conheca-machu-picchu-pacotes-voos-hotel-2579",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-12-10T11:19:26-03:00",
-  "resumo": "Resumo da oferta: ✅  Preço: a partir de R$ 2.579 por pessoa + taxas 💰 Pagamento: em até 12 vezes sem juros ✈️  O que inclui: voos de ida e volta + hotel 🛏️  Duração: 5 a 8 dias 📅  Quando: de janeiro a junho, saindo de todo o Brasil 🏷 Cupom de desconto: use…",
-  "tipo": "passagem",
-  "destinos": [
-   "BSB",
-   "SAO",
-   "RIO",
-   "CNF",
-   "POA",
-   "CWB",
-   "CUZ"
-  ],
-  "grupos": [
-   "América do Sul",
-   "Centro-Oeste",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil",
-   "Peru"
-  ],
-  "origem": "Várias cidades",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-06-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 2.579"
- },
- {
-  "titulo": "Câmara do Rio de Janeiro aprova em primeira votação taxa de até R$ 20 por dia para turistas",
-  "link": "https://www.melhoresdestinos.com.br/rio-de-janeiro-taxa-turistas-primeira-votacao.html",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-12-10T11:24:56-03:00",
-  "resumo": "A Câmara Municipal do Rio de Janeiro aprovou, em primeira discussão, o projeto de lei que prevê a cobrança de uma taxa turística por dia de hospedagem na capital fluminense. A proposta recebeu 32 votos favoráveis e 10 contrários nesta quarta-feira (9/12), mas ainda precisa passar por uma segunda vot",
-  "tipo": "passagem",
-  "destinos": [
-   "RIO"
-  ],
-  "grupos": [
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 20"
- },
- {
-  "titulo": "Oportunidade! Viagem 2×1: conheça a Espanha e a Geórgia ou o Azerbaijão na mesma viagem a partir de R$ 5.360",
-  "link": "https://www.melhoresdestinos.com.br/promocao/oportunidade-passagens-2em1-espanha-azeibaixao-5544",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-12-10T11:40:59-03:00",
-  "resumo": "Que tal combinar dois destinos completamente diferentes em uma única viagem? Encontramos tarifas pouco comuns de passagens aéreas para Tbilisi, capital da Geórgia, e Baku, capital do Azerbaijão, com direito a uma parada de alguns dias na Espanha, a partir de R$ 5.360 ida e volta. Os voos saem de São",
-  "tipo": "passagem",
-  "destinos": [
-   "SAO",
-   "CWB",
-   "MAD",
-   "BCN"
-  ],
-  "grupos": [
-   "Europa",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil",
-   "Espanha"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 5.360"
- },
- {
-  "titulo": "Promoção Rede Tauá! Resorts em São Paulo, Minas, Goiás ou Paraíba com cupom exclusivo de R$ 500 OFF",
-  "link": "https://www.melhoresdestinos.com.br/promocao/promocao-rede-taua-resorts-cupom-10dez26",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-12-10T12:29:27-03:00",
-  "resumo": "Muita diversão e lazer numa das melhores redes de resorts do Brasil! No Aniversário de 40 Anos da Rede Tauá quem ganha o presente é você. Somente aqui no Melhores Destinos você consegue um desconto exclusivo de R$ 500 em diárias, neste mês de dezembro, nos resorts Tauá Atibaia (SP), Alexânia (GO), J",
-  "tipo": "passagem",
-  "destinos": [
-   "JPA",
-   "BSB",
-   "GYN",
-   "SAO",
-   "CNF"
-  ],
-  "grupos": [
-   "Centro-Oeste",
-   "Nordeste",
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-01-02",
-  "categorias": [
-   "relampago"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 500"
- },
- {
-  "titulo": "Nosso encontro de fim de ano e o futuro do Melhores Destinos",
-  "link": "https://www.melhoresdestinos.com.br/encontro-melhores-destinos-dez-2026.html",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-12-10T13:43:17-03:00",
-  "resumo": "Todo fim de ano temos um compromisso muito especial aqui no Melhores Destinos: nosso encontro anual da equipe. É o momento de fazermos um balanço do ano que está terminando, comemorarmos nossas conquistas, avaliarmos o que podemos melhorar e discutirmos nossos planos para o próximo ano. Desta vez, n",
-  "tipo": "passagem",
-  "destinos": [
-   "BSB",
-   "CWB"
-  ],
-  "grupos": [
-   "Centro-Oeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Várias cidades",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Poucas datas! Uruguai: voos diretos para Punta del Este desde R$ 1.142 ida e volta saindo de São Paulo e Porto Alegre",
-  "link": "https://www.melhoresdestinos.com.br/promocao/poucas-datas-voos-diretos-punta-del-este-1142",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-12-10T14:31:40-03:00",
-  "resumo": "Que tal curtir o verão em um dos destinos mais badalados do Uruguai? Encontramos passagens aéreas em voos diretos da Azul para Punta del Este a partir de R$ 1.142 ida e volta saindo de Porto Alegre, R$ 1.302 de São Paulo (Guarulhos) ou R$ 1.456 de Campinas. Há opções para viajar entre janeiro e…",
-  "tipo": "passagem",
-  "destinos": [
-   "SAO",
-   "POA",
-   "CWB",
-   "MVD",
-   "PDP"
-  ],
-  "grupos": [
-   "América do Sul",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil",
-   "Uruguai"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-04-15",
-  "categorias": [
-   "proximos",
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "R$ 1.142"
- },
- {
-  "titulo": "Gol antecipa início das vendas de nova cabine no Boeing 737 com assento do meio bloqueado – veja o preço!",
-  "link": "https://www.melhoresdestinos.com.br/gol-premium-preco.html",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-12-10T15:29:40-03:00",
-  "resumo": "A companhia aérea Gol antecipou em seis dias o início das vendas de passagens para quem quer voar na nova cabine Gol Premium, que terá assento do meio bloqueado e um serviço de bordo melhor do que o da classe econômica. Inicialmente prevista para a próxima terça-feira, a comercialização começou onte",
-  "tipo": "passagem",
-  "destinos": [
-   "BSB",
-   "SAO",
-   "RIO",
-   "CNF",
-   "POA",
-   "CWB"
-  ],
-  "grupos": [
-   "Centro-Oeste",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-03-15",
-  "categorias": [
-   "proximos",
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Beto Carrero e BC! Voos diretos para Navegantes a partir de R$ 320 ida e volta, com datas no verão!",
-  "link": "https://www.melhoresdestinos.com.br/promocao/beto-carrero-balneario-voos-navegantes-320",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-12-10T16:36:44-03:00",
-  "resumo": "Bora curtir o litoral catarinense? Encontramos passagens aéreas para Navegantes a partir de R$ 320 ida e volta em voos diretos saindo de São Paulo, além de opções partindo de várias cidades brasileiras com a Latam, Azul e Gol. Há datas até outubro de 2027, com os melhores preços concentrados no prim",
-  "tipo": "passagem",
-  "destinos": [
-   "SAO",
-   "NVT",
-   "CWB"
-  ],
-  "grupos": [
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Várias cidades",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "R$ 320"
- },
- {
-  "titulo": "AO VIVO! O que esperar do mundo das milhas aéreas em 2027?",
-  "link": "https://www.melhoresdestinos.com.br/o-que-esperar-das-milhas-em-2027-live.html",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-12-10T16:37:05-03:00",
-  "resumo": "O ano de 2026 foi marcado por muitas mudanças no universo das milhas aéreas. Novas regras nos programas de fidelidade, mudanças nos benefícios dos cartões de crédito e novas oportunidades fizeram com que muitos viajantes precisassem repensar suas estratégias para acumular e utilizar milhas. Mas o qu",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "British Airways planeja voos diretos entre Londres e Cidade do Panamá",
-  "link": "https://pontospravoar.com/british-airways-planeja-voos-diretos-entre-londres-e-cidade-do-panama/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-09T13:30:03-03:00",
-  "resumo": "A British Airways está avaliando novos destinos na América Latina e a Cidade do Panamá entrou no radar da companhia. O presidente do país, José Raúl Mulino, afirmou que a empresa manifestou interesse em estabelecer uma ligação direta com Londres, após uma conversa com o CEO da aérea, Sean Doyle, dur",
-  "tipo": "passagem",
-  "destinos": [
-   "BUE",
-   "SCL",
-   "MAD",
-   "PAR",
-   "FRA",
-   "AMS",
-   "LON",
-   "IST"
-  ],
-  "grupos": [
-   "América do Sul",
-   "Europa"
-  ],
-  "paises": [
-   "Alemanha",
-   "Argentina",
-   "Chile",
-   "Espanha",
-   "França",
-   "Países Baixos",
-   "Reino Unido",
-   "Turquia"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-06-15",
-  "viagem_fim": "2027-09-15",
-  "categorias": [
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": null
- },
- {
-  "titulo": "Ganhe até 12 pontos Azul Fidelidade por real gasto na Renner",
-  "link": "https://pontospravoar.com/ganhe-ate-12-pontos-azul-fidelidade-por-real-gasto-na-renner/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-09T14:00:02-03:00",
-  "resumo": "Que tal aproveitar as compras de Natal para turbinar seu saldo de pontos? Até o dia 13 de dezembro, o Azul Fidelidade, em parceria com a Renner, está oferecendo até 12 pontos por real gasto. Uma oportunidade para renovar o guarda-roupa, garantir os presentes de fim de ano e ainda acumular pontos par",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Japan Airlines terá voo diário entre Phoenix e Tóquio",
-  "link": "https://pontospravoar.com/japan-airlines-tera-voo-diario-entre-phoenix-e-toquio/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-09T14:30:23-03:00",
-  "resumo": "A Japan Airlines (JAL) começará a voar diariamente entre Phoenix, no Arizona, e Tóquio (NRT) no início de setembro de 2027. A nova rota será operada com Boeing 787 e será a primeira ligação regular sem escalas entre as duas cidades. Com a inclusão de Phoenix, a companhia japonesa chegará a dez cidad",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-03-15",
-  "viagem_fim": "2027-09-15",
-  "categorias": [
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": null
- },
- {
-  "titulo": "Livelo volta a oferecer 24 mil pontos na adesão ao Clube Essencial",
-  "link": "https://pontospravoar.com/livelo-volta-a-oferecer-24-mil-pontos-na-adesao-ao-clube-essencial/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-09T15:00:30-03:00",
-  "resumo": "Voltou a oferta de adesão ao Clube Livelo Essencial! Até o dia 11 de dezembro, novos assinantes podem acumular 24 mil pontos Livelo, tanto na modalidade mensal quanto na anual. Confira os valores de cada modalidade, o custo do milheiro e veja se vale a pena aproveitar a campanha! Clube Livelo Essenc",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "24 mil pontos"
- },
- {
-  "titulo": "Alerta PPV! Encontre voos nacionais a partir de 3.332 milhas LATAM Pass",
-  "link": "https://pontospravoar.com/alerta-ppv-latam-pass-encontre-voos-nacionais-a-partir-de-3332-milhas/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-09T16:00:24-03:00",
-  "resumo": "Novas oportunidades para viajar pelo Brasil com milhas LATAM Pass! Nesta seleção, reunimos passagens nacionais a partir de 3.332 milhas + taxas, facilitando o planejamento da sua próxima viagem. Confira os destinos encontrados pela equipe do PPV e aproveite para pesquisar seu próximo roteiro! Passag",
-  "tipo": "milhas",
-  "destinos": [
-   "FOR",
-   "SAO",
-   "NVT",
-   "FLN",
-   "JOI",
-   "POA",
-   "CWB"
-  ],
-  "grupos": [
-   "Nordeste",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-02-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "3.332 milhas"
- },
- {
-  "titulo": "Argentina passa a cobrar taxa de embarque doméstica em dólares",
-  "link": "https://pontospravoar.com/argentina-passa-a-cobrar-taxa-de-embarque-domestica-em-dolares/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-09T16:30:19-03:00",
-  "resumo": "A taxa de embarque cobrada nos voos domésticos da Argentina passa a custar US$ 9 a partir desta quarta-feira, 9 de dezembro. O valor anterior era de até 5.685 pesos argentinos, aproximadamente US$ 3,70. A mudança vale para partidas nos aeroportos do Grupo A, administrados pela Aeropuertos Argentina.",
-  "tipo": "passagem",
-  "destinos": [
-   "BUE",
-   "BRC",
-   "MDZ"
-  ],
-  "grupos": [
-   "América do Sul"
-  ],
-  "paises": [
-   "Argentina"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-10-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Compartilhando Emissões: Tóquio para Paris em primeira classe com a JAL",
-  "link": "https://pontospravoar.com/compartilhando-emissoes-toquio-paris-primeira-classe-jal/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-09T17:00:39-03:00",
-  "resumo": "Dando sequência à série “Compartilhando Emissões” aqui no Pontos pra Voar, iremos, no post de hoje, continuar a falar sobre uma série de emissões realizadas pelo leitor Ricardo, sendo, neste post, para uma viagem de Tóquio para Paris, via Helsinki, em primeira classe e na classe executiva da Japan A",
-  "tipo": "passagem",
-  "destinos": [
-   "PAR",
-   "LON"
-  ],
-  "grupos": [
-   "Europa"
-  ],
-  "paises": [
-   "França",
-   "Reino Unido"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-05-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": null
- },
- {
-  "titulo": "Qantas Frequent Flyer passa a permitir conquista de status sem voar e cria rollover de Status Credits",
-  "link": "https://pontospravoar.com/qantas-frequent-flyer-passa-a-permitir-conquista-de-status-sem-voar-e-cria-rollover-de-status-credits/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-09T17:30:23-03:00",
-  "resumo": "Maior reformulação de status da história do programa Qantas Frequent Flyer entrou em vigor na terça-feira, com novas formas de acumular Status Credits no dia a dia e possibilidade de carregar parte do saldo excedente para o ano seguinte. Qantas Frequent Flyer A Qantas colocou em vigor uma das maiore",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-03-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Alerta PPV! Confira oportunidades de emissões internacionais a partir de 28 mil milhas Smiles",
-  "link": "https://pontospravoar.com/alerta-ppv-confira-oportunidades-de-emissoes-internacionais-a-partir-de-28-mil-milhas-smiles/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-09T18:00:11-03:00",
-  "resumo": "Está planejando sua próxima viagem internacional? No Alerta de Passagens PPV de hoje, nossa equipe selecionou diversas oportunidades de emissões para destinos no exterior, com passagens a partir de apenas 28.000 milhas Smiles + taxas. Confira os trechos e as datas disponíveis e aproveite antes que o",
-  "tipo": "milhas",
-  "destinos": [
-   "MAO",
-   "SSA",
-   "BSB",
-   "SAO",
-   "FLN",
-   "POA",
-   "IGU",
-   "BUE",
-   "MDZ",
-   "VVI"
-  ],
-  "grupos": [
-   "América do Sul",
-   "Centro-Oeste",
-   "Nordeste",
-   "Norte",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Argentina",
-   "Bolívia",
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "28 mil milhas"
  }
 ]

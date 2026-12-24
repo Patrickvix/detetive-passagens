@@ -1,5 +1,189 @@
 [
  {
+  "titulo": "Espumante nos voos da Azul: ação de Natal e Réveillon servirá brinde em 20 decolagens",
+  "link": "https://pontospravoar.com/espumante-nos-voos-da-azul-natal-reveillon-aurora/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-24T16:00:35-03:00",
+  "resumo": "A oferta de espumante nos voos da Azul será ampliada para as festas de fim de ano de 2026, por meio de uma parceria renovada entre a Cooperativa Vinícola Aurora e a companhia aérea. Viabilizada pela Eletromidia, a ação acontecerá em 20 decolagens noturnas, sendo dez na noite de Natal (24 de dezembro",
+  "tipo": "passagem",
+  "destinos": [
+   "MAO",
+   "REC",
+   "NAT",
+   "BSB",
+   "GYN",
+   "SAO",
+   "LIS",
+   "OPO",
+   "MAD"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Europa",
+   "Nordeste",
+   "Norte",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil",
+   "Espanha",
+   "Portugal"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-05-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Mastercard Platinum deixará oferecer seguro-viagem e outros benefícios em 2027",
+  "link": "https://pontospravoar.com/mastercard-platinum-deixara-oferecer-seguro-viagem/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-24T17:00:49-03:00",
+  "resumo": "Quem usa o Mastercard Platinum como cartão de viagem terá de repensar sua função e o uso de alguns dos benefícios que antes tornavam o cartão atrativo ainda que sem uma pontuação elevada. A Mastercard comunicou que os benefícios de seguro-viagem internacional, seguro de veículo alugado e o Concierge",
+  "tipo": "passagem",
+  "destinos": [
+   "NAT",
+   "BSB"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Nordeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-03-15",
+  "categorias": [
+   "relampago",
+   "proximos"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Véspera de Natal: encontre passagens nacionais a partir de 3.472 milhas LATAM Pass",
+  "link": "https://pontospravoar.com/vespera-natal-encontre-passagens-nacionais-3472-milhas-latam-pass/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-24T18:00:18-03:00",
+  "resumo": "A véspera de Natal chegou com oportunidades para quem deseja viajar pelo Brasil usando milhas! No alerta de passagens PPV de hoje, encontramos emissões nacionais a partir de 3.472 milhas LATAM Pass + taxas. Confira os destinos, consulte as datas disponíveis e aproveite para planejar sua próxima viag",
+  "tipo": "milhas",
+  "destinos": [
+   "BEL",
+   "MCP",
+   "FOR",
+   "SAO",
+   "RIO",
+   "FLN",
+   "JOI",
+   "POA",
+   "CWB"
+  ],
+  "grupos": [
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Sai de Vitória",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "3.472 milhas"
+ },
+ {
+  "titulo": "Voe de São Paulo para Santiago a partir de 42 mil pontos Azul + taxas",
+  "link": "https://passageirodeprimeira.com/voe-de-sao-paulo-para-santiago-a-partir-de-42-mil-pontos-azul-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-24T16:30:33-03:00",
+  "resumo": "[Alerta] Alerta direto dos Grupos do PP no WhatsApp! Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Santiago (SCL) a partir de 42 mil pontos Azul Fidelidade + taxas por trecho com a Turkish Airlines. Não perca essa chance de explorar a capital chilena! O post Voe de São ",
+  "tipo": "milhas",
+  "destinos": [
+   "SAO",
+   "SCL"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil",
+   "Chile"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "42 mil pontos"
+ },
+ {
+  "titulo": "Retrospectiva 2026! Os melhores paranauês do PP",
+  "link": "https://passageirodeprimeira.com/retrospectiva-2026-os-melhores-paranaues-do-pp/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-24T17:20:49-03:00",
+  "resumo": "Mais uma Retrospectiva 2026 e não poderia ser diferente: os melhores paranauês publicados aqui no PP! \"Paranauê\" é o que chamamos as oportunidades em que podemos comprar um produto, comprar milhas/pontos com desconto, transferir pontos com bônus e emitir um voo em sequência. Quem nos acompanha sabe ",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Smiles tem passagens para Miami a partir de 71 mil milhas + taxas",
+  "link": "https://passageirodeprimeira.com/smiles-tem-passagens-para-miami-a-partir-de-71-mil-milhas-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-24T18:10:50-03:00",
+  "resumo": "Em nossas pesquisas, encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Miami (MIA). Os voos são operados pela American Airlines e a emissão pode ser feita a partir de 71.200 milhas Smiles + taxas por trecho. O post Smiles tem passagens para Miami a partir de 71 mil milha",
+  "tipo": "milhas",
+  "destinos": [
+   "SAO"
+  ],
+  "grupos": [
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "71 mil milhas"
+ },
+ {
   "titulo": "Alerta PPV! Azul pelo Mundo tem voos para Buenos Aires a partir de 18.500 pontos",
   "link": "https://pontospravoar.com/alerta-ppv-azul-pelo-mundo-tem-voos-para-buenos-aires-a-partir-de-18-500-pontos/",
   "fonte": "Pontos pra Voar",
@@ -10161,132 +10345,6 @@
   "viagem_fim": "2027-02-15",
   "categorias": [
    "proximos"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Baixou! Gere o milheiro Smiles a partir de R$ 15,47 transferindo pontos Livelo + dinheiro",
-  "link": "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1547-transferindo-pontos-livelo-dinheiro/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-10T13:09:18-03:00",
-  "resumo": "A Smiles está oferecendo até 80% de bônus nas transferências de pontos da Livelo, permitindo gerar 1.000 milhas a partir de R$ 15,47 no melhor cenário. A promoção é válida até amanhã (11) e oferece CPM atrativo, especialmente para assinantes do Clube Smiles. Não perca a chance de maximizar suas milh",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 15,47"
- },
- {
-  "titulo": "Smiles tem voos a partir de 6.500 milhas ou R$ 100 + taxas",
-  "link": "https://passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-10T14:10:28-03:00",
-  "resumo": "Em nossas buscas, encontramos voos da Smiles a partir de 5.800 milhas. Além disso, o programa está oferecendo até 80% de bônus nas transferências de pontos dos parceiros bancários, exceto Esfera. Assim, transferindo pontos Livelo + dinheiro, você pode gerar o milheiro Smiles a partir de R$ 15,47 e e",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "R$ 100 ou 6.500 milhas"
- },
- {
-  "titulo": "Férias de verão: Azul Viagens tem pacotes a partir de 143 mil pontos + cupom de 20% OFF",
-  "link": "https://passageirodeprimeira.com/ferias-verao-azul-viagens-pacotes-a-partir-143-mil-pontos-cupom-20-off/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-10T15:30:41-03:00",
-  "resumo": "A Azul Viagens está com ofertas de pacotes (aéreo + hotel) para viagens durante o mês de fevereiro em diferentes destinos do Brasil. Encontramos opções de passagens aéreas e sete diárias a partir de 143.733 pontos Azul por pessoa. Além disso, é possível utilizar o cupom \"FERIAS20\" [sem aspas] para g",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-02-15",
-  "viagem_fim": "2027-02-15",
-  "categorias": [
-   "proximos"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "143 mil pontos"
- },
- {
-  "titulo": "Classe Executiva para Orlando a partir de 159 mil pontos Azul + taxas",
-  "link": "https://passageirodeprimeira.com/classe-executiva-para-orlando-a-partir-de-159-mil-pontos-azul-taxas/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-10T16:51:49-03:00",
-  "resumo": "Encontramos disponibilidade de bilhetes em Classe Executiva Dreams entre Rio de Janeiro (GIG) e Orlando (MCO). Os voos são operados pela Copa Airlines e a emissão pode ser feita a partir de 159.500 pontos Azul + taxas o trecho. O post Classe Executiva para Orlando a partir de 159 mil pontos Azul + t",
-  "tipo": "milhas",
-  "destinos": [
-   "RIO"
-  ],
-  "grupos": [
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-01-15",
-  "categorias": [
-   "proximos"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "159 mil pontos"
- },
- {
-  "titulo": "Saiba como os pontos Livelo podem ser um importante aliado para organizar o orçamento",
-  "link": "https://passageirodeprimeira.com/saiba-como-os-pontos-livelo-podem-ser-um-importante-aliado-para-organizar-o-orcamento/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-10T17:27:23-03:00",
-  "resumo": "Os pontos Livelo são uma excelente ferramenta para ajudar a organizar o orçamento e reduzir despesas do dia a dia. Com mais de 600 parceiros, é possível acumular pontos em compras cotidianas e até converter em dinheiro na conta. Aproveitar promoções e utilizar cartões de crédito que participam do pr",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Inter libera Pix com pontos Loop e dá pontos no agendamento de boletos",
-  "link": "https://passageirodeprimeira.com/inter-libera-pix-com-pontos-loop-e-da-pontos-no-agendamento-de-boletos/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-10T18:50:23-03:00",
-  "resumo": "O Inter lançou o Pague e Ganhe, que dá pontos Loop no agendamento de boletos, e liberou o Pix pago com o saldo do programa. O post Inter libera Pix com pontos Loop e dá pontos no agendamento de boletos apareceu primeiro em Passageiro de Primeira .",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
   ],
   "exige_visto": false,
   "relevante": false,

@@ -1,5 +1,31 @@
 [
  {
+  "titulo": "Aruba muda regras de entrada e brasileiros terão que solicitar nova autorização de viagem",
+  "link": "https://pontospravoar.com/trip-aruba/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-25T18:00:26-03:00",
+  "resumo": "Os brasileiros que planejam viajar para Aruba em 2027 devem ficar atentos às mudanças nas regras de entrada em Aruba. A partir de 1º de janeiro, o destino caribenho substituirá o atual formulário de imigração, conhecido como ED Card, pelo TRIP Aruba, um novo sistema de autorização eletrônica de viag",
+  "tipo": "passagem",
+  "destinos": [
+   "FOR"
+  ],
+  "grupos": [
+   "Nordeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-01-15",
+  "categorias": [
+   "relampago"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
   "titulo": "Panetone nos voos da LATAM: companhia e Bauducco distribuem mais de 50 mil fatias neste Natal",
   "link": "https://pontospravoar.com/panetone-nos-voos-da-latam-bauducco-natal-2026/",
   "fonte": "Pontos pra Voar",
@@ -10379,25 +10405,5 @@
   "exige_visto": false,
   "relevante": false,
   "preco": "R$ 1.800"
- },
- {
-  "titulo": "Etihad Guest e World of Hyatt passam a permitir transferência de milhas e pontos",
-  "link": "https://pontospravoar.com/etihad-guest-e-world-of-hyatt-passam-a-permitir-transferencia-de-milhas-e-pontos/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-10T17:30:37-03:00",
-  "resumo": "A parceria entre os programas World of Hyatt e Etihad Guest permite que clientes elite acumulem pontos Hyatt em voos da Etihad Airways e milhas Etihad Guest em hospedagens nos hotéis participantes da Hyatt. O acordo também oferece transferência de pontos e milhas entre os programas e desafios de 90 ",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
  }
 ]

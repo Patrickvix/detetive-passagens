@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "British Airways e China Southern ampliam parceria com benefícios recíprocos em salas VIP e Pontos Qualificáveis",
+  "link": "https://passageirodeprimeira.com/british-airways-e-china-southern-ampliam-parceria-com-beneficios-reciprocos-em-salas-vip-e-pontos-qualificaveis/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-26T18:00:09-03:00",
+  "resumo": "Clientes Silver e Gold da British Airways têm sala VIP em voos da China Southern, com um acompanhante. A parceria também passa a render Tier Points. O post British Airways e China Southern ampliam parceria com benefícios recíprocos em salas VIP e Pontos Qualificáveis apareceu primeiro em Passageiro ",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
   "titulo": "Holanda aumenta em 96,5% o imposto sobre voos para o Brasil em 2027",
   "link": "https://pontospravoar.com/imposto-sobre-voos-na-holanda/",
   "fonte": "Pontos pra Voar",
@@ -10351,43 +10371,5 @@
   "exige_visto": false,
   "relevante": false,
   "preco": null
- },
- {
-  "titulo": "Promo 12.12! Data dupla tem passagens nacionais a partir de R$ 293 ida e volta com Azul, Gol e Latam",
-  "link": "https://www.melhoresdestinos.com.br/promocao/12-12-passagens-aereas-293",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-12-11T16:00:25-03:00",
-  "resumo": "Chegamos à última data dupla do ano e, claro, não poderia faltar promoção de passagens aéreas! A Latam acaba de lançar sua campanha de 12.12 com descontos de até 40%, enquanto Gol e Azul também já anunciaram suas ofertas. Nós já fizemos algumas pesquisas para 60 destinos brasileiros e encontramos vo",
-  "tipo": "passagem",
-  "destinos": [
-   "BEL",
-   "MCP",
-   "BSB",
-   "SAO",
-   "RIO",
-   "CNF",
-   "NVT",
-   "FLN",
-   "POA",
-   "CWB"
-  ],
-  "grupos": [
-   "Centro-Oeste",
-   "Norte",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Sai de Vitória",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-01-15",
-  "categorias": [
-   "proximos"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "R$ 293"
  }
 ]

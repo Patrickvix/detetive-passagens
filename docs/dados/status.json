@@ -2,48 +2,9 @@
  "bot": "destino_viagens_bot",
  "apify_gasto": {
   "2026-11": 0.22677,
-  "2026-12": 1.00707
+  "2026-12": 1.04707
  },
- "ultima_execucao": "2026-12-26T12:44-03:00",
+ "ultima_execucao": "2026-12-26T17:11-03:00",
  "ultimo_voos": "2026-12-26",
- "ultimo_cambio": "2026-12-26",
- "precos_pendente": {
-  "run": "b5bha5Dw51BrDruiJ",
-  "mapa": {
-   "SLZ": "SLZ",
-   "JJD": "JJD",
-   "NVT": "NVT",
-   "SSA": "SSA",
-   "REC": "REC",
-   "FOR": "FOR",
-   "NAT": "NAT",
-   "JPA": "JPA",
-   "MCZ": "MCZ",
-   "AJU": "AJU",
-   "THE": "THE",
-   "LIM": "LIM",
-   "BUE": "BUE",
-   "EZE": "BUE",
-   "AEP": "BUE",
-   "RIO": "RIO",
-   "GIG": "RIO",
-   "SDU": "RIO",
-   "BVB": "BVB",
-   "BSB": "BSB",
-   "FLN": "FLN",
-   "MDZ": "MDZ",
-   "ASU": "ASU",
-   "VVI": "VVI",
-   "PAR": "PAR",
-   "CDG": "PAR",
-   "ORY": "PAR",
-   "FRA": "FRA",
-   "PRG": "PRG",
-   "MLA": "MLA",
-   "RIX": "RIX",
-   "IST": "IST"
-  },
-  "janela": 30,
-  "desde": "2026-12-26T12:44-03:00"
- }
+ "ultimo_cambio": "2026-12-26"
 }

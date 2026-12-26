@@ -1,5 +1,204 @@
 [
  {
+  "titulo": "Guarulhos ganha novo restaurante que aceita DragonPass antes mesmo do check-in",
+  "link": "https://pontospravoar.com/dragonpass-guarulhos-forneria-ouro-preto/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-26T08:00:43-03:00",
+  "resumo": "A Forneria Ouro Preto inaugurou uma unidade na área pública do Terminal 3 do Aeroporto de Guarulhos. Para quem utiliza o DragonPass em Guarulhos ou o Visa Airport Companion, o restaurante surge como uma interessante alternativa às salas VIP, especialmente para quem chega ao aeroporto antes da abertu",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO",
+   "LON"
+  ],
+  "grupos": [
+   "Europa",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil",
+   "Reino Unido"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Imigração em Londres fica mais rápida em Heathrow, mas passaporte brasileiro fica de fora",
+  "link": "https://pontospravoar.com/imigracao-londres-heathrow-reconhecimento-facial/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-26T09:00:31-03:00",
+  "resumo": "Passar pela imigração em Londres pode ficar mais fácil e rápido para os viajantes. O Aeroporto de Heathrow acaba de disponibilizar em todos os terminais uma nova tecnologia de reconhecimento facial que dispensa a leitura do passaporte nos portões automáticos, mas o Brasil não está entre os países el",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO",
+   "ZRH",
+   "OSL",
+   "REK",
+   "LON"
+  ],
+  "grupos": [
+   "Europa",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil",
+   "Islândia",
+   "Noruega",
+   "Reino Unido",
+   "Suíça"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Vai viajar para a Europa com a Azul ou a GOL? Você pode acabar voando com a TAP",
+  "link": "https://pontospravoar.com/voos-para-europa-azul-gol-tap/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-26T10:00:45-03:00",
+  "resumo": "Dos 99 voos para a Europa operados pela TAP a partir do Brasil nesta última semana de dezembro, 85 também são comercializados tanto pela Azul quanto pela GOL. Para quem acumula pontos e milhas, no entanto, a escolha da companhia na hora de comprar a passagem pode fazer diferença. Azul e GOL dependem",
+  "tipo": "passagem",
+  "destinos": [
+   "FOR",
+   "SSA",
+   "REC",
+   "SAO",
+   "RIO",
+   "PDP",
+   "LIS",
+   "MAD"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Europa",
+   "Nordeste",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil",
+   "Espanha",
+   "Portugal",
+   "Uruguai"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-10-15",
+  "viagem_fim": "2027-10-15",
+  "categorias": [
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Lufthansa e SWISS renovam parceria com o Terminal BTG, mas passagens com milhas ficam de fora",
+  "link": "https://pontospravoar.com/acesso-terminal-btg-pactual-lufthansa-swiss/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-26T11:00:58-03:00",
+  "resumo": "O Grupo Lufthansa renovou a parceria que garante o acesso ao Terminal BTG Pactual, em Guarulhos, sem custo adicional para passageiros elegíveis da primeira classe da Lufthansa e da SWISS. No entanto, quem emite passagens ou realiza upgrades com pontos ou milhas fica de fora do benefício. Grupo Lufth",
+  "tipo": "milhas",
+  "destinos": [
+   "SAO",
+   "VIE",
+   "LON"
+  ],
+  "grupos": [
+   "Europa",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil",
+   "Reino Unido",
+   "Áustria"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-05-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 3.472 milhas + taxas",
+  "link": "https://pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-26T12:00:11-03:00",
+  "resumo": "A edição do alerta de passagens deste sábado está no ar! Como de costume, nossa equipe reuniu 15 opções de trechos pelo Brasil para você emitir, gastando a partir de 3.472 milhas + taxas. Abaixo, veja as disponibilidades e aproveite para garantir a próxima viagem. Passagens nacionais com pontos e mi",
+  "tipo": "milhas",
+  "destinos": [
+   "BEL",
+   "MCP",
+   "FOR",
+   "REC",
+   "BSB",
+   "CGB",
+   "GYN",
+   "SAO",
+   "RIO",
+   "NVT",
+   "FLN",
+   "POA",
+   "CWB"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Sai de Vitória",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "3.472 milhas"
+ },
+ {
+  "titulo": "Últimos dias! Solicite o Transfer Aeroporto dos cartões de crédito Elo",
+  "link": "https://passageirodeprimeira.com/ultimos-dias-solicite-transfer-aeroporto-cartoes-credito-elo/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-26T12:00:49-03:00",
+  "resumo": "Estamos nos últimos dias do ano para você solicitar o benefício do Transfer Aeroporto oferecido pela bandeira Elo. Portadores dos cartões podem resgatar até dois vouchers por ano para determinadas variantes, com regras específicas para cada cartão e tipo de viagem. Confira quais são os cartões elegí",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
   "titulo": "Aruba muda regras de entrada e brasileiros terão que solicitar nova autorização de viagem",
   "link": "https://pontospravoar.com/trip-aruba/",
   "fonte": "Pontos pra Voar",
@@ -10217,193 +10416,5 @@
   "exige_visto": false,
   "relevante": false,
   "preco": null
- },
- {
-  "titulo": "Prorrogou! Smiles oferece até 80% de bônus nas transferências + 77,5% de desconto na compra de milhas",
-  "link": "https://pontospravoar.com/prorrogou-smiles-oferece-ate-80-de-bonus-nas-transferencias-775-de-desconto-na-compra-de-milhas/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-10T13:00:13-03:00",
-  "resumo": "Seguem valendo as promoções da Smiles! O programa prorrogou até o dia 11 de dezembro as campanhas que oferecem até 80% de bônus nas transferências de pontos dos parceiros bancários, exceto Esfera, e 77,5% de desconto na compra de milhas. Se você ainda não aproveitou as ofertas, ganhou mais um dia pa",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Alerta PPV! Confira 15 oportunidades de emissões nacionais a partir de 5.800 milhas Smiles",
-  "link": "https://pontospravoar.com/alerta-ppv-confira-15-oportunidades-de-emissoes-nacionais-a-partir-de-5-800-milhas-smiles/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-10T14:00:04-03:00",
-  "resumo": "Que tal planejar sua próxima viagem pelo Brasil utilizando milhas? No Alerta de Passagens PPV desta quinta-feira, nossa equipe selecionou 15 oportunidades de emissões nacionais a partir de apenas 5.800 milhas Smiles + taxas. Confira os destinos e as datas disponíveis e aproveite antes que os valores",
-  "tipo": "milhas",
-  "destinos": [
-   "BEL",
-   "MCP",
-   "FOR",
-   "REC",
-   "THE",
-   "BSB",
-   "CGB",
-   "GYN",
-   "SAO",
-   "RIO",
-   "CNF",
-   "NVT",
-   "FLN",
-   "JOI",
-   "POA"
-  ],
-  "grupos": [
-   "Centro-Oeste",
-   "Nordeste",
-   "Norte",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Sai de Vitória",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "5.800 milhas"
- },
- {
-  "titulo": "Azul Fidelidade e Alloyal com até 100% de bônus na transferência de pontos",
-  "link": "https://pontospravoar.com/azul-fidelidade-e-alloyal-com-ate-100-de-bonus-na-transferencia-de-pontos/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-10T15:00:22-03:00",
-  "resumo": "O Azul Fidelidade está com uma nova oportunidade de acúmulo de pontos em parceria com a Alloyal. Até amanhã, 11 de dezembro, os clientes podem garantir até 100% de bônus nas transferências de pontos do parceiro. Confira os detalhes da campanha e saiba como aproveitar a bonificação para planejar suas",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "GRU e Atenas assinam acordo para tentar viabilizar voo direto após 30 anos",
-  "link": "https://pontospravoar.com/voo-direto-para-atenas/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-10T15:30:11-03:00",
-  "resumo": "O voo direto para Atenas ainda não está confirmado, mas os aeroportos de Guarulhos e da capital grega assinaram um memorando para tentar viabilizar a rota. A iniciativa prevê estudos de demanda e aproximação com companhias aéreas interessadas. GRU assina MoU com Atenas Quem planeja viajar do Brasil ",
-  "tipo": "passagem",
-  "destinos": [
-   "SAO",
-   "RIO",
-   "BER",
-   "ATH",
-   "DUB"
-  ],
-  "grupos": [
-   "Europa",
-   "Sudeste"
-  ],
-  "paises": [
-   "Alemanha",
-   "Brasil",
-   "Grécia",
-   "Irlanda"
-  ],
-  "origem": "Várias cidades",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": null
- },
- {
-  "titulo": "Alerta PPV! Explore destinos na América do Sul a partir de 22 mil LATAM Pass + taxas",
-  "link": "https://pontospravoar.com/america-do-sul-com-milhas-voos-latam-pass-a-partir-de-22-mil-taxas/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-10T16:00:36-03:00",
-  "resumo": "Que tal planejar sua próxima viagem pela América do Sul usando milhas? O Alerta de Passagens PPV traz uma seleção de oportunidades para diferentes destinos do continente, com passagens a partir de 22 mil milhas LATAM Pass + taxas. Confira os trechos disponíveis, consulte as datas e aproveite para or",
-  "tipo": "milhas",
-  "destinos": [
-   "SAO",
-   "RIO",
-   "FLN",
-   "BUE",
-   "MDZ",
-   "SCL",
-   "MVD"
-  ],
-  "grupos": [
-   "América do Sul",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Argentina",
-   "Brasil",
-   "Chile",
-   "Uruguai"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "22 mil milhas"
- },
- {
-  "titulo": "Sicredi aumenta anuidades de cartões em 2027; veja os novos valores",
-  "link": "https://pontospravoar.com/sicredi-aumenta-anuidades-de-cartoes-em-2027-veja-os-novos-valores/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-10T16:30:33-03:00",
-  "resumo": "Nova tabela de anuidade do Sicredi começa a valer em 4 de janeiro e traz mudanças para cartões Mastercard e Visa. Confira como ficam os valores após a atualização. Visa Infinite terá anuidade de R$ 1.800 Quem tem cartão de crédito do Sicredi pode encontrar uma anuidade mais alta em 2027. A nova tabe",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "proximos",
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 1.800"
  }
 ]

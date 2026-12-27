@@ -1,5 +1,79 @@
 [
  {
+  "titulo": "Bradesco Horizon Visa Infinite vale a pena? Fizemos as contas",
+  "link": "https://pontospravoar.com/bradesco-horizon-visa-infinite/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-27T08:00:34-03:00",
+  "resumo": "Entre os benefícios do Bradesco Horizon Visa Infinite estão o acúmulo simultâneo de milhas United MileagePlus e pontos Marriott Bonvoy, o acesso ilimitado às salas VIP do Bradesco e a possibilidade de conquistar status nos dois programas de fidelidade. Mas será que essas vantagens compensam a anuida",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Alerta PPV! Passagens internacionais a partir de 7.120 pontos + taxas",
+  "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-taxas/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-27T09:00:37-03:00",
+  "resumo": "Programando suas viagens para 2027? Na edição do alerta de passagens PPV deste domingo, reunimos 15 sugestões de trechos internacionais a partir de 7.120 pontos + taxas, para viajar nos próximos meses. Abaixo, confira os detalhes! Passagens internacionais Nessa tabela, mesclamos algumas emissões dos",
+  "tipo": "milhas",
+  "destinos": [
+   "FOR",
+   "REC",
+   "SAO",
+   "RIO",
+   "FLN",
+   "POA",
+   "CWB",
+   "BUE",
+   "SCL",
+   "MVD",
+   "PDP",
+   "VVI",
+   "LIS",
+   "PAR"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Europa",
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Argentina",
+   "Bolívia",
+   "Brasil",
+   "Chile",
+   "França",
+   "Portugal",
+   "Uruguai"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "7.120 pontos"
+ },
+ {
   "titulo": "British Airways e China Southern ampliam parceria com benefícios recíprocos em salas VIP e Pontos Qualificáveis",
   "link": "https://passageirodeprimeira.com/british-airways-e-china-southern-ampliam-parceria-com-beneficios-reciprocos-em-salas-vip-e-pontos-qualificaveis/",
   "fonte": "Passageiro de Primeira",
@@ -10315,58 +10389,6 @@
   "viagem_fim": null,
   "categorias": [
    "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Atração de Ayrton Senna abre em Gramado com sala que recria os domingos de F1 dos anos 1990",
-  "link": "https://www.melhoresdestinos.com.br/nova-atracao-ayrton-senna-gramado-inauguracao.html",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-12-11T13:59:52-03:00",
-  "resumo": "Foi dada a largada! O Senna Super Experience, primeira atração permanente dedicada a Ayrton Senna da Silva, abre ao público nesta sexta-feira (11), em Gramado. Anunciado em novembro, o espaço reúne 14 ambientes e 30 atividades interativas em dois andares. Para quem cresceu torcendo por Senna, é uma ",
-  "tipo": "passagem",
-  "destinos": [
-   "CXJ"
-  ],
-  "grupos": [
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-11-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Roda-gigante de 50 metros do Cacau Park já está de pé! Veja como será a atração",
-  "link": "https://www.melhoresdestinos.com.br/roda-gigante-cacau-park-montagem.html",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-12-11T15:08:47-03:00",
-  "resumo": "Mais uma atração do Cacau Park começa a ganhar forma! A roda-gigante do novo parque de diversões da Cacau Show terá 50 metros de altura e já está com a estrutura montada, segundo o portal HapFun. O parque está sendo construído em Itu, a cerca de 90 km de São Paulo. Veja o que já…",
-  "tipo": "passagem",
-  "destinos": [
-   "SAO"
-  ],
-  "grupos": [
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-07-15",
-  "viagem_fim": "2027-12-15",
-  "categorias": [
-   "longo"
   ],
   "exige_visto": false,
   "relevante": false,

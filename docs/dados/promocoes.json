@@ -1,5 +1,51 @@
 [
  {
+  "titulo": "Seu bilhete cortesia Smiles vence em 31 de dezembro? Confira as regras",
+  "link": "https://pontospravoar.com/bilhete-cortesia-smiles-validade-dezembro/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-28T08:00:49-03:00",
+  "resumo": "Clientes Smiles Diamante que ainda não emitiram o bilhete cortesia Smiles devem conferir a validade da cota nesta última semana do ano. Embora o benefício tenha passado a ter validade de 12 meses a partir da concessão, desde setembro de 2025, alguns clientes ainda podem ter cotas que vencem em 31 de",
+  "tipo": "milhas",
+  "destinos": [
+   "FEN"
+  ],
+  "grupos": [
+   "Nordeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-03-15",
+  "viagem_fim": "2027-03-15",
+  "categorias": [
+   "proximos"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Ano novo, pontos novos: estratégias para acumular na Esfera em 2027",
+  "link": "https://passageirodeprimeira.com/ano-novo-pontos-novos-estrategias-para-acumular-esfera-2027/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-28T08:40:47-03:00",
+  "resumo": "Que tal incluir o acúmulo de pontos Esfera nas suas metas de 2027? Com algumas estratégias e mudanças de hábitos no seu dia a dia, é possível aumentar o saldo de pontos e trocá-los por produtos, viagens e experiências. O post Ano novo, pontos novos: estratégias para acumular na Esfera em 2027 aparec",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
   "titulo": "Orlando terá dois trens diários para Nova York a partir de março de 2027",
   "link": "https://pontospravoar.com/trem-orlando-nova-york/",
   "fonte": "Pontos pra Voar",
@@ -10368,45 +10414,5 @@
   "exige_visto": false,
   "relevante": false,
   "preco": "R$ 25,67"
- },
- {
-  "titulo": "Últimos dias para ganhar até 45 mil milhas Smiles bônus para novos clientes Nomad",
-  "link": "https://passageirodeprimeira.com/ultimos-dias-para-ganhar-ate-45-mil-milhas-smiles-bonus-para-novos-clientes-nomad/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-11T12:10:55-03:00",
-  "resumo": "Até o dia 14 de dezembro, a Nomad está oferecendo até 45 mil milhas Smiles bônus para novos clientes que abrirem uma conta e realizarem uma primeira conversão de no mínimo R$ 500,00. Usando o cupom \"PP45M\", assinantes do Clube Smiles podem ganhar 20 mil milhas por dólar ou euro convertido. Não perca",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2026-12-15",
-  "categorias": [
-   "relampago"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "45 mil milhas"
- },
- {
-  "titulo": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais",
-  "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-desconto-passagens-nacionais/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-11T12:40:20-03:00",
-  "resumo": "A Azul está oferecendo até 20% de desconto na emissão de passagens nacionais com pontos para assinantes do Clube Azul. As oportunidades contemplam a classe tarifária ‘W’ e a campanha é válida até 23h59 de domingo (13). Confira! O post Azul Fidelidade oferece até 20% de desconto em passagens nacionai",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": null
  }
 ]

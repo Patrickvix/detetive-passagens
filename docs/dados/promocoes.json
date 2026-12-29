@@ -1,5 +1,505 @@
 [
  {
+  "titulo": "Alerta PPV! Passagens para destinos de praia a partir de 5 mil pontos Azul Fidelidade",
+  "link": "https://pontospravoar.com/alerta-ppv-passagens-destinos-praia-5-mil-pontos-azul-fidelidade/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-29T11:00:36-03:00",
+  "resumo": "Sol, mar e passagens com pontos! Para quem já está planejando as próximas férias, preparamos uma edição especial do Alerta de Passagens PPV com foco em destinos de praia pelo Brasil. Nossa equipe selecionou oportunidades de emissões pela Azul Fidelidade, com passagens a partir de 5 mil pontos + taxa",
+  "tipo": "milhas",
+  "destinos": [
+   "BEL",
+   "FOR",
+   "SSA",
+   "BPS",
+   "REC",
+   "JPA",
+   "MCZ",
+   "SAO",
+   "RIO",
+   "CNF",
+   "POA",
+   "CWB"
+  ],
+  "grupos": [
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "5 mil pontos"
+ },
+ {
+  "titulo": "Segue valendo! Acumule até 17 milhas por real gasto no Shopping Smiles",
+  "link": "https://pontospravoar.com/segue-valendo-acumule-ate-17-milhas-real-gasto-shopping-smiles/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-29T12:00:13-03:00",
+  "resumo": "O Shopping Smiles continua oferecendo até 17 milhas por real gasto em compras realizadas em parceiros selecionados. A campanha fica disponível até 31 de dezembro, e quem ainda pretende fazer algumas compras neste fim de ano pode aproveitar para acumular milhas extras. Confira as lojas participantes ",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Novo site da Azul Conecta estreia com mapa interativo de rotas e foco em fretamentos",
+  "link": "https://pontospravoar.com/novo-site-da-azul-conecta-mapa-rotas-fretamento/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-29T13:00:55-03:00",
+  "resumo": "A Azul lançou nesta terça-feira (29) o novo site da Azul Conecta, com identidade visual própria e estrutura digital dedicada. Antes integrada a uma página interna no portal da companhia aérea, a unidade passa a contar com uma página inicial exclusiva voltada a destacar seus serviços, que incluem tra",
+  "tipo": "passagem",
+  "destinos": [
+   "REC",
+   "SAO"
+  ],
+  "grupos": [
+   "Nordeste",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Shopping Smiles oferece até 17 milhas por real e economia de até 28%",
+  "link": "https://pontospravoar.com/shopping-smiles-17-milhas-economia-28-porcento/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-29T14:00:30-03:00",
+  "resumo": "Até o dia 31 de dezembro, o Shopping Smiles oferece até 17 milhas por real gasto em compras selecionadas. Comparamos os preços de dez produtos e identificamos oportunidades de economia de até 28%, considerando o valor das milhas acumuladas. Promoção no Shopping Smiles Está precisando trocar a sua ai",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Oportunidade na Livelo: ganhe até 15 pontos por real em lojas selecionadas",
+  "link": "https://pontospravoar.com/oportunidade-livelo-ganhe-ate-15-pontos-real-lojas-selecionadas/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-29T15:00:23-03:00",
+  "resumo": "O fim de ano está se aproximando e ainda dá tempo de aproveitar boas oportunidades para aumentar seu saldo de pontos! A Livelo está oferecendo até 15 pontos por real gasto em lojas parceiras, incluindo marcas como Coffee Mais, Beleza na web e Insider. Confira as lojas participantes, consulte as cond",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Alerta PPV! Selecionamos voos internacionais a partir de 26 mil milhas Smiles",
+  "link": "https://pontospravoar.com/alerta-ppv-selecionamos-voos-internacionais-26-mil-milhas-smiles/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-29T16:00:21-03:00",
+  "resumo": "Que tal encerrar o ano já com a próxima viagem internacional em mente? Na edição de hoje do Alerta de Passagens PPV, reunimos oportunidades de emissões para diferentes destinos no exterior a partir de 26 mil milhas Smiles + taxas. Confira nossa seleção e comece a tirar os planos de viagem de 2027 do",
+  "tipo": "milhas",
+  "destinos": [
+   "MAO",
+   "SSA",
+   "SAO",
+   "RIO",
+   "POA",
+   "CWB",
+   "MVD",
+   "PDP",
+   "PAR"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Europa",
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil",
+   "França",
+   "Uruguai"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "26 mil milhas"
+ },
+ {
+  "titulo": "Conheça três benefícios do GOL Smiles Visa Infinite para viajar com mais conforto",
+  "link": "https://pontospravoar.com/gol-smiles-visa-infinite-beneficios-viagem/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-29T17:00:39-03:00",
+  "resumo": "Despachar suas malas sem pagar à parte, passar menos tempo nas filas e aguardar o voo em uma sala VIP. Conheça três benefícios do cartão GOL Smiles Visa Infinite que podem fazer a diferença na sua próxima viagem. Sala VIP para você e um acompanhante Ter um espaço para comer, descansar ou trabalhar a",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Esfera atualiza paridade de transferência de pontos para o Flying Blue em janeiro",
+  "link": "https://pontospravoar.com/esfera-paridade-transferencia-flying-blue/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-29T18:00:05-03:00",
+  "resumo": "A Esfera atualizará a paridade de transferência de pontos para o Flying Blue, programa de fidelidade da Air France e da KLM, a partir de 4 de janeiro de 2027. As novas condições serão aplicadas tanto aos assinantes do Clube Esfera quanto aos demais clientes do programa. Nova paridade de transferênci",
+  "tipo": "milhas",
+  "destinos": [
+   "FOR",
+   "SAO",
+   "RIO",
+   "PAR",
+   "AMS"
+  ],
+  "grupos": [
+   "Europa",
+   "Nordeste",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil",
+   "França",
+   "Países Baixos"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-03",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Aeroporto mais antigo de São Paulo retoma voos comerciais após 90 anos",
+  "link": "https://passageirodeprimeira.com/aeroporto-mais-antigo-de-sao-paulo-retoma-voos-comerciais-apos-90-anos/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-29T10:42:18-03:00",
+  "resumo": "O Aeroporto de Campo Marte, considerado o mais antigo de São Paulo ao ter sido inaugurado em 1929, voltou a receber voos comerciais de passageiros após 90 anos. A retomada das operações aconteceu no último domingo (27). O post Aeroporto mais antigo de São Paulo retoma voos comerciais após 90 anos ap",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO"
+  ],
+  "grupos": [
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Peça o cartão LATAM Pass Itaú Platinum com 16 mil milhas na adesão e até 3,0 pontos por dólar gasto",
+  "link": "https://passageirodeprimeira.com/peca-o-cartao-latam-pass-itau-platinum-com-16-mil-milhas-na-adesao-e-ate-30-pontos-por-dolar-gasto-2/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-29T11:25:16-03:00",
+  "resumo": "[Oferta] Muito bom! O cartão LATAM Pass Itaú Platinum oferece 16.000 milhas bônus na adesão ao atingir a meta de R$ 4.000,00 nas três primeiras faturas. Além disso, você acumula até 3,0 pontos por dólar gasto e tem acesso ilimitado às salas VIP da LATAM. O post Peça o cartão LATAM Pass Itaú Platinum",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "16 mil milhas"
+ },
+ {
+  "titulo": "Azul tem passagens nacionais no verão a partir de 4.700 pontos + taxas",
+  "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-no-verao-a-partir-de-4-700-pontos-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-29T12:00:17-03:00",
+  "resumo": "[Alerta] Alerta de disponibilidade! Identificamos passagens aéreas da Azul para vários destinos nacionais a partir de 4.700 pontos + taxas o trecho. Exemplos incluem voos de Curitiba a São Paulo por 4.700 pontos e R$ 48,63 em taxas. O post Azul tem passagens nacionais no verão a partir de 4.700 pont",
+  "tipo": "milhas",
+  "destinos": [
+   "SAO",
+   "CWB"
+  ],
+  "grupos": [
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "4.700 pontos"
+ },
+ {
+  "titulo": "Voe de Fortaleza para Madri a partir de 16 mil Avios Iberia Club + taxas",
+  "link": "https://passageirodeprimeira.com/voe-de-fortaleza-para-madri-a-partir-de-16-mil-avios-iberia-club-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-29T13:20:16-03:00",
+  "resumo": "Em nossas pesquisas, encontramos disponibilidade de bilhetes de ida e volta entre Fortaleza (FOR) e Madri (MAD). Os voos são operados pela Iberia e a emissão pode ser feita a partir de 16.000 Avios Iberia Club + taxas por trecho. O post Voe de Fortaleza para Madri a partir de 16 mil Avios Iberia Clu",
+  "tipo": "milhas",
+  "destinos": [
+   "FOR",
+   "MAD"
+  ],
+  "grupos": [
+   "Europa",
+   "Nordeste"
+  ],
+  "paises": [
+   "Brasil",
+   "Espanha"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "LATAM oferece flexibilidade para voos da Delta aos Estados Unidos devido à tempestade",
+  "link": "https://passageirodeprimeira.com/latam-oferece-flexibilidade-voos-estados-unidos-devido-tempestade/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-29T14:00:09-03:00",
+  "resumo": "A LATAM anunciou, nesta segunda-feira (28), a flexibilização de passagens aéreas devido às condições climáticas adversas provocadas por uma tempestade no nordeste dos Estados Unidos. Com a medida, os passageiros elegíveis poderão realizar alterações em seus voos sem custos adicionais. O post LATAM o",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "5 sugestões de voos internacionais a partir de 30 mil milhas Smiles + taxas",
+  "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-30-mil-milhas-smiles-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-29T14:42:04-03:00",
+  "resumo": "Quer viajar para o exterior? Nesta matéria, sugerimos 5 opções de voos internacionais a partir de 30.500 milhas Smiles por trecho, com destinos como Buenos Aires e Nova York. Confira as taxas e prepare-se para a sua próxima aventura! O post 5 sugestões de voos internacionais a partir de 30 mil milha",
+  "tipo": "milhas",
+  "destinos": [
+   "BUE"
+  ],
+  "grupos": [
+   "América do Sul"
+  ],
+  "paises": [
+   "Argentina"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "30 mil milhas"
+ },
+ {
+  "titulo": "Mais companhias aéreas cancelam voos para Cuba após tensões na região",
+  "link": "https://passageirodeprimeira.com/mais-companhias-aereas-cancelam-voos-para-cuba-apos-tensoes-na-regiao/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-29T15:20:27-03:00",
+  "resumo": "[Notícia] Mais companhias aéreas internacionais cancelaram voos para Cuba após tensões na região. American Airlines, Air Europa, Delta Air Lines e outras empresas suspenderam operações, enquanto a FAA impôs restrições temporárias no espaço aéreo cubano. Passageiros devem acompanhar o status dos voos",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-01-15",
+  "categorias": [
+   "relampago"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Emita passagens nacionais na LATAM a partir de 3.455 milhas + taxas",
+  "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-3-455-milhas-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-29T16:20:48-03:00",
+  "resumo": "Alerta de disponibilidade ✈️ Nesta terça-feira (29), a LATAM está oferecendo passagens aéreas nacionais a partir de 3.455 milhas + taxas por trecho. Confira! O post Emita passagens nacionais na LATAM a partir de 3.455 milhas + taxas apareceu primeiro em Passageiro de Primeira .",
+  "tipo": "milhas",
+  "destinos": [
+   "BEL",
+   "MCP"
+  ],
+  "grupos": [
+   "Norte"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "3.455 milhas"
+ },
+ {
+  "titulo": "Voamos do Campo de Marte a Angra dos Reis com a Azul Conecta; veja como foi",
+  "link": "https://passageirodeprimeira.com/voamos-do-campo-de-marte-a-angra-dos-reis-com-a-azul-conecta-veja-como-foi/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-29T16:50:33-03:00",
+  "resumo": "Embarcamos no Campo de Marte rumo a Angra dos Reis em um avião da Azul Conecta para até nove passageiros. Veja como são o embarque, a cabine e a vista. O post Voamos do Campo de Marte a Angra dos Reis com a Azul Conecta; veja como foi apareceu primeiro em Passageiro de Primeira .",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Smiles agora oferece milhas em compras na Magalu fora do Shopping Smiles",
+  "link": "https://passageirodeprimeira.com/smiles-agora-oferece-milhas-em-compras-na-magalu-fora-do-shopping-smiles/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-29T17:23:14-03:00",
+  "resumo": "Clientes Smiles agora também acumulam milhas em um site do Magalu, sem passar pelo Shopping Smiles. O acúmulo é de 1 milha por real gasto. O post Smiles agora oferece milhas em compras na Magalu fora do Shopping Smiles apareceu primeiro em Passageiro de Primeira .",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Voe para Angra dos Reis no Carnaval a partir 15.500 pontos Azul + taxas por trecho utilizando a passagem cortesia",
+  "link": "https://passageirodeprimeira.com/voe-para-angra-dos-reis-no-carnaval-a-partir-15-500-pontos-azul-taxas-por-trecho-utilizando-a-passagem-cortesia/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-29T18:00:38-03:00",
+  "resumo": "Alerta de disponibilidade! Encontramos passagens para Angra dos Reis a partir de 15.500 pontos Azul + taxas por trecho, utilizando a Passagem Cortesia. Os voos são operados pela Azul Conecta e estão disponíveis entre 6 e 10 de fevereiro, durante o Carnaval. O post Voe para Angra dos Reis no Carnaval",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-02-15",
+  "viagem_fim": "2027-02-15",
+  "categorias": [
+   "proximos"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "15.500 pontos"
+ },
+ {
   "titulo": "Aeroporto do Recife supera 10 milhões de passageiros pela primeira vez na história",
   "link": "https://pontospravoar.com/aeroporto-do-recife-supera-10-milhoes-passageiros-2026/",
   "fonte": "Pontos pra Voar",
@@ -9930,511 +10430,6 @@
   "viagem_fim": null,
   "categorias": [
    "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Bradesco oferece até 8 pontos por dólar no exterior e devolve IOF no parcelamento",
-  "link": "https://passageirodeprimeira.com/bradesco-oferece-ate-8-pontos-por-dolar-no-exterior-e-devolve-iof-no-parcelamento/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-14T13:10:27-03:00",
-  "resumo": "Campanha Férias no Exterior, do Bradesco e da Livelo, dá até 3 pontos extras por dólar até 14/2/2027, com teto de 8 por dólar, e devolve o IOF no parcelamento. O post Bradesco oferece até 8 pontos por dólar no exterior e devolve IOF no parcelamento apareceu primeiro em Passageiro de Primeira .",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-02-14",
-  "viagem_fim": "2027-02-14",
-  "categorias": [
-   "proximos"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Resorts pelo Brasil a partir de R$ 529 por noite para duas pessoas na Azul Viagens",
-  "link": "https://passageirodeprimeira.com/resorts-brasil-a-partir-r-529-por-noite-duas-pessoas-na-azul-viagens/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-14T13:40:54-03:00",
-  "resumo": "A Azul Viagens está com ofertas de hospedagem em reais para diferentes resorts brasileiros, incluindo algumas opções all inclusive, com estadias de até sete dias a partir de R$ 529,01 para duas pessoas. Todas as opções estão disponíveis no site da Azul. Confira! O post Resorts pelo Brasil a partir d",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 529"
- },
- {
-  "titulo": "Marriott Bonvoy® lança experiências exclusivas de Carnaval para clientes Bradesco",
-  "link": "https://passageirodeprimeira.com/marriott-bonvoy-lanca-experiencias-exclusivas-de-carnaval-para-clientes-bradesco/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-14T14:08:03-03:00",
-  "resumo": "O Marriott Bonvoy® lançou experiências exclusivas de Carnaval para clientes dos cartões Bradesco e Banorte, com pacotes que incluem acesso ao Camarote Amstel Essepê e hospedagem no Renaissance São Paulo Hotel. Os lances iniciais começam a partir de 75 mil pontos Marriott Bonvoy® e as experiências sã",
-  "tipo": "passagem",
-  "destinos": [
-   "SAO"
-  ],
-  "grupos": [
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "75 mil pontos"
- },
- {
-  "titulo": "🇺🇸 Quais as melhores companhias aéreas para voar do Brasil para os Estados Unidos em 2026?",
-  "link": "https://www.melhoresdestinos.com.br/melhores-companhias-aereas-voar-brasil.html",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-12-12T16:00:25-03:00",
-  "resumo": "Os Estados Unidos são o país que mais recebe voos diretos saindo do Brasil. Hoje é possível sair de São Paulo, Rio de Janeiro, Brasília, Fortaleza e Campinas com voo direto para cidades como Miami, Nova York, Orlando, Houston e Los Angeles. Mas, com tantas companhias aéreas disputando essa rota, sab",
-  "tipo": "passagem",
-  "destinos": [
-   "BEL",
-   "MAO",
-   "FOR",
-   "SSA",
-   "REC",
-   "BSB",
-   "SAO",
-   "RIO",
-   "CNF",
-   "FLN",
-   "POA",
-   "BUE",
-   "BOG",
-   "VVI"
-  ],
-  "grupos": [
-   "América do Sul",
-   "Centro-Oeste",
-   "Nordeste",
-   "Norte",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Argentina",
-   "Bolívia",
-   "Brasil",
-   "Colômbia"
-  ],
-  "origem": "Várias cidades",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "20 excelentes promoções de passagens, pacotes, hotéis, ingressos e muito mais para você aproveitar hoje!",
-  "link": "https://www.melhoresdestinos.com.br/promocao/20-excelentes-promocoes-de-passagens-pacotes-hoteis-ingressos-e-muito-mais-para-voce-aproveitar-hoje",
-  "fonte": "Melhores Destinos",
-  "publicado": "2026-12-13T07:02:40-03:00",
-  "resumo": "Faltam poucos dias para 2027! Já definiu o destino de suas próximas férias? Aqui no Melhores Destinos, maior site de promoções de viagens do Brasil, trazemos hoje uma seleção de ofertas para você viajar mais gastando menos. Fique atento, estas são as últimas horas para você aproveitar algumas promoç",
-  "tipo": "passagem",
-  "destinos": [
-   "SSA",
-   "BPS",
-   "JPA",
-   "SAO",
-   "NVT",
-   "CXJ",
-   "LIS",
-   "MAD",
-   "PAR",
-   "ROM",
-   "IST"
-  ],
-  "grupos": [
-   "Europa",
-   "Nordeste",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil",
-   "Espanha",
-   "França",
-   "Itália",
-   "Portugal",
-   "Turquia"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-05-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Prorrogou! Ganhe até 17 milhas por real gasto no Shopping Smiles",
-  "link": "https://pontospravoar.com/prorrogou-ganhe-ate-17-milhas-real-gasto-shopping-smiles/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-13T08:00:02-03:00",
-  "resumo": "Perdeu o prazo? A Smiles prorrogou a oferta no seu shopping, em que está oferecendo até 17 milhas por real gasto em compras online em lojas parceiras. Abaixo, confira os detalhes desta oferta agora válida até amanhã, dia 14 de dezembro. Promoção no Shopping Smiles Polishop O acúmulo turbinado de mil",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-09-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Polícia Federal muda regras para tirar passaporte e exigência vale até para crianças",
-  "link": "https://pontospravoar.com/emissao-passaporte-conta-gov-br/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-13T10:00:33-03:00",
-  "resumo": "A Polícia Federal anunciou mudanças no processo de emissão de passaporte no Brasil. Dentre as novidades está a obrigatoriedade de todos os solicitantes, inclusive crianças e adolescentes, terem uma conta própria no Gov.br. Se você está planejando uma viagem internacional e precisa tirar ou renovar o",
-  "tipo": "passagem",
-  "destinos": [
-   "BSB"
-  ],
-  "grupos": [
-   "Centro-Oeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Apenas 45% dos aviões de dois corredores da Qatar Airways têm Qsuite – E os voos para o Brasil?",
-  "link": "https://pontospravoar.com/qsuite-qatar-airways-voos-brasil/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-13T12:00:42-03:00",
-  "resumo": "Embora seja uma das classes executivas mais cobiçadas do mundo, a Qsuite da Qatar Airways está presente em apenas 45% das aeronaves de dois corredores da empresa. A companhia pretende reduzir as diferentes configurações de suas cabines nos próximos anos. Mas, enquanto isso não acontece, como ficam o",
-  "tipo": "passagem",
-  "destinos": [
-   "BSB",
-   "SAO"
-  ],
-  "grupos": [
-   "Centro-Oeste",
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-05-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": null
- },
- {
-  "titulo": "Bate-papo PPV: participe do nosso grupo gratuito",
-  "link": "https://pontospravoar.com/bate-papo-ppv-participe-nosso-grupo-gratuito/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-13T13:00:49-03:00",
-  "resumo": "Quer conversar com pessoas que também gostam de viajar e aproveitar oportunidades com pontos e milhas? O Bate-Papo PPV é uma comunidade gratuita criada para reunir viajantes interessados em compartilhar experiências, trocar informações e tirar dúvidas sobre programas de fidelidade. Participe sem pag",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Veja quatro promoções que terminam hoje no Azul Fidelidade",
-  "link": "https://pontospravoar.com/veja-quatro-promocoes-terminam-hoje-azul-fidelidade/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-13T14:07:27-03:00",
-  "resumo": "Confira quatro promoções no Azul Fidelidade que terminam hoje, incluindo transferência de pontos, compra bonificada e desconto em passagens. Abaixo, veja os detalhes desta oferta. Azul Fidelidade e Banrisul Para esta campanha, a bonificação está estruturada da seguinte forma: 70% de bônus – Assinant",
-  "tipo": "milhas",
-  "destinos": [
-   "SAO"
-  ],
-  "grupos": [
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Smiles oferece até 50 mil milhas na hora em novas assinaturas do clube",
-  "link": "https://pontospravoar.com/smiles-oferece-ate-50-mil-milhas-hora-novas-assinaturas-clube/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-13T15:00:26-03:00",
-  "resumo": "A Smiles estendeu o prazo da sua oferta de adesão ao Clube, em que oferece aos novos clientes até 50.000 milhas na hora, de acordo com o plano escolhido. Agora a promoção é válida até o dia 31 de dezembro de 2026 e você confere os detalhes a seguir. Clube Smiles em promoção Nesta oferta,…",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-04-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "50 mil milhas"
- },
- {
-  "titulo": "Tem vídeo novo no YouTube: 6 dicas práticas para economizar na próxima viagem",
-  "link": "https://pontospravoar.com/como-viajar-mais-gastando-pouco-dicas/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-13T16:21:11-03:00",
-  "resumo": "Tem vídeo novo do Pontos pra Voar no YouTube! No vídeo de hoje, o Welerson Silva compartilha 6 dicas práticas para você economizar nas suas viagens, desde a escolha das datas até os detalhes de transporte, alimentação e localização da hospedagem. Confira 6 dicas de como viajar mais gastando pouco na",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-05-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Continuamos vivos! Semana do Milheiro – 07 a 13 de dezembro",
-  "link": "https://pontospravoar.com/continuamos-vivos-semana-do-milheiro-07-a-13-dezembro/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-13T17:13:07-03:00",
-  "resumo": "As confraternizações da empresa já começaram e o desespero bateu. Você percebeu que passou o ano inteiro sem cumprir as suas promessas e também já admitiu que não tem mais o que fazer para salvar o ano de 2026. Mas milheiro que é milheiro não desiste nunca e, mesmo com a desvantagem no placar, volta",
-  "tipo": "passagem",
-  "destinos": [
-   "SLZ",
-   "GYN",
-   "RIO",
-   "ATH"
-  ],
-  "grupos": [
-   "Centro-Oeste",
-   "Europa",
-   "Nordeste",
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil",
-   "Grécia"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-01-15",
-  "categorias": [
-   "relampago",
-   "proximos"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Cartão ARQ funciona na Europa? Entenda como pagar em euros, libras e outras moedas",
-  "link": "https://pontospravoar.com/cartao-arq-funciona-na-europa-euros-libras/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-13T18:22:40-03:00",
-  "resumo": "Saber se o cartão ARQ funciona na Europa é fundamental para quem está planejando roteiros por países como Portugal, França, Itália, Espanha ou Reino Unido. Em resumo, o cartão é aceito normalmente em qualquer estabelecimento ou caixa eletrônico credenciado à bandeira internacional, convertendo seu s",
-  "tipo": "passagem",
-  "destinos": [
-   "SAO"
-  ],
-  "grupos": [
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Azul: destinos nacionais a partir de 5 mil milhas + taxas",
-  "link": "https://passageirodeprimeira.com/azul-destinos-nacionais-a-partir-5-mil-milhas-taxas/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-13T10:15:18-03:00",
-  "resumo": "Alerta de disponibilidade 🛫 Em nossas pesquisas, identificamos que a Azul está oferecendo passagens aéreas para diferentes destinos nacionais, a partir de 5.000 pontos + taxas o trecho. Confira alguma das emissões! O post Azul: destinos nacionais a partir de 5 mil milhas + taxas apareceu primeiro em",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "5 mil milhas"
- },
- {
-  "titulo": "Ganhe até 350% de bônus na compra de milhas Smiles",
-  "link": "https://pontospravoar.com/ganhe-ate-350-porcento-bonus-compra-milhas-smiles/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-11T15:00:04-03:00",
-  "resumo": "A Smiles está oferecendo até 350% de bônus na compra de milhas, com percentuais de bonificação que variam de acordo com o plano do Clube Smiles. A campanha é válida até as 21h do dia 4 de janeiro. Confira as condições, o custo do milheiro e nossa análise para saber se vale a pena aproveitar!…",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-05-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Cartões GOL Smiles oferecem 1 milha extra por dólar em compras internacionais",
-  "link": "https://pontospravoar.com/cartoes-gol-smiles-oferecem-1-milha-extra-por-dolar-em-compras-internacionais/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-11T15:30:50-03:00",
-  "resumo": "Quem tem um cartão de crédito GOL Smiles Visa Infinite ou Platinum pode aproveitar uma boa oportunidade para acumular milhas neste fim de ano. Durante dezembro, a Smiles está oferecendo 1 milha bônus por dólar gasto em compras internacionais, tanto pela internet quanto em estabelecimentos físicos. A",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2026-12-15",
-  "categorias": [
-   "relampago"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Alerta PPV! Azul Fidelidade tem voos para Porto Alegre a partir de 3.670 pontos",
-  "link": "https://pontospravoar.com/alerta-ppv-azul-fidelidade-tem-voos-para-porto-alegre-a-partir-de-3-670-pontos/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-11T16:00:40-03:00",
-  "resumo": "Porto Alegre é o destaque do Alerta de Passagens PPV de hoje! Nossa equipe reuniu diversas oportunidades de emissões pelo Azul Fidelidade envolvendo a capital gaúcha, com passagens a partir de apenas 3.670 pontos + taxas. Confira os trechos e as datas disponíveis e aproveite para planejar sua próxim",
-  "tipo": "milhas",
-  "destinos": [
-   "REC",
-   "SAO",
-   "RIO",
-   "CNF",
-   "POA",
-   "CWB"
-  ],
-  "grupos": [
-   "Nordeste",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-11",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "3.670 pontos"
- },
- {
-  "titulo": "Smiles oferece até 80% de bônus nas transferências do Uau CAIXA",
-  "link": "https://pontospravoar.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-do-uau-caixa/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-11T17:00:42-03:00",
-  "resumo": "Quem possui pontos no Uau CAIXA já pode aproveitar mais uma oportunidade de acúmulo de milhas! A Smiles lançou uma campanha que oferece até 80% de bônus nas transferências de pontos do parceiro, válida até o dia 13 de dezembro. Confira as condições da promoção e saiba como garantir a bonificação! Sm",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-29",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
   ],
   "exige_visto": false,
   "relevante": false,

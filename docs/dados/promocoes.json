@@ -1,5 +1,109 @@
 [
  {
+  "titulo": "LATAM oferece oportunidades de voos nacionais a partir de R$ 165",
+  "link": "https://pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-29T19:00:59-03:00",
+  "resumo": "Novas oportunidades para quem deseja viajar sem gastar tanto com passagens! Reunimos opções de voos nacionais pela LATAM com tarifas a partir de R$ 165. Confira os trechos selecionados e encontre seu próximo destino! Como emitir passagens nacionais na LATAM? Para garantir as suas passagens nacionais",
+  "tipo": "passagem",
+  "destinos": [
+   "BEL",
+   "MCP",
+   "BSB",
+   "SAO",
+   "RIO",
+   "NVT",
+   "FLN",
+   "JOI",
+   "POA"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Sai de Vitória",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 165"
+ },
+ {
+  "titulo": "Seguro viagem Assist Card tem até 60% de desconto e acúmulo de pontos Livelo",
+  "link": "https://pontospravoar.com/seguro-viagem-assist-card-ate-60-porcento-desconto-acumulo-pontos-livelo/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-29T20:00:54-03:00",
+  "resumo": "Economizar na contratação do seguro viagem ficou ainda mais interessante! A Assist Card oferece até 60% de desconto em planos selecionados por meio da parceria com o Pontos Pra Voar, além da possibilidade de acumular pontos Livelo e acesso à sala VIP, dependendo do plano escolhido. Confira como func",
+  "tipo": "milhas",
+  "destinos": [
+   "BEL",
+   "FOR",
+   "REC",
+   "SAO",
+   "RIO",
+   "CNF",
+   "POA"
+  ],
+  "grupos": [
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-01-15",
+  "categorias": [
+   "relampago"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Trecho para Amsterdam a partir de 62 mil milhas LATAM Pass + taxas",
+  "link": "https://passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-62-mil-milhas-latam-pass-taxas-2/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-29T18:40:42-03:00",
+  "resumo": "Encontramos disponibilidade de bilhetes de ida e volta entre Rio de Janeiro (GIG) e Amsterdam (AMS). Os voos são operados pela LATAM a partir de 62.399 milhas LATAM Pass + taxas o trecho. O post Trecho para Amsterdam a partir de 62 mil milhas LATAM Pass + taxas apareceu primeiro em Passageiro de Pri",
+  "tipo": "milhas",
+  "destinos": [
+   "RIO",
+   "AMS"
+  ],
+  "grupos": [
+   "Europa",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil",
+   "Países Baixos"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-01-15",
+  "categorias": [
+   "relampago"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "62 mil milhas"
+ },
+ {
   "titulo": "Alerta PPV! Passagens para destinos de praia a partir de 5 mil pontos Azul Fidelidade",
   "link": "https://pontospravoar.com/alerta-ppv-passagens-destinos-praia-5-mil-pontos-azul-fidelidade/",
   "fonte": "Pontos pra Voar",
@@ -10368,71 +10472,5 @@
   "exige_visto": false,
   "relevante": false,
   "preco": "R$ 28,06"
- },
- {
-  "titulo": "Receba até 90.000 pontos ao assinar o Clube Livelo Especial – Milheiro a partir de R$ 25,20",
-  "link": "https://passageirodeprimeira.com/receba-ate-90-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2520/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-14T11:40:06-03:00",
-  "resumo": "[Oferta] Muito bom! O Clube Livelo está oferecendo até 30.000 pontos bônus em novas assinaturas anuais, totalizando até 90.000 pontos ao longo de 12 meses, com um milheiro a partir de R$ 25,20. A promoção é válida até quarta-feira (16). O post Receba até 90.000 pontos ao assinar o Clube Livelo Espec",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 25,20 ou 90.000 pontos"
- },
- {
-  "titulo": "Mais um! Mercado Livre oferece cupom de até 30% de desconto em compras",
-  "link": "https://passageirodeprimeira.com/site-todo-mercado-livre-oferece-cupom-de-r-40-de-desconto-em-compras/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-14T12:08:53-03:00",
-  "resumo": "O Mercado Livre liberou um novo cupom nesta segunda-feira com até R$ 40 de desconto em compras, válido para quase todo site, além de cupons para itens selecionados até 35% OFF O post Mais um! Mercado Livre oferece cupom de até 30% de desconto em compras apareceu primeiro em Passageiro de Primeira .",
-  "tipo": "passagem",
-  "destinos": [
-   "SAO"
-  ],
-  "grupos": [
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 40"
- },
- {
-  "titulo": "Só até hoje! Receba até 17 milhas por real gasto em diferentes parceiros do Shopping Smiles",
-  "link": "https://passageirodeprimeira.com/receba-ate-17-milhas-real-gasto-diferentes-parceiros-shopping-smiles/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-14T12:40:53-03:00",
-  "resumo": "A Smiles está oferecendo até 17 milhas por real gasto na compra de produtos vendidos por diferentes lojas parceiras dentro do Shopping Smiles. As ofertas são válidas até 23h59 de hoje (14). Aproveite! O post Só até hoje! Receba até 17 milhas por real gasto em diferentes parceiros do Shopping Smiles ",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
  }
 ]

@@ -1,5 +1,621 @@
 [
  {
+  "titulo": "Última chance! Resgate sua passagem cortesia da Azul hoje!",
+  "link": "https://pontospravoar.com/resgate-sua-passagem-cortesia-da-azul-hoje/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-31T09:00:49-03:00",
+  "resumo": "Quem tem direito à passagem cortesia do Azul Fidelidade precisa concluir a emissão até 31 de dezembro. Depois dessa data, a cota que não foi usada dentro da validade expira e não é renovada. O benefício permite levar um acompanhante sem pagar a passagem dele, e vale conferir as regras antes de corre",
+  "tipo": "passagem",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-02-15",
+  "viagem_fim": "2027-05-15",
+  "categorias": [
+   "proximos",
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": null
+ },
+ {
+  "titulo": "Último dia! Ganhe até 17 milhas por real gasto no Shopping Smiles",
+  "link": "https://pontospravoar.com/ultimo-dia-ganhe-ate-17-milhas-real-gasto-shopping-smiles/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-31T10:00:59-03:00",
+  "resumo": "Hoje é o último dia para aproveitar a promoção do Shopping Smile, oferecendo até 17 milhas por real gasto em compras realizadas nas lojas parceiras selecionadas. Esta é a última oportunidade para aproveitar a oferta e acumular milhas extras nas compras de fim de ano. Confira as lojas participantes e",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-09-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Véspera de Ano Novo! LATAM oferece passagens nacionais a partir de R$ 138",
+  "link": "https://pontospravoar.com/vespera-ano-novo-latam-oferece-passagens-nacionais-138-reais/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-31T12:00:16-03:00",
+  "resumo": "A véspera de Ano Novo chegou com oportunidades para quem já está planejando as próximas viagens! Reunimos opções de passagens nacionais na LATAM, com tarifas a partir de R$ 138. Aproveite para conferir os trechos selecionados, encontrar seu próximo destino e começar 2027 com uma nova viagem no horiz",
+  "tipo": "passagem",
+  "destinos": [
+   "FOR",
+   "BSB",
+   "SAO",
+   "RIO",
+   "NVT",
+   "JOI",
+   "POA",
+   "CWB"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Nordeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Sai de Vitória",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 138"
+ },
+ {
+  "titulo": "Termine o ano acumulando pontos! Livelo oferece até 15 pontos por real em parceiros",
+  "link": "https://pontospravoar.com/termine-ano-acumulando-pontos-livelo-oferece-ate-15-pontos-real-parceiros/",
+  "fonte": "Pontos pra Voar",
+  "publicado": "2026-12-31T13:00:14-03:00",
+  "resumo": "O último dia de 2026 chegou, mas ainda dá tempo de aumentar seu saldo de pontos antes da virada! A Livelo está oferecendo até 15 pontos por real gasto em lojas parceiras, incluindo marcas como Mistral, Beleza na Web e Insider. Confira as lojas participantes, consulte as condições de cada oferta e ap",
+  "tipo": "milhas",
+  "destinos": [
+   "JPA",
+   "PAR"
+  ],
+  "grupos": [
+   "Europa",
+   "Nordeste"
+  ],
+  "paises": [
+   "Brasil",
+   "França"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Como aproveitar transferência bonificada para acumular mais milhas",
+  "link": "https://passageirodeprimeira.com/como-aproveitar-transferencia-bonificada-para-acumular-mais-milhas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-31T08:00:04-03:00",
+  "resumo": "As promoções de transferência bonificada são uma excelente oportunidade para quem quer acumular milhas e viajar gastando menos. Ao transferir pontos de programas como Livelo e Esfera para companhias aéreas, é possível receber milhas extras, multiplicando seu saldo de forma vantajosa. Fique atento às",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Último dia! Abra sua Conta Global Revolut e receba 5.000 pontos",
+  "link": "https://passageirodeprimeira.com/ultimo-dia-abra-sua-conta-global-revolut-receba-5-000-pontos/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-31T09:10:44-03:00",
+  "resumo": "Hoje é o último dia para aproveitar a campanha da Revolut que oferece 5.000 pontos para abrir uma Conta Global através do nosso link e acumular R$ 150 em gastos com o cartão. Aproveite para enviar o saldo sem deságio para diversos programas como o Privilege Club, da Qatar Airways, e também receba IO",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "5.000 pontos"
+ },
+ {
+  "titulo": "Voe de Fortaleza para Paris a partir de 87 mil milhas Smiles + taxas",
+  "link": "https://passageirodeprimeira.com/voe-fortaleza-paris-a-partir-87-mil-milhas-smiles-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-31T10:10:00-03:00",
+  "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes ida e volta entre Fortaleza (FOR) e Paris (CDG). Os voos são operados pela Air France e a emissão pode ser feita a partir de 87.300 milhas Smiles + taxas o trecho. Confira! O post Voe de Fortaleza para Paris a part",
+  "tipo": "milhas",
+  "destinos": [
+   "FOR",
+   "FEN",
+   "PAR"
+  ],
+  "grupos": [
+   "Europa",
+   "Nordeste"
+  ],
+  "paises": [
+   "Brasil",
+   "França"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "87 mil milhas"
+ },
+ {
+  "titulo": "Azul Viagens: hotéis em destinos nacionais com diárias a partir de R$ 307",
+  "link": "https://passageirodeprimeira.com/azul-viagens-hoteis-destinos-nacionais-diarias-a-partir-r-307/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-31T10:40:54-03:00",
+  "resumo": "A Azul Viagens está com ofertas de hospedagem em reais para diferentes destinos nacionais, com diárias a partir de R$ 307,90. Entre as opções, estão hotéis em Natal e João Pessoa, além de um resort em Gramado. As ofertas estão disponíveis no site da Azul. Confira! O post Azul Viagens: hotéis em dest",
+  "tipo": "passagem",
+  "destinos": [
+   "NAT",
+   "JPA",
+   "CXJ"
+  ],
+  "grupos": [
+   "Nordeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "R$ 307"
+ },
+ {
+  "titulo": "Ainda dá tempo de receber até 17 milhas por real gasto em diferentes parceiros do Shopping Smiles",
+  "link": "https://passageirodeprimeira.com/ainda-da-tempo-receber-ate-17-milhas-real-gasto-diferentes-parceiros-shopping-smiles/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-31T11:10:55-03:00",
+  "resumo": "A Smiles está oferecendo até 17 milhas por real gasto na compra de produtos vendidos por diferentes lojas parceiras dentro do Shopping Smiles. As ofertas são válidas até 23h59 de hoje (31). Aproveite! O post Ainda dá tempo de receber até 17 milhas por real gasto em diferentes parceiros do Shopping S",
+  "tipo": "milhas",
+  "destinos": [],
+  "grupos": [],
+  "paises": [],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Bora para Orlando? Trecho a partir de 35 mil milhas LATAM Pass + taxas",
+  "link": "https://passageirodeprimeira.com/bora-orlando-trecho-a-partir-35-mil-milhas-latam-pass-taxas/",
+  "fonte": "Passageiro de Primeira",
+  "publicado": "2026-12-31T11:40:55-03:00",
+  "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Orlando (MCO). Os voos são operados pela LATAM e a emissão pode ser feita a partir de 35.480 milhas LATAM Pass + taxas. O post Bora para Orlando? Trecho a partir de 35 mil mil",
+  "tipo": "milhas",
+  "destinos": [
+   "SAO",
+   "BRU"
+  ],
+  "grupos": [
+   "Europa",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil",
+   "Bélgica"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "35 mil milhas"
+ },
+ {
+  "titulo": "A espera acabou! Thermas dos Laranjais inaugura megacomplexo de toboáguas com oito experiências em Olímpia",
+  "link": "https://www.melhoresdestinos.com.br/thermas-dos-laranjais-nacoes-inaugurado.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-30T14:15:22-03:00",
+  "resumo": "Após mais de quatro anos de espera, o Thermas dos Laranjais, em Olímpia, no interior de São Paulo, finalmente inaugurou o Nações, um dos maiores complexos de toboáguas do mundo! A atração foi aberta ao público no último sábado (26). Anunciado em 2022, o projeto recebeu um investimento de R$ 61 milhõ",
+  "tipo": "passagem",
+  "destinos": [
+   "FEN",
+   "SAO"
+  ],
+  "grupos": [
+   "Nordeste",
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-05-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "R$ 61"
+ },
+ {
+  "titulo": "Caribe amazônico! Voos para Alter do Chão (Santarém) a partir de R$ 809 ida e volta",
+  "link": "https://www.melhoresdestinos.com.br/promocao/caribe-amazonico-voos-santarem-809",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-30T14:31:47-03:00",
+  "resumo": "Já pensou em trocar as praias do litoral pelas praias de água doce da Amazônia em 2027? Nossa pesquisa de hoje reúne passagens aéreas para Santarém, no Pará, porta de entrada para Alter do Chão, a partir de R$ 809 ida e volta, com voos da Latam, Gol e Azul. Além das tarifas saindo do…",
+  "tipo": "passagem",
+  "destinos": [
+   "BEL",
+   "STM",
+   "BSB",
+   "SAO",
+   "RIO",
+   "CWB"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 809"
+ },
+ {
+  "titulo": "África do Sul com bom preço! Voos diretos para Cidade do Cabo a partir de R$ 3.058 ida e volta",
+  "link": "https://www.melhoresdestinos.com.br/promocao/africa-do-sul-bom-preco-cape-town-3058",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-30T15:20:56-03:00",
+  "resumo": "Ótima oportunidade para conhecer um dos destinos mais bonitos da África do Sul! Encontramos passagens aéreas em voos diretos da South African Airways para Cape Town (Cidade do Cabo) a partir de R$ 3.058 ida e volta, saindo de São Paulo. As tarifas estão disponíveis para viagens em fevereiro e março ",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO",
+   "CWB"
+  ],
+  "grupos": [
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-02-15",
+  "viagem_fim": "2027-03-15",
+  "categorias": [
+   "proximos"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 3.058"
+ },
+ {
+  "titulo": "De Congonhas a Buenos Aires? Veja o que falta para a ponte aérea internacional sair do papel",
+  "link": "https://www.melhoresdestinos.com.br/planos-sao-paulo-buenos-aires-congonhas-aeoparque.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-30T17:00:11-03:00",
+  "resumo": "Já pensou poder voar de São Paulo a Buenos Aires embarcando no Aeroporto de Congonhas (CGH) em vez de Guarulhos (GRU)? Essa é uma das possibilidades estudadas pela Aena, concessionária que administra o terminal paulistano. Em entrevista à Folha de S.Paulo publicada nesta quarta-feira (30), Santiago ",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO",
+   "BUE",
+   "SCL",
+   "PAR"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Europa",
+   "Sudeste"
+  ],
+  "paises": [
+   "Argentina",
+   "Brasil",
+   "Chile",
+   "França"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-06-15",
+  "viagem_fim": "2027-06-15",
+  "categorias": [
+   "medio"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Última hora! CVC tem voos nacionais exclusivos para janeiro a partir de R$ 505 ida e volta com bagagem despachada",
+  "link": "https://www.melhoresdestinos.com.br/promocao/ultima-hora-cvc-voos-nacionais-janeiro-505",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-30T17:33:59-03:00",
+  "resumo": "Ainda dá tempo de viajar nas férias de janeiro pagando menos! A CVC está com uma seleção de passagens aéreas com tarifas exclusivas a partir de R$ 505 ida e volta, com bagagem despachada inclusa e parcelamento em até 10 vezes sem juros! São os chamados bloqueios aéreos, tarifas fruto de negociações ",
+  "tipo": "passagem",
+  "destinos": [
+   "MAO",
+   "SLZ",
+   "FOR",
+   "SSA",
+   "BPS",
+   "REC",
+   "JPA",
+   "MCZ",
+   "AJU",
+   "THE",
+   "CGB",
+   "CGR",
+   "GYN",
+   "SAO",
+   "RIO",
+   "NVT",
+   "FLN",
+   "POA",
+   "CWB"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-01-15",
+  "categorias": [
+   "relampago"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 505"
+ },
+ {
+  "titulo": "Diversão em Olímpia (SP): diárias nos resorts Wyndham e Enjoy a partir de R$ 510 + cupom de desconto",
+  "link": "https://www.melhoresdestinos.com.br/promocao/diversao-olimpia-diarias-wyndham-engoy-510",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-30T18:15:34-03:00",
+  "resumo": "Com águas naturalmente quentes e atrações que encantam crianças e adultos, Olímpia é um dos destinos mais procurados para férias em família no interior paulista. A cerca de 430 km de São Paulo, a cidade reúne parques aquáticos, resorts com lazer completo e experiências que fazem de cada dia uma opor",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO",
+   "CWB"
+  ],
+  "grupos": [
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": null,
+  "viagem_fim": null,
+  "categorias": [
+   "sem_data"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": "R$ 510"
+ },
+ {
+  "titulo": "Últimas ofertas de 2026! Seleção de voos nacionais a partir de R$ 260 ida e volta com Azul, Gol e Latam",
+  "link": "https://www.melhoresdestinos.com.br/promocao/ultimas-ofertas-de-2026-selecao-de-voos-nacionais-a-partir-de-r-260-ida-e-volta-com-azul-gol-e-latam",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-30T18:43:43-03:00",
+  "resumo": "Mais um ano chegando ao fim e outros tantos destinos esperando para serem descobertos! Seja para conhecer um lugar novo, rever a família, voltar à sua praia favorita ou finalmente realizar aquela viagem que ficou nos planos em 2026, queremos que você viaje mais e gaste menos em 2027. Na nossa última",
+  "tipo": "passagem",
+  "destinos": [
+   "BSB",
+   "SAO",
+   "RIO",
+   "FLN",
+   "POA",
+   "CWB"
+  ],
+  "grupos": [
+   "Centro-Oeste",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-01-15",
+  "categorias": [
+   "relampago"
+  ],
+  "exige_visto": false,
+  "relevante": true,
+  "preco": "R$ 260"
+ },
+ {
+  "titulo": "Escondidas sob as ruas de Roma, galerias subterrâneas históricas abrem ao público pela primeira vez",
+  "link": "https://www.melhoresdestinos.com.br/roma-galerias-subterraneas.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-30T20:00:55-03:00",
+  "resumo": "Já imaginou quanta coisa ainda está escondida sob nossos pés em Roma? Desde o último sábado (26/12), pela primeira vez os turistas podem conhecer um complexo de galerias subterrâneas que guarda mais de 2 mil anos de história da capital italiana. Essa não é a única novidade subterrânea por lá. Nas úl",
+  "tipo": "passagem",
+  "destinos": [
+   "ROM"
+  ],
+  "grupos": [
+   "Europa"
+  ],
+  "paises": [
+   "Itália"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2026-12-30",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Retrospectiva 2026: relembre as notícias de viagem que marcaram o ano!",
+  "link": "https://www.melhoresdestinos.com.br/retrospectiva-2026-noticias-viagem.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-31T05:00:57-03:00",
+  "resumo": "Que ano para quem gosta de viajar! O metrô finalmente chegou ao Aeroporto de Congonhas, a Sagrada Família atingiu sua altura máxima e o Brasil teve seus primeiros restaurantes com três estrelas Michelin. Novos hotéis, museus e atrações nos deram motivos para revisitar destinos. E tivemos boas notíci",
+  "tipo": "passagem",
+  "destinos": [
+   "BEL",
+   "MAO",
+   "PMW",
+   "SLZ",
+   "JJD",
+   "FOR",
+   "SSA",
+   "BPS",
+   "JPA",
+   "SAO",
+   "RIO",
+   "NVT",
+   "CXJ",
+   "IGU",
+   "ADZ",
+   "VVI",
+   "LIS",
+   "MAD",
+   "BCN",
+   "PAR",
+   "ROM",
+   "BRU",
+   "LON"
+  ],
+  "grupos": [
+   "América do Sul",
+   "Europa",
+   "Nordeste",
+   "Norte",
+   "Sudeste",
+   "Sul"
+  ],
+  "paises": [
+   "Bolívia",
+   "Brasil",
+   "Bélgica",
+   "Colômbia",
+   "Espanha",
+   "França",
+   "Itália",
+   "Portugal",
+   "Reino Unido"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-11-15",
+  "categorias": [
+   "relampago",
+   "proximos",
+   "medio",
+   "longo"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
+  "titulo": "Atenção, banhistas! 2026 termina com 58 praias impróprias para banho no litoral de SP – veja a lista",
+  "link": "https://www.melhoresdestinos.com.br/praias-improprias-banho-litoral-sp-reveillon-2027.html",
+  "fonte": "Melhores Destinos",
+  "publicado": "2026-12-31T09:52:14-03:00",
+  "resumo": "Vai aproveitar o feriado de Ano Novo para pegar uma praia? Antes de dar o último mergulho de 2026 (ou o primeiro de 2027!), vale ficar de olho na qualidade da água do mar. Segundo o levantamento mais recente da Companhia Ambiental do Estado de São Paulo (Cetesb), 58 pontos do litoral paulista estão ",
+  "tipo": "passagem",
+  "destinos": [
+   "SAO"
+  ],
+  "grupos": [
+   "Sudeste"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "origem": "Origem não informada",
+  "viagem_inicio": "2027-01-15",
+  "viagem_fim": "2027-01-15",
+  "categorias": [
+   "relampago"
+  ],
+  "exige_visto": false,
+  "relevante": false,
+  "preco": null
+ },
+ {
   "titulo": "Revolut oferece bônus de 3.000 RevPoints a novos clientes",
   "link": "https://pontospravoar.com/revolut-oferece-bonus-3000-revpoints-novos-clientes/",
   "fonte": "Pontos pra Voar",
@@ -10083,482 +10699,5 @@
   "exige_visto": false,
   "relevante": true,
   "preco": null
- },
- {
-  "titulo": "Alerta PPV! Passagens no Azul Fidelidade a partir de 2.800 pontos + taxas",
-  "link": "https://pontospravoar.com/alerta-ppv-passagens-azul-fidelidade-2800-pontos-taxas/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-15T18:00:29-03:00",
-  "resumo": "Quer viajar usando seus pontos Azul Fidelidade? No alerta de passagens PPV de hoje, nossa equipe reuniu diversas oportunidades de emissões, com passagens a partir de apenas 2.800 pontos + taxas. A seguir, confira os trechos e as datas disponíveis! Passagens nacionais com pontos Azul Fidelidade Atenç",
-  "tipo": "milhas",
-  "destinos": [
-   "BEL",
-   "MCP",
-   "FOR",
-   "SSA",
-   "BPS",
-   "REC",
-   "SAO",
-   "RIO",
-   "CNF",
-   "POA",
-   "CWB"
-  ],
-  "grupos": [
-   "Nordeste",
-   "Norte",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "2.800 pontos"
- },
- {
-  "titulo": "Viaje protegido e economize com os planos da Assist Card",
-  "link": "https://pontospravoar.com/viaje-protegido-economize-planos-assist-card/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-15T19:00:28-03:00",
-  "resumo": "O seguro viagem é um item importante no planejamento de qualquer viagem, e encontrar uma boa oferta faz toda a diferença. Com a Assist Card, é possível garantir até 60% de desconto na contratação de planos selecionados e ainda aproveitar benefícios da parceria com o Pontos Pra Voar PPV, incluindo a ",
-  "tipo": "passagem",
-  "destinos": [
-   "BEL",
-   "FOR",
-   "REC",
-   "SAO",
-   "RIO",
-   "CNF",
-   "POA"
-  ],
-  "grupos": [
-   "Nordeste",
-   "Norte",
-   "Sudeste",
-   "Sul"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2027-01-15",
-  "viagem_fim": "2027-01-15",
-  "categorias": [
-   "proximos"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 15 de dezembro de 2026",
-  "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-15-dezembro-2026/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-15T20:00:27-03:00",
-  "resumo": "A semana segue com novidades para quem acompanha o universo de pontos, milhas e viagens! Nesta terça-feira, reunimos as principais oportunidades do dia para você ficar por dentro das ofertas. Acompanhe o Radar PPV! Promoções de acúmulo de pontos ¹ pontos por dólar. Promoções de transferência de pont",
-  "tipo": "milhas",
-  "destinos": [
-   "PAR"
-  ],
-  "grupos": [
-   "Europa"
-  ],
-  "paises": [
-   "França"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Muito barato! Voe para Casablanca por 17 mil Avios Finnair Plus",
-  "link": "https://passageirodeprimeira.com/muito-barato-voe-para-casablanca-por-17-mil-avios-finnair-plus/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-15T11:20:40-03:00",
-  "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Em nossas pesquisas, encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Casablanca (CMN). Os voos são operados pela Royal Air Maroc e a emissão pode ser feita por 17.500 Avios + taxas. Confira! O post Muito barato! Voe para Ca",
-  "tipo": "milhas",
-  "destinos": [
-   "SAO"
-  ],
-  "grupos": [
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": null
- },
- {
-  "titulo": "Ganhe 40 mil pontos bônus na assinatura ou atualização do Clube Esfera",
-  "link": "https://passageirodeprimeira.com/ganhe-40-mil-pontos-bonus-assinatura-atualizacao-clube-esfera/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-15T11:50:10-03:00",
-  "resumo": "Em uma nova oferta, válida até sexta-feira (18), o programa está oferecendo até 40.000 pontos bônus para quem realizar a assinatura ou upgrade de plano do Clube. Os bônus serão creditados em 12 parcelas mensais ao longo de 1 ano de assinatura. O post Ganhe 40 mil pontos bônus na assinatura ou atuali",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "40 mil pontos"
- },
- {
-  "titulo": "Peça seu cartão Azul Itaú e tenha anuidade grátis com meta de gastos reduzida e até 40.000 pontos na adesão",
-  "link": "https://passageirodeprimeira.com/peca-seu-cartao-azul-itau-e-tenha-anuidade-gratis-com-meta-de-gastos-reduzida-e-ate-40-000-pontos-na-adesao/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-15T11:50:57-03:00",
-  "resumo": "[Oferta] Muito bom! Ao solicitar os cartões Azul Itaú Visa Infinite ou Azul Itaú Mastercard Skyline até sexta-feira (18), você garante anuidade grátis por 1 ano com uma meta de gastos reduzida e ainda pode ganhar até 40.000 pontos bônus. Aproveite essa oportunidade e maximize sua pontuação com até 5",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "40.000 pontos"
- },
- {
-  "titulo": "Safari e águas cristalinas: Voe para a Tanzânia a partir de 119 mil milhas Smiles + taxas",
-  "link": "https://passageirodeprimeira.com/safari-e-aguas-cristalinas-voe-para-a-tanzania-a-partir-de-119-mil-milhas-smiles-taxas/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-15T12:30:32-03:00",
-  "resumo": "Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Dar es Salaam (DAR), na Tanzânia. Os voos são operados pela South African e a emissão pode ser feita a partir de 119.700 milhas Smiles + taxas o trecho. O post Safari e águas cristalinas: Voe para a Tanzânia a partir de 119 ",
-  "tipo": "milhas",
-  "destinos": [
-   "SAO"
-  ],
-  "grupos": [
-   "Sudeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": "119 mil milhas"
- },
- {
-  "titulo": "Azul Viagens oferece cupom de 18% OFF em pacotes de viagem",
-  "link": "https://passageirodeprimeira.com/azul-viagens-oferece-cupom-18-off-pacotes-viagem/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-15T13:30:23-03:00",
-  "resumo": "A Azul está oferecendo um cupom de 18% de desconto para utilizar em reservas de pacotes (aéreo + hotéis) da Azul Viagens. A oferta é válida até domingo (20). O post Azul Viagens oferece cupom de 18% OFF em pacotes de viagem apareceu primeiro em Passageiro de Primeira .",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "TIM encerra Wi-Fi grátis em voos da GOL e da LATAM",
-  "link": "https://passageirodeprimeira.com/tim-encerra-wi-fi-gratis-em-voos-da-gol-e-da-latam/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-15T14:00:56-03:00",
-  "resumo": "A TIM anunciou o encerramento do benefício de Wi-Fi gratuito a bordo em voos da GOL e da LATAM, válido até 14 de dezembro. O serviço, oferecido para clientes dos planos TIM Black e TIM Black Família, permitia acesso à internet sem custo adicional durante as viagens. A operadora não informou se haver",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": true,
-  "preco": null
- },
- {
-  "titulo": "Vai viajar nas férias? Veja como usar pontos Livelo para organizar seu roteiro",
-  "link": "https://passageirodeprimeira.com/vai-viajar-nas-ferias-veja-como-usar-pontos-livelo-para-organizar-seu-roteiro/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-15T14:30:14-03:00",
-  "resumo": "Quer viajar nas férias? A Livelo oferece um ecossistema de viagens que permite usar seus pontos para reservar passagens aéreas, hospedagens, aluguel de carros e muito mais. Com flexibilidade no pagamento e parcerias que garantem acúmulo de pontos, você pode planejar sua próxima aventura de forma prá",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Cartão LATAM Pass Itaú tem bônus de até 40 mil milhas e anuidade grátis com meta de gastos reduzida",
-  "link": "https://passageirodeprimeira.com/cartao-latam-pass-itau-tem-bonus-de-ate-40-mil-milhas-e-anuidade-gratis-com-meta-de-gastos-reduzida/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-15T14:57:33-03:00",
-  "resumo": "O LATAM Pass Itaú está com uma super oferta! Ao solicitar os cartões Black ou Platinum até sexta-feira (18), você pode ganhar até 40.000 milhas bônus e ainda garantir isenção de anuidade com metas de gastos reduzidas. Aproveite a pontuação turbinada de até 5,25 milhas por dólar gasto durante o prime",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "40 mil milhas"
- },
- {
-  "titulo": "Meu Resgate Favorito! Panettones, Cartão Presente Cacau Show, Air Fryer e mais a partir de 4 mil pontos Azul",
-  "link": "https://passageirodeprimeira.com/meu-resgate-favorito-panettones-cartao-presente-cacau-show-air-fryer-mais-a-partir-4-mil-pontos-azul/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-15T15:11:50-03:00",
-  "resumo": "A Azul lançou mais uma oferta do Meu Resgate Favorito com oportunidades únicas para resgatar produtos por um valor mais acessível em pontos Azul. Confira quais são os produtos participantes da campanha de hoje (15). O post Meu Resgate Favorito! Panettones, Cartão Presente Cacau Show, Air Fryer e mai",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "4 mil pontos"
- },
- {
-  "titulo": "Retrospectiva 2026! As melhores promoções de adesão de clubes de milhas e pontos",
-  "link": "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-promocoes-de-adesao-de-clubes-de-milhas-e-pontos/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-15T17:10:01-03:00",
-  "resumo": "Iniciamos a nossa Retrospectiva 2026 das melhores campanhas publicadas aqui no PP! O ano de 2026 foi marcado com várias promoções de adesão de clubes de milhas e pontos. O post Retrospectiva 2026! As melhores promoções de adesão de clubes de milhas e pontos apareceu primeiro em Passageiro de Primeir",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "GOL e ANAC alertam sobre golpes no WhatsApp envolvendo falsa cobrança de taxa de embarque",
-  "link": "https://passageirodeprimeira.com/gol-e-anac-alertam-sobre-golpes-no-whatsapp-envolvendo-falsa-cobranca-de-taxa-de-embarque/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-15T18:10:03-03:00",
-  "resumo": "A GOL e a ANAC alertam sobre golpes no WhatsApp que tentam enganar passageiros com falsas cobranças de taxa de embarque. As mensagens solicitam pagamentos indevidos e não são enviadas pelos canais oficiais da companhia. A orientação é não clicar em links suspeitos e confirmar informações diretamente",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2026-12-15",
-  "categorias": [
-   "relampago"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Aproveite para abastecer: Livelo e Postos ALE oferecem 50% de pontos bônus",
-  "link": "https://passageirodeprimeira.com/aproveite-para-abastecer-livelo-e-postos-ale-oferecem-50-de-pontos-bonus-2/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-15T18:40:23-03:00",
-  "resumo": "A Livelo e os Postos ALE estão com uma promoção imperdível! Até sexta-feira (18), você acumula 50% a mais de pontos Livelo ao abastecer, além do acúmulo padrão de 1 ponto a cada R$ 3 gastos. Não perca a chance de turbinar suas milhas enquanto abastece! O post Aproveite para abastecer: Livelo e Posto",
-  "tipo": "milhas",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 3"
- },
- {
-  "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 14 de dezembro de 2026",
-  "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-14-dezembro-2026/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-14T20:00:25-03:00",
-  "resumo": "Segunda-feira chegou e é hora de ficar por dentro das novidades! Nossa equipe selecionou as principais oportunidades em pontos, milhas e viagens para você começar a semana bem informado. Acompanhe o Radar PPV! Promoções de acúmulo de pontos ¹ pontos por dólar. Promoções de transferência de pontos Co",
-  "tipo": "milhas",
-  "destinos": [
-   "PAR"
-  ],
-  "grupos": [
-   "Europa"
-  ],
-  "paises": [
-   "França"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Só hoje! Transfira pontos do Porto Bank e receba até 100% de bônus no Azul Fidelidade",
-  "link": "https://pontospravoar.com/so-hoje-transfira-pontos-porto-bank-receba-ate-100-porcento-bonus-azul-fidelidade/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-15T09:03:18-03:00",
-  "resumo": "O Azul Fidelidade acabou de liberar uma promoção em parceria com o Porto Bank, oferecendo aos seus clientes até 100% de bônus na transferência de pontos apenas hoje, dia 15 de dezembro. Vamos aos detalhes! Promoção Azul Fidelidade e Porto Bank Para esta campanha, a bonificação está estruturada da se",
-  "tipo": "milhas",
-  "destinos": [
-   "BPS"
-  ],
-  "grupos": [
-   "Nordeste"
-  ],
-  "paises": [
-   "Brasil"
-  ],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-11-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio",
-   "longo"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Isenção de anuidade do cartão Azul Itaú tem meta reduzida em nova promoção",
-  "link": "https://pontospravoar.com/isencao-de-anuidade-do-cartao-azul-itau-meta-reduzida/",
-  "fonte": "Pontos pra Voar",
-  "publicado": "2026-12-15T10:41:37-03:00",
-  "resumo": "O Itaú e a Azul lançaram uma campanha promocional que facilita a isenção de anuidade do cartão Azul Itaú durante as 12 primeiras faturas para novas contratações realizadas entre 15 e 18 de dezembro de 2026. A ação diminui o gasto mínimo mensal exigido nas versões Gold, Platinum, Visa Infinite e Mast",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": "2026-12-15",
-  "viagem_fim": "2027-05-15",
-  "categorias": [
-   "relampago",
-   "proximos",
-   "medio"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": null
- },
- {
-  "titulo": "Receba os Paranauês do PP no seu WhatsApp pagando apenas R$ 13,93/mês",
-  "link": "https://passageirodeprimeira.com/paranaues-do-pp-whatsapp/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-14T14:39:37-03:00",
-  "resumo": "Muito bom! Agora você pode receber os Paranauês do PP diretamente no seu WhatsApp por apenas R$ 13,93/mês no plano anual, com 30% de desconto no primeiro ano usando o cupom GRUPOS30. Fique por dentro das melhores oportunidades e troque ideias com a comunidade de viajantes! O post Receba os Paranauês",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 13,93"
- },
- {
-  "titulo": "Ganhe até 100% de bônus ao fazer upgrade do Clube Azul – Milheiro a partir de R$ 15,48",
-  "link": "https://passageirodeprimeira.com/ganhe-ate-100-de-bonus-ao-fazer-upgrade-do-clube-azul-milheiro-a-partir-de-r-1548/",
-  "fonte": "Passageiro de Primeira",
-  "publicado": "2026-12-14T15:10:13-03:00",
-  "resumo": "A Azul Fidelidade está oferecendo até 100% de pontos bônus para quem fizer upgrade do Clube Azul nos planos anuais até domingo (20). Com essa promoção, é possível gerar o milheiro a partir de R$ 15,48. Não fique de fora dessa oportunidade! O post Ganhe até 100% de bônus ao fazer upgrade do Clube Azu",
-  "tipo": "passagem",
-  "destinos": [],
-  "grupos": [],
-  "paises": [],
-  "origem": "Origem não informada",
-  "viagem_inicio": null,
-  "viagem_fim": null,
-  "categorias": [
-   "sem_data"
-  ],
-  "exige_visto": false,
-  "relevante": false,
-  "preco": "R$ 15,48"
  }
 ]
